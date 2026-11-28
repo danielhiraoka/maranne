@@ -1,0 +1,190 @@
+<script>
+/* Maranne - Aviso "falta X peca para ganhar 1 gratis" (Bagy) - 28/11/2026
+   Script SEPARADO do da Black. Cola em: Bagy > Scripts > Rodape - Categoria: Essencial.
+   O que faz: le o carrinho e mostra uma barra embaixo da tela
+     1 peca  -> "Adicione mais 2 pecas e a 3a sai GRATIS"
+     2 pecas -> "Falta so 1 peca para voce ganhar 1 GRATIS"
+     3, 6... -> "Voce ganhou 1 peca gratis" (some sozinho depois de alguns segundos)
+   Logo depois de a cliente clicar em Comprar, a Bagy abre a janela "Produto adicionado ao carrinho!":
+   o aviso entra dentro dessa janela e o botao "Continuar comprando" vira "Escolher mais 1 peca".
+   Quando a janela fecha, a barra fica embaixo da tela.
+   Kits (produtos com URL /kit-..., aba Kit Basicos) nao contam.
+   A Bagy nao roda scripts no carrinho e no checkout: o aviso aparece nas outras paginas.
+   Regra conferida no carrinho em 28/11: a cada 3 pecas, a de menor valor sai gratis, sem cupom (6 pecas = 2 gratis).
+   Para desligar: apague o script. Depois do FIM ele nao faz nada. */
+(function () {
+  /* ====== AJUSTE AQUI ====== */
+  var FIM = new Date("2026-11-30T23:59:59-03:00");
+  var A_CADA = 3;                       // compre 2, leve 3
+  var NAO_CONTA = ["kit-"];             // comeco da URL dos produtos fora da promocao (aba Kit Basicos)
+  var LOJA = 117607;                    // id da loja na Bagy
+  /* ========================= */
+
+  if (new Date() > FIM) return;
+  if (/\/(carrinho|checkout)/.test(location.pathname)) return;
+
+  var css = document.createElement("style");
+  css.textContent =
+    ".mrn-av{position:fixed;left:50%;bottom:20px;transform:translate(-50%,calc(100% + 140px));opacity:0;visibility:hidden;pointer-events:none;z-index:2147483000;width:calc(100% - 24px);max-width:520px;background:#0B0B0B;color:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.35);padding:12px 44px 12px 16px;font-size:14px;line-height:1.35;transition:transform .35s ease,opacity .35s ease,visibility 0s linear .35s;font-family:inherit}" +
+    ".mrn-av.on{transform:translate(-50%,0);opacity:1;visibility:visible;pointer-events:auto;transition:transform .35s ease,opacity .35s ease,visibility 0s}" +
+    ".mrn-av.pop{animation:mrnPop .5s ease}" +
+    "@keyframes mrnPop{0%{transform:translate(-50%,0) scale(.92)}60%{transform:translate(-50%,0) scale(1.04)}100%{transform:translate(-50%,0) scale(1)}}" +
+    ".mrn-av-l{display:flex;align-items:center;gap:12px}" +
+    ".mrn-av-d{display:flex;gap:5px;flex:none}" +
+    ".mrn-av-d i{width:22px;height:22px;border-radius:50%;border:2px solid #F48FBF;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;font-weight:700;color:#0B0B0B}" +
+    ".mrn-av-d i.ok{background:#F48FBF}" +
+    ".mrn-av-d i.free{border-style:dashed;color:#F48FBF;font-size:9px;width:auto;padding:0 6px;border-radius:11px;letter-spacing:.04em}" +
+    ".mrn-av-t b{color:#F48FBF}" +
+    ".mrn-av-t small{display:block;color:#aaa;font-size:12px;margin-top:2px}" +
+    ".mrn-av-b{display:none;gap:8px;margin-top:10px}" +
+    ".mrn-av.big .mrn-av-b{display:flex}" +
+    ".mrn-av-b a{flex:1;text-align:center;padding:9px 8px;border-radius:8px;font-size:13px;font-weight:700;text-decoration:none!important;cursor:pointer}" +
+    ".mrn-av-b .s{background:#F48FBF;color:#0B0B0B!important}" +
+    ".mrn-av-b .c{border:1px solid #555;color:#fff!important}" +
+    ".mrn-av-x{position:absolute;top:6px;right:8px;background:none;border:0;color:#999;font-size:22px;line-height:1;cursor:pointer;padding:4px}" +
+    "@media(max-width:767px){.mrn-av{bottom:86px;font-size:13px}}" +
+    ".modal-open .mrn-av{display:none!important}" +
+    ".mrn-av-m{background:#0B0B0B;color:#fff;border-radius:12px;padding:14px 16px;margin:0 20px 6px;text-align:left;font-size:14px;line-height:1.35}" +
+    ".mrn-av-m .mrn-av-l{justify-content:center}" +
+    /* celular: bolinhas em cima, texto embaixo, sem a linha pequena, e menos espaco vazio na janela da Bagy */
+    "@media(max-width:767px){" +
+      ".mrn-av-m{margin:0 12px 2px;padding:12px;font-size:15px;text-align:center}" +
+      ".mrn-av-m .mrn-av-l{flex-direction:column;gap:8px}" +
+      ".mrn-av-m .mrn-av-t small{display:none}" +
+      "#cart-redirect-modal .cart-redirect-modal .p-5{padding:14px 16px!important}" +
+      "#cart-redirect-modal .cart-redirect-modal .mt-4{margin-top:10px!important}" +
+    "}";   /* no celular, acima do botao do WhatsApp */
+  document.head.appendChild(css);
+
+  var bar, ultimoN = null, timer;
+
+  function token() { var m = document.cookie.match(/(?:^|; )_dc_cart=([^;]+)/); return m ? m[1] : null; }
+  function api() { return (window.shop_ctx && window.shop_ctx.api_checkout_url) || "https://api-checkout.app.dooca.store/checkout"; }
+  function conta(item) {
+    var slug = (item.slug || "").toLowerCase();
+    for (var i = 0; i < NAO_CONTA.length; i++) if (slug.indexOf(NAO_CONTA[i]) === 0) return false;
+    return true;
+  }
+
+  function lerCarrinho(cb) {
+    var t = token();
+    if (!t) { cb(0); return; }
+    var x = new XMLHttpRequest();
+    x.open("GET", api() + "/carts/" + t + "/simple");
+    x.setRequestHeader("shopid", String(LOJA));
+    x.onload = function () {
+      try {
+        var c = JSON.parse(x.responseText), n = 0;
+        for (var i = 0; i < (c.items || []).length; i++) if (conta(c.items[i])) n += c.items[i].quantity || 1;
+        cb(n);
+      } catch (e) { cb(null); }
+    };
+    x.onerror = function () { cb(null); };
+    x.send();
+  }
+
+  function bolinhas(resto, completo) {
+    var h = "";
+    for (var i = 1; i <= A_CADA; i++) {
+      if (completo || i <= resto) h += '<i class="ok">' + (i === A_CADA ? "\u2713" : "") + "</i>";
+      else h += i === A_CADA ? '<i class="free">GR\u00c1TIS</i>' : "<i></i>";
+    }
+    return '<div class="mrn-av-d">' + h + "</div>";
+  }
+
+  function montar(n, depoisDeComprar) {
+    if (!bar) {
+      bar = document.createElement("div");
+      bar.className = "mrn-av";
+      bar.setAttribute("role", "status");
+      document.body.appendChild(bar);
+    }
+    var resto = n % A_CADA, gratis = Math.floor(n / A_CADA), txt;
+    if (resto === 0) {
+      txt = "<b>Voc\u00ea ganhou " + gratis + (gratis > 1 ? " pe\u00e7as gr\u00e1tis!" : " pe\u00e7a gr\u00e1tis!") + "</b>" +
+        "<small>A de menor valor sai de gra\u00e7a no carrinho. Leve mais " + A_CADA + " e ganhe outra.</small>";
+    } else {
+      var falta = A_CADA - resto;
+      txt = falta === 1
+        ? "Falta s\u00f3 <b>1 pe\u00e7a</b> para voc\u00ea ganhar <b>1 GR\u00c1TIS!</b><small>Compre 2, leve 3: a de menor valor sai de gra\u00e7a no carrinho.</small>"
+        : "Adicione mais <b>" + falta + " pe\u00e7as</b> e a 3\u00aa sai <b>GR\u00c1TIS</b><small>Vale para qualquer pe\u00e7a, menos os Kit B\u00e1sicos.</small>";
+    }
+    bar.innerHTML = '<button class="mrn-av-x" aria-label="Fechar">\u00d7</button>' +
+      '<div class="mrn-av-l">' + bolinhas(resto, resto === 0) + '<div class="mrn-av-t">' + txt + "</div></div>" +
+      '<div class="mrn-av-b"><a class="c">Continuar comprando</a><a class="s" href="/carrinho">Ver carrinho</a></div>';
+    bar.querySelector(".mrn-av-x").onclick = function () { fechar(true); };
+    bar.querySelector(".mrn-av-b .c").onclick = function () { bar.classList.remove("big"); };
+    noModal(resto, txt);
+    bar.classList.toggle("big", !!depoisDeComprar);
+    bar.classList.add("on");
+    if (depoisDeComprar) { bar.classList.remove("pop"); void bar.offsetWidth; bar.classList.add("pop"); }
+    clearTimeout(timer);
+    if (resto === 0) timer = setTimeout(function () { fechar(false); }, 7000);          /* parabens some sozinho */
+    else if (depoisDeComprar) timer = setTimeout(function () { bar.classList.remove("big"); }, 8000);
+  }
+
+  /* a Bagy copia o modelo da janela para dentro de #cart-redirect-modal ao abrir: usar a copia visivel */
+  function janela() {
+    return document.querySelector("#cart-redirect-modal .cart-redirect-modal") || document.querySelector(".modal .cart-redirect-modal");
+  }
+
+  /* aviso dentro da janela "Produto adicionado ao carrinho!" da Bagy */
+  function noModal(resto, txt) {
+    var m = janela();
+    if (!m) return;
+    var velho = m.querySelector(".mrn-av-m");
+    if (velho) velho.parentNode.removeChild(velho);
+    var box = document.createElement("div");
+    box.className = "mrn-av-m";
+    box.innerHTML = '<div class="mrn-av-l">' + bolinhas(resto, resto === 0) + '<div class="mrn-av-t">' + txt + "</div></div>";
+    var h2 = m.querySelector("h2");
+    var linha = h2 ? h2.parentNode : null;
+    if (linha && linha.parentNode) linha.parentNode.insertBefore(box, linha.nextSibling); else m.insertBefore(box, m.firstChild);
+    var bt = m.querySelector(".cart-redirect-continue span");
+    if (bt) {
+      if (!bt.getAttribute("data-orig")) bt.setAttribute("data-orig", bt.textContent);
+      var falta = A_CADA - resto;
+      bt.textContent = resto === 0 ? bt.getAttribute("data-orig") : (falta === 1 ? "Escolher mais 1 pe\u00e7a" : "Escolher mais " + falta + " pe\u00e7as");
+    }
+  }
+
+  function fechar(daCliente) {
+    if (!bar) return;
+    bar.classList.remove("on", "big", "pop");
+    if (daCliente) { try { sessionStorage.setItem("mrnAvFechado", String(ultimoN)); } catch (e) {} }
+  }
+
+  function atualizar(depoisDeComprar) {
+    lerCarrinho(function (n) {
+      if (n === null) return;                                   /* nao conseguiu ler: nao mostra nada */
+      var cresceu = ultimoN !== null && n > ultimoN;
+      ultimoN = n;
+      if (n === 0) { fechar(false); return; }
+      var fechado = null;
+      try { fechado = sessionStorage.getItem("mrnAvFechado"); } catch (e) {}
+      if (!cresceu && !depoisDeComprar && fechado === String(n)) return;   /* cliente fechou e nada mudou */
+      if (!cresceu && !depoisDeComprar && n % A_CADA === 0) return;        /* ao abrir a pagina com 3, 6...: nao insiste */
+      montar(n, cresceu || depoisDeComprar);
+    });
+  }
+
+  function iniciar() {
+    atualizar(false);
+    /* quando o numero do carrinho no topo muda (cliente clicou em Comprar), le de novo */
+    var ultimoBadge = null;
+    setInterval(function () {
+      var b = document.querySelector(".nav-badge");
+      var v = b ? b.textContent.trim() : null;
+      var m = janela();
+      var aberta = m && !!m.offsetParent;
+      var novaJanela = aberta && !m.getAttribute("data-mrn");
+      if (m && !aberta) m.removeAttribute("data-mrn");          /* janela fechou: na proxima abertura le de novo */
+      if (novaJanela) m.setAttribute("data-mrn", "1");
+      if (novaJanela) atualizar(true);                           /* janela "Produto adicionado" = acabou de comprar */
+      else if (ultimoBadge !== null && v !== ultimoBadge) atualizar(false);   /* aumenta so se o carrinho cresceu */
+      ultimoBadge = v;
+    }, 700);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar); else iniciar();
+})();
+</script>

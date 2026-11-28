@@ -22,6 +22,7 @@
 - `pessoas.md` — sócios, equipe, quem cuida de quê, contatos externos
 - `precos/<data>_<loja>-<tema>-antes.csv` — preços salvos antes de uma mudança em lote (para poder voltar)
 - `analises/<data>_<tema>.md` — análises de vendas, margem, promoções e ads (relatórios completos; o log aponta para elas)
+- `site/<data>_script-<tema>.html` — scripts prontos para colar na Bagy (Scripts), com o que fazem e como desligar; `site/banners-black-friday/` — banners da Black (molde.html + PNGs)
 - `log/AAAA/MM/` — diário de ações, análises e decisões (buscar por etiqueta)
 
 ## Ferramentas
@@ -42,3 +43,4 @@ Detalhes, quem precisa e como conectar em cada ferramenta: `integracoes.md`.
 - **Emori** — análises e ações nos marketplaces (ML, Shopee, TikTok, Amazon)
 - **Bling** (ERP) — produtos, variações, kits (composição), estoque, pedidos, NF-e. Não publica nos canais: isso é feito no Bling ou via Emori
 - **NFE DAH** — ponte marketplaces ↔ Bling: vínculos produto↔loja e anúncios
+- **Clent** — CRM do site (Bagy): segmentos de clientes, campanhas e modelos de WhatsApp, carrinho abandonado, Pix pendente, Laura (atendente IA)

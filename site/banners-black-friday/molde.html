@@ -1,0 +1,150 @@
+<!doctype html>
+<!-- Molde dos banners da Black (faixa das categorias). Renderizado com Chrome headless:
+     molde.html?op=a|b|c&f=d|m   (d = computador 1920x300, m = celular 800x300) -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700;800&display=block" rel="stylesheet">
+<style>
+:root{--rosa:#F48FBF;--rosa2:#FBC3DC;--preto:#0B0B0B}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#000}
+.b{position:relative;overflow:hidden;font-family:Montserrat,sans-serif;color:#fff;background:var(--preto);display:flex;align-items:center}
+.d{width:1920px;height:300px}.m{width:800px;height:300px}.v{width:820px;height:1000px}.h{width:1580px;height:450px}
+/* tecido: faixas de luz suaves como o seda do banner da home */
+.seda{position:absolute;inset:0;
+ background:
+  radial-gradient(60% 140% at 30% 120%,rgba(255,255,255,.10),transparent 60%),
+  radial-gradient(45% 120% at 70% -20%,rgba(255,255,255,.08),transparent 60%),
+  linear-gradient(115deg,transparent 30%,rgba(255,255,255,.05) 42%,transparent 50%,rgba(255,255,255,.04) 62%,transparent 70%),
+  #0B0B0B}
+/* fita "BLACK FRIDAY SALE" */
+.fita{position:absolute;white-space:nowrap;background:#111;color:var(--rosa);font-weight:800;font-size:15px;letter-spacing:.12em;padding:6px 0;transform:rotate(28deg);box-shadow:0 2px 8px rgba(0,0,0,.6)}
+.cont{position:relative;z-index:2;width:100%;height:100%;display:flex;align-items:center}
+.pill{background:var(--rosa);color:#111;font-weight:500;padding:6px 14px;border-radius:2px;white-space:nowrap}
+.pill b{font-weight:700}
+.bf{color:var(--rosa);font-weight:800;line-height:.92;letter-spacing:.01em}
+.sep{width:1px;background:rgba(255,255,255,.25);align-self:stretch;margin:70px 0}
+</style></head>
+<body>
+<div id="r"></div>
+<script>
+var q=new URLSearchParams(location.search), op=q.get('op')||'a', f=q.get('f')||'d';
+var FITA='BLACK FRIDAY SALE · '.repeat(12);
+var T={
+/* A — faixa clássica: a mesma mensagem da home, achatada */
+a_d:`<div class="seda"></div>
+ <div class="fita" style="right:-150px;top:34px;width:620px">${FITA}</div>
+ <div class="cont" style="justify-content:center;gap:70px">
+  <div class="bf" style="font-size:64px">BLACK<br>FRIDAY</div>
+  <div class="sep"></div>
+  <div style="text-align:center;line-height:1">
+   <div style="font-size:40px;font-weight:400">compre 2</div>
+   <div style="font-size:104px;font-weight:300;letter-spacing:.02em">LEVE <span style="color:var(--rosa2)">3</span></div>
+  </div>
+  <div class="sep"></div>
+  <div style="display:flex;flex-direction:column;gap:14px;align-items:flex-start">
+   <div style="font-size:28px;font-weight:500;letter-spacing:.04em">EM TODO O SITE</div>
+   <div class="pill" style="font-size:20px">Exceto a aba <b>Kit Básicos</b></div>
+  </div>
+ </div>`,
+a_m:`<div class="seda"></div>
+ <div class="fita" style="right:-150px;top:14px;width:420px;font-size:12px">${FITA}</div>
+ <div class="cont" style="justify-content:center;gap:34px">
+  <div class="bf" style="font-size:46px">BLACK<br>FRIDAY</div>
+  <div style="text-align:left;line-height:1">
+   <div style="font-size:30px;font-weight:400">compre 2</div>
+   <div style="font-size:78px;font-weight:300">LEVE <span style="color:var(--rosa2)">3</span></div>
+   <div class="pill" style="font-size:16px;display:inline-block;margin-top:12px">Em todo o site · exceto <b>Kit Básicos</b></div>
+  </div>
+ </div>`,
+
+/* A no padrão do carrossel da Bagy para celular (820x1000, igual ao banner da home) */
+a_v:`<div class="seda" style="background:
+  radial-gradient(80% 50% at 20% 85%,rgba(255,255,255,.10),transparent 60%),
+  radial-gradient(70% 45% at 85% 10%,rgba(255,255,255,.09),transparent 60%),
+  linear-gradient(150deg,transparent 25%,rgba(255,255,255,.05) 38%,transparent 48%,rgba(255,255,255,.04) 62%,transparent 72%),#0B0B0B"></div>
+ <div class="fita" style="right:-170px;top:70px;width:640px;font-size:17px">${FITA}</div>
+ <div class="fita" style="right:-215px;top:118px;width:640px;font-size:17px">${FITA}</div>
+ <div class="cont" style="flex-direction:column;justify-content:center;text-align:center;gap:0">
+  <div class="bf" style="font-size:112px">BLACK<br>FRIDAY</div>
+  <div style="width:120px;height:2px;background:rgba(255,255,255,.3);margin:54px 0 46px"></div>
+  <div style="font-size:60px;font-weight:400;line-height:1">compre 2</div>
+  <div style="font-size:178px;font-weight:300;line-height:1;letter-spacing:.02em">LEVE <span style="color:var(--rosa2)">3</span></div>
+  <div style="font-size:36px;font-weight:500;letter-spacing:.06em;margin-top:46px">EM TODO O SITE</div>
+  <div class="pill" style="font-size:28px;margin-top:20px;padding:9px 20px">Exceto a aba <b>Kit Básicos</b></div>
+ </div>`,
+
+/* A no padrão do carrossel da Bagy para computador (1580x450, igual ao banner da home) */
+a_h:`<div class="seda" style="background:
+  radial-gradient(55% 120% at 25% 110%,rgba(255,255,255,.10),transparent 60%),
+  radial-gradient(45% 110% at 75% -10%,rgba(255,255,255,.09),transparent 60%),
+  linear-gradient(115deg,transparent 28%,rgba(255,255,255,.05) 40%,transparent 50%,rgba(255,255,255,.04) 62%,transparent 72%),#0B0B0B"></div>
+ <div class="fita" style="right:-170px;top:40px;width:620px;font-size:16px">${FITA}</div>
+ <div class="fita" style="right:-215px;top:86px;width:620px;font-size:16px">${FITA}</div>
+ <div class="cont" style="justify-content:center;gap:52px">
+  <div class="bf" style="font-size:80px">BLACK<br>FRIDAY</div>
+  <div class="sep" style="margin:120px 0"></div>
+  <div style="text-align:center;line-height:1">
+   <div style="font-size:46px;font-weight:400">compre 2</div>
+   <div style="font-size:128px;font-weight:300;letter-spacing:.02em">LEVE <span style="color:var(--rosa2)">3</span></div>
+  </div>
+  <div class="sep" style="margin:120px 0"></div>
+  <div style="display:flex;flex-direction:column;gap:18px;align-items:flex-start">
+   <div style="font-size:30px;font-weight:500;letter-spacing:.05em">EM TODO O SITE</div>
+   <div class="pill" style="font-size:21px;padding:7px 16px">Exceto a aba <b>Kit Básicos</b></div>
+  </div>
+ </div>`,
+
+/* B — "3ª peça grátis": mesma oferta, contada como grátis */
+b_d:`<div class="seda"></div>
+ <div class="cont" style="justify-content:center;gap:60px">
+  <div style="text-align:right">
+   <div class="bf" style="font-size:30px;letter-spacing:.18em">BLACK FRIDAY</div>
+   <div style="font-size:30px;font-weight:400;margin-top:8px">leve 3, pague 2</div>
+  </div>
+  <div style="display:flex;align-items:center;gap:26px">
+   <div style="font-size:170px;font-weight:800;color:var(--rosa);line-height:.8">3<span style="font-size:.38em;vertical-align:.95em;text-decoration:underline;text-underline-offset:6px">a</span></div>
+   <div style="line-height:.95">
+    <div style="font-size:76px;font-weight:300">PEÇA</div>
+    <div style="font-size:76px;font-weight:800">GRÁTIS</div>
+   </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start;max-width:420px">
+   <div style="font-size:22px;font-weight:400;line-height:1.3">Escolha 3 peças<br>e pague só 2</div>
+   <div class="pill" style="font-size:18px">Em todo o site · exceto <b>Kit Básicos</b></div>
+  </div>
+ </div>`,
+b_m:`<div class="seda"></div>
+ <div class="cont" style="justify-content:center;gap:22px">
+  <div style="font-size:150px;font-weight:800;color:var(--rosa);line-height:.8">3<span style="font-size:.38em;vertical-align:.95em;text-decoration:underline;text-underline-offset:5px">a</span></div>
+  <div>
+   <div class="bf" style="font-size:20px;letter-spacing:.16em">BLACK FRIDAY</div>
+   <div style="line-height:.95;margin-top:4px"><span style="font-size:52px;font-weight:300">PEÇA </span><span style="font-size:52px;font-weight:800">GRÁTIS</span></div>
+   <div style="font-size:21px;margin-top:8px">leve 3, pague 2</div>
+   <div class="pill" style="font-size:14px;display:inline-block;margin-top:10px">Todo o site · exceto <b>Kit Básicos</b></div>
+  </div>
+ </div>`,
+
+/* C — últimos dias: urgência, rosa chapado */
+c_d:`<div style="position:absolute;inset:0;background:var(--rosa)"></div>
+ <div class="fita" style="left:-60px;top:-6px;width:2100px;transform:rotate(0);background:#0B0B0B;font-size:14px;padding:7px 0">${FITA.repeat(3)}</div>
+ <div class="fita" style="left:-60px;bottom:-6px;top:auto;width:2100px;transform:rotate(0);background:#0B0B0B;font-size:14px;padding:7px 0">${FITA.repeat(3)}</div>
+ <div class="cont" style="justify-content:center;gap:56px;color:#0B0B0B">
+  <div style="font-size:30px;font-weight:800;letter-spacing:.16em;text-align:right;line-height:1.2">ÚLTIMOS<br>DIAS</div>
+  <div style="font-size:112px;font-weight:800;letter-spacing:-.01em;line-height:1">COMPRE 2, LEVE 3</div>
+  <div style="text-align:left;line-height:1.25">
+   <div style="font-size:26px;font-weight:700">Black Friday<br>até segunda, 30/11</div>
+   <div style="font-size:17px;font-weight:500;margin-top:6px">Todo o site · exceto Kit Básicos</div>
+  </div>
+ </div>`,
+c_m:`<div style="position:absolute;inset:0;background:var(--rosa)"></div>
+ <div class="fita" style="left:-40px;top:-4px;width:900px;transform:rotate(0);background:#0B0B0B;font-size:12px">${FITA}</div>
+ <div class="fita" style="left:-40px;bottom:-4px;top:auto;width:900px;transform:rotate(0);background:#0B0B0B;font-size:12px">${FITA}</div>
+ <div class="cont" style="flex-direction:column;justify-content:center;color:#0B0B0B;text-align:center;line-height:1">
+  <div style="font-size:22px;font-weight:800;letter-spacing:.18em">ÚLTIMOS DIAS · ATÉ 30/11</div>
+  <div style="font-size:66px;font-weight:800;margin:14px 0 16px;white-space:nowrap">COMPRE 2, LEVE 3</div>
+  <div style="font-size:17px;font-weight:600">Black Friday em todo o site · exceto Kit Básicos</div>
+ </div>`
+};
+var r=document.getElementById('r'); r.className='b '+f; r.innerHTML=T[op+'_'+f];
+</script>
+</body></html>

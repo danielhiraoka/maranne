@@ -1,0 +1,148 @@
+<script>
+/* Maranne - Black Friday no site (Bagy) - 28/11/2026
+   Cola em: Bagy > Scripts > Rodape - Categoria: Essencial (para rodar mesmo se a cliente recusar cookies)
+   Faz 4 coisas:
+   1. Troca a tarja do topo (cupom BEMVINDAMRN) pela da Black, com contagem regressiva.
+   2. Na pagina de produto, logo abaixo do preco: "Levando 3, cada um sai por R$ X" (caixa rosa que pulsa 3 vezes ao aparecer).
+   3. Nas vitrines (home, categoria, busca): selo "LEVE 3 PAGUE 2" na foto de cada produto.
+   4. Nas categorias: troca o titulo grande pelo banner da Black (o h1 continua no codigo, bom para o Google).
+   Produtos da aba Kit Basicos (/combos, todos com URL /kit-...) ficam de fora.
+   Texto so com caracteres simples (acentos em \u00e7 etc.) para nao corromper ao copiar e colar.
+   Para desligar depois da campanha: apague o script (tudo volta sozinho ao normal). */
+(function () {
+  /* ====== AJUSTE AQUI ====== */
+  var FIM = new Date("2026-11-30T23:59:59-03:00");     // fim da oferta (horario de Brasilia)
+  var TARJA = "BLACK FRIDAY \u00b7 COMPRE 2, LEVE 3";
+  var TARJA_LINK = "/";                                  // para onde a tarja leva
+  var SELO = "LEVE 3 PAGUE 2";
+  var EXCLUIR = ["/kit-", "/combos"];                    // fora da promocao: aba Kit Basicos
+  var BANNER_PC = "https://cdn.dooca.store/117607/files/opcao-b-computador-1920x300-wgw1b.png?v=1795893741";  // 1920x300 (vazio = nao troca o titulo)
+  var BANNER_CEL = "https://cdn.dooca.store/117607/files/opcao-b-celular-800x300-3swnm.png?v=1795893741";    // 800x300
+  /* ========================= */
+
+  if (new Date() > FIM) return;                          // depois do fim, nao faz nada
+
+  var css = document.createElement("style");
+  css.textContent =
+    ".mrn-bf{background:#0A0A09;color:#fff;text-align:center;font-size:13px;font-weight:600;line-height:1.3;letter-spacing:.04em;padding:9px 12px;display:block;text-decoration:none!important}" +
+    ".mrn-bf:hover{color:#fff}.mrn-bf *{text-decoration:none!important}" +
+    ".mrn-bf-s:before{content:' \u00b7 '}" +
+    "@media(max-width:600px){.mrn-bf-s{display:block;font-size:12px;margin-top:2px}.mrn-bf-s:before{content:none}}" +
+    ".mrn-bf b{color:#F2C14E;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}" +
+    ".mrn-bf-box{border:1.5px solid #F48FBF;border-radius:8px;padding:12px 14px;margin:-24px 0 24px;font-size:14px;line-height:1.4;color:#0A0A09;background:#FFF2F8}" +
+    /* pulsa 3 vezes quando a caixa aparece na tela e para (piscar sem parar cansa e vira "anuncio") */
+    ".mrn-bf-box.brilha{animation:mrnBrilho 1.1s ease-in-out 3}" +
+    "@keyframes mrnBrilho{0%,100%{box-shadow:0 0 0 0 rgba(244,143,191,0);transform:scale(1)}50%{box-shadow:0 0 0 7px rgba(244,143,191,.45);transform:scale(1.015)}}" +
+    "@media(prefers-reduced-motion:reduce){.mrn-bf-box.brilha{animation:none}}" +
+    ".mrn-bf-box strong{display:block;font-size:12px;letter-spacing:.08em;margin-bottom:2px}" +
+    ".mrn-bf-box em{font-style:normal;font-weight:700;font-size:16px}" +
+    ".mrn-bf-box small{display:block;color:#6b6b6b;margin-top:4px;font-size:12px}" +
+    ".mrn-bf-cat{display:block;width:100%;height:auto}.mrn-bf-cat img{display:block;width:100%;height:auto}" +
+    ".mrn-bf-h1{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}" +
+    ".mrn-bf-selo{position:absolute;top:8px;left:8px;z-index:2;background:#0A0A09;color:#fff;font-size:10px;font-weight:700;line-height:1;letter-spacing:.06em;padding:6px 8px;border-radius:3px;pointer-events:none}";
+  document.head.appendChild(css);
+
+  function excluido(url) {
+    url = (url || "").toLowerCase();
+    for (var i = 0; i < EXCLUIR.length; i++) if (url.indexOf(EXCLUIR[i]) > -1) return true;
+    return false;
+  }
+  function brl(v) { return "R$ " + v.toFixed(2).replace(".", ","); }
+  function faltam() {
+    var s = Math.max(0, Math.floor((FIM - new Date()) / 1000));
+    var d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
+    var p = function (n) { return (n < 10 ? "0" : "") + n; };
+    return (d > 0 ? d + "d " : "") + p(h) + ":" + p(m) + ":" + p(x);
+  }
+
+  /* 1. Tarja do topo */
+  function tarja() {
+    var tops = document.querySelectorAll(".text-top");
+    for (var i = 0; i < tops.length; i++) {
+      if (tops[i].getAttribute("data-mrn")) continue;
+      tops[i].setAttribute("data-mrn", "1");
+      tops[i].style.background = "#0A0A09";
+      tops[i].innerHTML = '<a class="mrn-bf" href="' + TARJA_LINK + '">' + TARJA +
+        '<span class="mrn-bf-s">TERMINA EM <b class="mrn-bf-t">' + faltam() + "</b></span></a>";
+    }
+  }
+
+  /* 2. Pagina de produto */
+  function produto() {
+    var info = document.getElementById("product-info");
+    if (!info || excluido(location.pathname)) return;
+    var precoEl = info.querySelector(".product-price-final .total");
+    var alvo = info.querySelector(".product-action-price");
+    if (!precoEl || !alvo) return;
+    var preco = parseFloat(precoEl.textContent.replace(/[^\d,]/g, "").replace(",", "."));
+    if (!preco) return;
+    var box = info.querySelector(".mrn-bf-box");
+    if (!box) {
+      box = document.createElement("div");
+      box.className = "mrn-bf-box";
+      alvo.parentNode.insertBefore(box, alvo.nextSibling);
+    }
+    var html = "<strong>BLACK FRIDAY \u00b7 COMPRE 2, LEVE 3</strong>" +
+      "Levando 3, cada um sai por <em>" + brl(preco * 2 / 3) + "</em>" +
+      "<small>3 iguais por " + brl(preco * 2) + ". Pode misturar modelos, cores e tamanhos: a pe\u00e7a de menor valor sai gr\u00e1tis no carrinho, sem cupom.</small>";
+    if (box.getAttribute("data-p") !== String(preco)) { box.innerHTML = html; box.setAttribute("data-p", String(preco)); }
+    if (!box.getAttribute("data-obs")) {                   /* pulsar so quando a cliente chegar na caixa (no celular fica abaixo das fotos) */
+      box.setAttribute("data-obs", "1");
+      if ("IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function (es) {
+          for (var k = 0; k < es.length; k++) if (es[k].isIntersecting) { es[k].target.classList.add("brilha"); io.disconnect(); }
+        }, { threshold: 0.6 });
+        io.observe(box);
+      } else box.classList.add("brilha");
+    }
+  }
+
+  /* 3. Selo nas vitrines */
+  function selos() {
+    var links = document.querySelectorAll("a.product-link");
+    for (var i = 0; i < links.length; i++) {
+      var fig = links[i].querySelector("figure.product-image");
+      if (!fig || fig.querySelector(".mrn-bf-selo") || excluido(links[i].getAttribute("href"))) continue;
+      var s = document.createElement("span");
+      s.className = "mrn-bf-selo";
+      s.textContent = SELO;
+      fig.appendChild(s);
+    }
+  }
+
+  /* 4. Banner no lugar do titulo da categoria */
+  function categoria() {
+    if (!BANNER_PC || excluido(location.pathname)) return;    // na propria aba Kit Basicos nao mostra
+    var caixa = document.querySelector(".collection-banner");
+    if (!caixa || caixa.getAttribute("data-mrn")) return;
+    var h1 = caixa.querySelector("h1");
+    var bloco = h1 ? h1.parentNode : null;
+    if (!bloco) return;
+    caixa.setAttribute("data-mrn", "1");
+    h1.className += " mrn-bf-h1";
+    bloco.className = bloco.className.replace(/\bp-5\b/, "p-0");
+    var a = document.createElement("a");
+    a.className = "mrn-bf-cat";
+    a.href = location.pathname;                          // continua na categoria (so desce para os produtos)
+    a.innerHTML = '<picture><source media="(max-width:767px)" srcset="' + (BANNER_CEL || BANNER_PC) + '">' +
+      '<img src="' + BANNER_PC + '" alt="Black Friday: compre 2, leve 3 em todo o site" width="1920" height="300"></picture>';
+    a.onclick = function (e) { e.preventDefault(); var c = document.querySelector(".collection-content"); if (c) c.scrollIntoView({ behavior: "smooth" }); };
+    bloco.appendChild(a);
+  }
+
+  function tudo() { tarja(); produto(); selos(); categoria(); }
+  function iniciar() {
+    tudo();
+    var agendado = false;
+    new MutationObserver(function () {                   // vitrine com "carregar mais", troca de variacao
+      if (agendado) return; agendado = true;
+      setTimeout(function () { agendado = false; tudo(); }, 300);
+    }).observe(document.body, { childList: true, subtree: true });
+    setInterval(function () {
+      var t = document.querySelectorAll(".mrn-bf-t");
+      for (var i = 0; i < t.length; i++) t[i].textContent = faltam();
+    }, 1000);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar); else iniciar();
+})();
+</script>
