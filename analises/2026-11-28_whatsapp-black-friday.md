@@ -80,4 +80,4 @@ Por que assim: copia o formato do único modelo que funcionou (pergunta no final
 6. UTM em todos os links e 10% de grupo de controle.
 
 ## Medir (terça, 01/12)
-Na Clent: `desempenho_campanhas` de 29–30/11 (conversão de quem recebeu × grupo de controle). No GA4: sessões e compras de `utm_source=whatsapp`. Registrar no log se a conversão de cada onda passou de 1%, o que vira regra para a 12.12 e para o Natal.
+Tudo pela Clent (decisão do daniel em 29/11: **não usar o GA4**). `desempenho_campanhas` de 29–30/11 (conversão de quem recebeu × grupo de controle) e o pixel da Clent (`navegacao_resumo`, período "ontem"): visitas da origem whatsapp/bf26, sacola, compra e a página de entrada /news. O pixel só mostra dias fechados, então o dia 29/11 aparece a partir da madrugada de 30/11. Base para comparar (pixel, 22–28/11): /news com 354 entradas, 18,1% de sacola e 1,41% de compra; domingo 22/11 com 4.467 visitas, 103 pedidos e 2,31% de conversão. Registrar no log se a conversão de cada onda passou de 1%, o que vira regra para a 12.12 e para o Natal.
