@@ -1,1 +1,1 @@
-feitos: B0HT1GP5F2 B0HT1F2RHK + fila.txt índices 0-54 e 77-306. Próximo: fila-ok.txt índice >= 307
+CONCLUÍDO: 461 de 461 (fila-ok.txt inteira + B0HT1GP5F2 e B0HT1F2RHK). Recusados: sem-list-price.txt (36). Pantacourt 1975003 recusada pela Emori (bottoms_size).

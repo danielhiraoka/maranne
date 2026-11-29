@@ -50,7 +50,7 @@ Migrada do log em 2026-11-12. Os itens abaixo estavam abertos **segundo o log**;
 
 ## Amazon
 
-- 2026-11-29 · daniel · Atributos Amazon: faltam 393 ASINs da fila (`analises/2026-11-29_atributos-amazon/fila-ok.txt`, a partir do índice em `progresso.txt`); 36 anúncios antigos da 2007113 recusados por falta do preço sugerido (list_price) — decidir; 16 kits 2007113 em ANTENNA, pantacourt 1975003, pijama 20102010 → log 2026-11-29 13:59
+- 2026-11-29 · daniel · Atributos Amazon: os 461 de blusa/camisa foram gravados. Falta: preço sugerido (list_price) em 36 anúncios antigos da 2007113 + pijama 20102010 + túnica 2007113Kit23P (sem ele a Amazon recusa qualquer mudança) — decidir o valor; pantacourt 1975003 (bottoms_size P/M/G): a Emori manda campos que a Amazon recusa, reportar à Emori ou fazer no Seller Central; 16 kits 2007113 na categoria ANTENNA; conferir a gola da alcinha 231747 (gravei Decote redondo) → log 2026-11-29 15:25
 - 2026-11-04 · daniel · 2605084: decidir o preço (vínculo 44,90 × Amazon 39,90) e ver se sai de inactive/estoque 0 → log 2026-11-04 20:07
 - 2026-11-04 · daniel · 25343Kit3: estoque chegou? Origem dos R$ 103,21; quais 4 SKUs vinculados não estão no anúncio; corrigir a imagem → log 2026-11-04 20:27 e 2026-11-05 13:02
 - 2026-11-04 · daniel · Tule 1911283ZebraPreta: título saiu "Camisa" e pode faltar o aviso de top não incluído; conferir variações (SKUs com ç), preço e estoque → log 2026-11-04 20:34

@@ -8,3 +8,4 @@ Fonte: Emori `get_problemas_anuncios` (marketplace amazon, active + paused), avi
 - **Recusados (36, em `sem-list-price.txt`):** anúncios antigos da camiseta 2007113 (B0D5…/B0D6…). A Amazon não aceita nada nesses enquanto faltar o "Preço sugerido sem impostos" (list_price, erro 99022). Resolver isso é mexer em preço: decidir antes.
 - Fora desta rodada: 16 kits 2007113 com categoria ANTENNA (pede antena, canais…; precisa trocar categoria), 3 da pantacourt 1975003 (bottoms_size), 2 do pijama 20102010 e 1 TUNIC.
 - Conferido: B0HT1GP5F2 saiu da lista de faltando 15 min depois de gravar.
+- **Concluído em 29/11 15:25:** os 461 aceitos foram gravados (nenhuma recusa nova). Pantacourt 1975003 recusada: a Emori envia bottoms_size com campos extras (height_type/body_type) que a Amazon não aceita. Pijama 20102010 e túnica 2007113Kit23P têm o mesmo bloqueio de list_price dos 36.
