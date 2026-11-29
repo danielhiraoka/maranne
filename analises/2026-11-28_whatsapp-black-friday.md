@@ -25,7 +25,7 @@ Pedido do daniel: disparo de WhatsApp para a Black do site (Compre 2 Leve 3, at�
 - **Recuperação de carrinho (automática)** é o que mais vende: 587 pedidos e R$ 82.031 em 90 dias. Nos últimos 7 dias foram 272 carrinhos abandonados (R$ 31.663), com 5,9% recuperados.
 - **Pix pendente está desligado**: há 6 pedidos em aberto (R$ 691) sem lembrete. O modelo `pix_pendente` já está aprovado.
 - Não há modelo de Black aprovado. Os que já estão aprovados e servem: `4horas` ("Encerra hoje nossa promoção Compre 2 leve 3…", **sem link nem botão**) e `compre2leve3fim` (fala de live, está desatualizado).
-- O pixel da Clent não registra visitas (sem dados de navegação). Para medir o disparo, o link precisa de UTM (`utm_source=whatsapp&utm_campaign=bf26-<onda>`) e o resultado sai no GA4.
+- O pixel da Clent não registrava visitas em 28/11 à tarde; à noite passou a mostrar o dia 27/11 (ver log 2026-11-28, nota sobre navegação). A janela de 7 dias ainda vinha vazia. Para medir o disparo, o link precisa de UTM (`utm_source=whatsapp&utm_campaign=bf26-<onda>`) e o resultado sai no GA4.
 
 **Contexto da semana:** o site faturou R$ 67.727 em 22–28/11, contra R$ 80.705 na semana anterior (−16%). A meta de novembro já foi batida (100,7%). Os melhores horários de venda são **domingo às 11h e às 14h** e **segunda às 8h–10h e às 20h**.
 
