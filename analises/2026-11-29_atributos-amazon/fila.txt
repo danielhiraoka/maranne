@@ -1,0 +1,495 @@
+0 B0HT17B39P 2501141UnMarromM neck=Gola quadrada|style=Clássico|target_gender=female
+1 B0HT1SJQ4B 2501141UnVerdeMusgoP neck=Gola quadrada|style=Clássico|target_gender=female
+2 B0HT1J765M 2501141Kit210M neck=Gola quadrada|style=Clássico|target_gender=female
+3 B0HT1ZHZV9 2501141Kit23M neck=Gola quadrada|style=Clássico|target_gender=female
+4 B0HT1XK85B 2501141Kit26M neck=Gola quadrada|style=Clássico|target_gender=female
+5 B0HT1X3W7S 2501141Kit213P neck=Gola quadrada|style=Clássico|target_gender=female
+6 B0HT1JPT9T 2501141Kit28GG neck=Gola quadrada|style=Clássico|target_gender=female
+7 B0HT1JX269 2501141Kit210P neck=Gola quadrada|style=Clássico|target_gender=female
+8 B0HT1S3Z4H 2501141Kit25GG neck=Gola quadrada|style=Clássico|target_gender=female
+9 B0HT1KLLLN 2501141Kit29G neck=Gola quadrada|style=Clássico|target_gender=female
+10 B0HT1Q741Z 2501141UnMarromG neck=Gola quadrada|style=Clássico|target_gender=female
+11 B0HT12BHVL 2501141Kit29P neck=Gola quadrada|style=Clássico|target_gender=female
+12 B0HT1MXB23 2501141Kit213GG neck=Gola quadrada|style=Clássico|target_gender=female
+13 B0HT1NT3Y1 2501141Kit213M neck=Gola quadrada|style=Clássico|target_gender=female
+14 B0HT1XNZBT 2501141Kit26P neck=Gola quadrada|style=Clássico|target_gender=female
+15 B0HT1QBVT1 2501141Kit28M neck=Gola quadrada|style=Clássico|target_gender=female
+16 B0HT1GHHYL 2501141Kit25M neck=Gola quadrada|style=Clássico|target_gender=female
+17 B0HT1J9Z73 2501141Kit213G neck=Gola quadrada|style=Clássico|target_gender=female
+18 B0HT1N391K 2501141Kit212GG neck=Gola quadrada|style=Clássico|target_gender=female
+19 B0HT1Q9MKH 2501141Kit29GG neck=Gola quadrada|style=Clássico|target_gender=female
+20 B0HT19B4QH 2501141Kit29M neck=Gola quadrada|style=Clássico|target_gender=female
+21 B0HRMBH4DS 2007113unMarinhoG fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+22 B0HRMFJ272 2007113unMarinhoP fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+23 B0HRM26JWK 2007113unMarinhoM fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+24 B0HRMDP2JT 2007113unMarinhoGG fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+25 B0HRMBKD15 2007113unPretoP fit_type=Regular|style=Camiseta|target_gender=female
+26 B0HRMQV2K6 2007113unPinkg fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+27 B0HRMH4BVF 2007113unPinkgg fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+28 B0HRMVCT86 2007113unMostardaM fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+29 B0HRM4YDM9 2007113unMostardaG fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+30 B0HRM8XNVQ 2007113unMostardaGG fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+31 B0HRM676B3 2007113unPretoG fit_type=Regular|style=Camiseta|target_gender=female
+32 B0HRLTPT7C 2007113unBrancoG fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+33 B0HRMPZNYL 2007113unBrancoGG fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+34 B0HRM6D6WK 2007113unPinkm fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+35 B0HRMBJR9S 2007113unMostardaP fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+36 B0HT19KX7M 2501141UnMarromP neck=Gola quadrada|style=Clássico|target_gender=female
+37 B0HT1V447T 2501141UnMarromGG neck=Gola quadrada|style=Clássico|target_gender=female
+38 B0HT1MM8WS 2501141UnSalsaM neck=Gola quadrada|style=Clássico|target_gender=female
+39 B0HT1GFMYW 2501141UnPretoM neck=Gola quadrada|style=Clássico|target_gender=female
+40 B0HT1NHDY2 2501141UnPretoGG neck=Gola quadrada|style=Clássico|target_gender=female
+41 B0HT1X1DKG 2501141UnSalsaG neck=Gola quadrada|style=Clássico|target_gender=female
+42 B0HT1F5K7H 2501141UnSalsaGG neck=Gola quadrada|style=Clássico|target_gender=female
+43 B0HT1BWMQ5 2501141UnSalsaP neck=Gola quadrada|style=Clássico|target_gender=female
+44 B0D8BPDYPN 195466AKit4M neck=Gola redonda
+45 B0D84C7FVF 202122BrancoGG neck=Gola redonda
+46 B0D6WLCVPY 2007113UnBrancoG fit_type=Regular|neck=Gola em V|style=Camiseta
+47 B0D6C3MBQF 2007113Kit34P fit_type=Regular|style=Camiseta
+48 B0D6C3VWS5 2007113Kit36M fit_type=Regular|style=Camiseta
+49 B0D6C6HJ91 2007113Kit31GG fit_type=Regular|neck=Gola em V|style=Camiseta
+50 B0D6WG15WC 2007113UnMarinhoP fit_type=Regular|neck=Gola em V|style=Camiseta
+51 B0D6WJLTLC 2007113UnMarinhoG fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+52 B0D6WKZTV7 2007113UnPretoG fit_type=Regular|neck=Gola em V|style=Camiseta
+53 B0D6C3LYC4 2007113Kit311P fit_type=Regular|neck=Gola em V|style=Camiseta
+54 B0D6C3QLJ6 2007113Kit34GG fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+55 B0D6WJHKSD 2007113UnBrancoGG fit_type=Regular
+56 B0D6WHVG6G 2007113UnMarinhoM fit_type=Regular|neck=Gola em V|style=Camiseta
+57 B0D6C2LYK8 2007113Kit33M fit_type=Regular|neck=Gola em V|style=Camiseta
+58 B0D6WKX6Y3 2007113UnBrancoP fit_type=Regular|neck=Gola em V|style=Camiseta
+59 B0D6WHNM6J 2007113UnPinkP fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+60 B0D6BZ5R6B 2007113Kit28M fit_type=Regular|style=Camiseta
+61 B0D6C2XW3F 2007113Kit35M style=Camiseta
+62 B0D6WKDJRD 2007113UnMostardaM fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+63 B0D6CDZPJW 2007113Kit31M fit_type=Regular|neck=Gola em V|style=Camiseta
+64 B0D6C4JXNB 2007113Kit32M fit_type=Regular|neck=Gola em V|style=Camiseta
+65 B0D6C4M5QH 2007113Kit34G fit_type=Regular|neck=Gola em V|style=Camiseta
+66 B0D6C2ZQ2X 2007113Kit35GG style=Camiseta
+67 B0D6WJVWXM 2007113UnMarinhoGG fit_type=Regular|neck=Gola em V|style=Camiseta
+68 B0D6WHKF2V 2007113UnPinkGG fit_type=Regular|neck=Gola em V|style=Camiseta
+69 B0D6C4MBC1 2007113Kit32P fit_type=Regular|neck=Gola em V|style=Camiseta
+70 B0D6C339Z9 2007113Kit32GG fit_type=Regular|neck=Gola em V|style=Camiseta
+71 B0D6CHJZH9 2007113Kit33GG fit_type=Regular|neck=Gola em V|style=Camiseta
+72 B0D6C3HYQX 2007113Kit37G fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+73 B0D6CLXSKW 2007113Kit35P fit_type=Regular|neck=Gola em V|style=Camiseta
+74 B0D6C4N2X9 2007113Kit36G fit_type=Regular|style=Camiseta
+75 B0D6C47N2C 2007113Kit33P fit_type=Regular|style=Camiseta
+76 B0D6C4NV8Y 2007113Kit33G fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+77 B0HQFHJYRL 2605084OffwhiteGG style=Moderno
+78 B0HQFQ323G 2605084MarromGG style=Moderno
+79 B0HQF36SZ9 2605084MarromM style=Moderno
+80 B0HQFYJ19B 2605084MarromP style=Moderno
+81 B0HQFYZWW5 2605084PretoG style=Moderno
+82 B0HQGG37TQ 2605084PretoM style=Moderno
+83 B0HQFGPGN2 2605084MarromG style=Moderno
+84 B0HQFX3D6F 2605084OffwhiteP style=Moderno
+85 B0HQFZ5ZCJ 2605084PretoGG style=Moderno
+86 B0HQFS6JTY 2605084OffwhiteM style=Moderno
+87 B0HQFPLQZ6 2605084PretoP style=Moderno
+88 B0HQF38PPD 2605084OffwhiteG style=Moderno
+89 B0HQG7V1QS 25343Kit35G fit_type=Ajustado|style=Clássico
+90 B0HQG16HSD 25343Kit33G fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+91 B0HQFG3RY6 25343Kit37M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+92 B0HQFG784C 25343Kit37GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+93 B0HQFTJW8Q 25343Kit31M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+94 B0HQFL4WTH 25343Kit35P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+95 B0HQF751JP 25343Kit32M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+96 B0HQFBNRXZ 25343Kit34M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+97 B0HQF35KT6 25343Kit31G neck=Gola redonda|style=Clássico
+98 B0HQFTKJYH 25343Kit37P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+99 B0HQF375F2 25343Kit312G fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+100 B0HQFPQ9SR 25343Kit35M fit_type=Ajustado|neck=Gola redonda|style=Clássico
+101 B0HQFFXQ2J 25343Kit34P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+102 B0HQFTRXH9 25343Kit32G fit_type=Ajustado|neck=Gola redonda|style=Clássico
+103 B0HQF3677L 25343Kit39P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+104 B0HQFYTWW7 25343Kit37G fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+105 B0HQFHSYW4 25343Kit310G style=Clássico
+106 B0HQFWQ4QT 25343Kit34GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+107 B0HQGBSNQL 25343Kit36M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+108 B0HQFSZZBS 25343Kit311G fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+109 B0HQFH3ZGL 25343Kit34G fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+110 B0HQFVNQDL 25343Kit31P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+111 B0HQFL9BWS 25343Kit39G fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+112 B0HQFLXM7P 25343Kit38GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+113 B0HQF6VFGW 25343Kit310M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+114 B0HQFBK8PP 25343Kit32P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+115 B0HQF36VFX 25343Kit38P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+116 B0HQFYT8RT 25343Kit36G fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+117 B0HQFSMKZS 25343Kit39M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+118 B0HQFLT48H 25343Kit312M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+119 B0HQFP3D6R 25343Kit311M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+120 B0HQFTFDCW 25343Kit33M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+121 B0HQG7S3BV 25343Kit36P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+122 B0HQFTCSFW 25343Kit33P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+123 B0HQFTZ2ZR 25343Kit310P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+124 B0HQG7JY1X 25343Kit38G fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+125 B0HQFVKKFG 25343Kit38M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+126 B0HQF2GRR4 25343Kit39GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+127 B0HQGC45N2 1911283OncaMarromGG fit_type=Ajustado|neck=Gola alta|style=Moderno|target_gender=female
+128 B0HQFT4SP3 1911283OncaMarromG fit_type=Ajustado|style=Moderno
+129 B0HQK1J1XF 25343Kit24P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+130 B0HQKMJWF7 25343Kit24M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+131 B0HQKC28ZN 25343Kit22P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+132 B0HQK8QNWM 25343Kit21P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+133 B0HQKD6DBZ 25343Kit22M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+134 B0HQKLFJKQ 25343Kit21M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+135 B0HQKHH5X5 25343Kit22G fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+136 B0HQJZZXZV 25343Kit21G fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+137 B0HQKJV7J6 25343Kit21GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+138 B0HQK9PBC3 25343Kit24G fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+139 B0HQKPH7JB 25343Kit23P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+140 B0HQKHTDW3 25343Kit25GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+141 B0HQKF44PD 25343Kit24GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+142 B0HQK91LKB 25343Kit25P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+143 B0HQK4KM73 25343Kit23M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+144 B0HQKHPCRF 25343Kit26M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+145 B0HQKFB5NK 25343Kit23G fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+146 B0HQKJ6F7S 25343Kit26P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+147 B0HQKF2Q2R 25343Kit25M fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+148 B0HQK5SJ8Z 25343Kit26G fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+149 B0HQKBP9TY 25343Kit25G fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+150 B0HQKB3Q9S 2605084Kit21G neck=Gola redonda|style=Moderno|target_gender=female
+151 B0HQK9XJ4T 2605084Kit21GG neck=Gola redonda|style=Moderno|target_gender=female
+152 B0HQKK8354 2605084Kit21P neck=Gola redonda|style=Moderno|target_gender=female
+153 B0HQKHLK2Y 2605084Kit22M neck=Gola redonda|style=Moderno|target_gender=female
+154 B0HQKD7J4C 2605084Kit21M style=Moderno
+155 B0HQK5TQG1 2605084Kit23M neck=Gola redonda|style=Moderno|target_gender=female
+156 B0HQK45PRS 2605084Kit23GG neck=Gola redonda|style=Moderno|target_gender=female
+157 B0HQK9KLG5 2605084Kit23G neck=Gola redonda|style=Moderno|target_gender=female
+158 B0HQKKKGTV 2605084Kit22G neck=Gola redonda|style=Moderno|target_gender=female
+159 B0HQKHMF9B 2605084Kit22GG neck=Gola redonda|style=Moderno|target_gender=female
+160 B0HQK6XCYM 2605084Kit22P neck=Gola redonda|style=Moderno|target_gender=female
+161 B0HQKCY7GX 2605084Kit23P neck=Gola redonda|style=Moderno|target_gender=female
+162 B0HQK1CNRM 231747UnOffwhiteGG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+163 B0HQKQCBFD 231747UnPretoGG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+164 B0HQKJCTL7 231747UnOffwhiteG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+165 B0HQKQJQFL 231747UnMarromP fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+166 B0HQK7SPTR 231747UnMarromM fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+167 B0HQKJBLYQ 231747UnAmareloP fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+168 B0HQKGHM11 231747UnAmareloM fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+169 B0HQKMN4GQ 231747UnAmareloG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+170 B0HQKHT8BF 231747UnAmareloGG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+171 B0HQKGCKKP 231747UnMarromGG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+172 B0HQKD81BM 231747UnMarromG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+173 B0HQKJ7B8W 231747UnOffwhiteP fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+174 B0HQKQCMDZ 231747UnOffwhiteM fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+175 B0HQKBG44W 231747UnPretoG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+176 B0HQKGL52B 231747UnPretoP fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+177 B0HQKQCFN4 231747UnPretoM fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+178 B0HQKCVVBY 231747Kit25G fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+179 B0HQKJ8977 231747Kit25M fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+180 B0HQKB4WVS 231747Kit23GG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+181 B0HQKFKSRR 231747Kit21GG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+182 B0HQKDMY77 231747Kit24G fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+183 B0HQKLQ3K9 231747Kit24P fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+184 B0HQKB89FH 231747Kit25P fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+185 B0HQK3CCR1 231747Kit23G fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+186 B0HQKQJ2X1 231747Kit23M fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+187 B0HQKGXZML 231747Kit23P fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+188 B0HQKG5LHD 231747Kit22GG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+189 B0HQKFQY9K 231747Kit22G fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+190 B0HQK9PQW9 231747Kit22P fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+191 B0HQKK3MZR 231747Kit21G fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+192 B0HQK6CFLL 231747Kit21P fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+193 B0HQKFKF8M 231747Kit21M fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+194 B0HQKFF643 231747Kit22M fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+195 B0HQKLJF2T 231747Kit24GG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+196 B0HQK8YS64 231747Kit27GG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+197 B0HQKL7612 231747Kit27G fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+198 B0HQK4F9QR 231747Kit27M fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+199 B0HQKKHZ22 231747Kit27P fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+200 B0HQKJF2W9 231747Kit26GG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+201 B0HQKCHPBH 231747Kit26G fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+202 B0HQKN6NHY 231747Kit26M fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+203 B0HQK9KJSM 231747Kit26P fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+204 B0HQKB1THW 231747Kit25GG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+205 B0HQKHVZDP 2605086UnPoaBrancoGG fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+206 B0HQKMNZ2Q 2605086UnPoaAmareloM fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+207 B0HQKKXPLM 2605086UnPoaBrancoM fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+208 B0HQKKWX3Q 2605086UnPoaAmareloP fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+209 B0HQKG4SP7 2605086UnMarromP fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+210 B0HQKNTSXY 2605086UnPretoP fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+211 B0HQKDZD4J 2605086UnPoaBrancoG fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+212 B0HQK99XLK 2605086UnPoaAmareloGG fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+213 B0HQKPHJM5 2605086UnPoaBrancoP fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+214 B0HQK8VJ5B 26072702MarromM fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+215 B0HQK8HRVW 26072702MarromP fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+216 B0HQKY9GYX 26072702BrancoGG fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+217 B0HQKKM7DC 26072702RosaGG fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+218 B0HQKQG1QV 26072702PretoGG fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+219 B0HQK9KK44 26072702RosaP fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+220 B0HQKPL7GZ 26072702BegeG fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+221 B0HQKQV34X 26072702BegeP fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+222 B0HQKJ61WP 26072702MarromGG fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+223 B0HQKMH65H 26072702BegeM fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+224 B0HQKJM33V 26072702PretoM fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+225 B0HQKNH3YY 26072702BrancoG neck=Gola com colarinho
+226 B0HQKQGL4T 26072702AzulP fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+227 B0HQKM9C81 26072702PretoP fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+228 B0HQKMHKVT 26072702AzulGG fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+229 B0HQK497P1 26072702BrancoP fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+230 B0HQKKWFHL 26072702BegeGG fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+231 B0HQKCBXMH 2605086Kit21P fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+232 B0HQKKP1P7 2605086Kit21M fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+233 B0HQKMV1QZ 2605086Kit25P fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+234 B0HQKKLTWQ 26072702BrancoM neck=Gola com colarinho|style=Clássico
+235 B0HQKPGXT6 26072702PretoG fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+236 B0HQKP34M1 2605086Kit21GG fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+237 B0HQKS5219 2605086Kit22P fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+238 B0HQKLTGT3 2605086Kit26P fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+239 B0HQKMWRM6 2605086Kit23P fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+240 B0HQKL7DKN 2605086Kit24P fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+241 B0HQKP421M 25764UnAmareloGG neck=Gola em V|style=Clássico|target_gender=female
+242 B0HQKFJ7NQ 25764UnAmareloG neck=Gola em V|style=Clássico|target_gender=female
+243 B0HQKD3N3J 25764UnAmareloM neck=Gola em V|style=Clássico|target_gender=female
+244 B0HQKQ9PKZ 25764UnAmareloP neck=Gola em V|style=Clássico|target_gender=female
+245 B0HQK8TX1S 25764UnMarromGG neck=Gola em V|style=Clássico|target_gender=female
+246 B0HQKHPGZY 25764UnMarromG neck=Gola em V|style=Clássico|target_gender=female
+247 B0HQKB9BB3 25764UnMarromM neck=Gola em V|style=Clássico|target_gender=female
+248 B0HQKG4F31 25764UnMarromP neck=Gola em V|style=Clássico|target_gender=female
+249 B0HQKBXQMJ 25764UnOffwhiteGG neck=Gola em V|style=Clássico|target_gender=female
+250 B0HQKND432 25764UnOffwhiteG neck=Gola em V|style=Clássico|target_gender=female
+251 B0HQKJCLT6 25764UnOffwhiteM neck=Gola em V|style=Clássico|target_gender=female
+252 B0HQKKTGR1 25764UnOffwhiteP neck=Gola em V|style=Clássico|target_gender=female
+253 B0HQKLLTGR 25764UnPretoGG neck=Gola em V|style=Clássico|target_gender=female
+254 B0HQKLBB31 25764UnPretoG neck=Gola em V|style=Clássico|target_gender=female
+255 B0HQK7F5QZ 25764UnPretoM neck=Gola em V|style=Clássico|target_gender=female
+256 B0HQKR4X7Y 25764UnPretoP neck=Gola em V|style=Clássico|target_gender=female
+257 B0HQKQMKTT 25764UnBegeGG neck=Gola em V|style=Clássico|target_gender=female
+258 B0HQK8RKVP 25764UnBegeG neck=Gola em V|style=Clássico|target_gender=female
+259 B0HQKDQMX6 25764UnBegeM neck=Gola em V|style=Clássico|target_gender=female
+260 B0HQKMFCXK 25764UnBegeP neck=Gola em V|style=Clássico|target_gender=female
+261 B0HQKF4G1R 25764Kit25G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+262 B0HQKQQCHH 25764Kit25M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+263 B0HQKQXSK1 25764Kit25P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+264 B0HQKQNNM2 25764Kit24GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+265 B0HQKP34PZ 25764Kit24G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+266 B0HQKP62LH 25764Kit24M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+267 B0HQKGSP9D 25764Kit24P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+268 B0HQKLKFBC 25764Kit23GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+269 B0HQKGQZGW 25764Kit23G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+270 B0HQKDRFVF 25764Kit23M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+271 B0HQKR28F3 25764Kit23P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+272 B0HQKY857D 25764Kit21P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+273 B0HQKKM7LD 25764Kit22P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+274 B0HQKMF9LM 25764Kit21GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+275 B0HQKS5QVL 25764Kit21M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+276 B0HQKJ53PC 25764Kit22GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+277 B0HQKLT618 25764Kit26P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+278 B0HQKGRDFL 25764Kit27G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+279 B0HQKDBNDJ 25764Kit27M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+280 B0HQKPP1LH 25764Kit27P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+281 B0HQKNRDJ9 25764Kit26GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+282 B0HQKG5LY9 25764Kit26G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+283 B0HQKGGH12 25764Kit26M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+284 B0HQKL8PYF 25764Kit22G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+285 B0HQKDP848 25764Kit25GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+286 B0HQKMF73Z 25764Kit22M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+287 B0HQKMZ5ZT 25764Kit21G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+288 B0HQKKV94H 25764Kit27GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+289 B0HQK9FH1Y 231747Kit35G fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+290 B0HQKKYF7V 231747Kit35M fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+291 B0HQKNRDMV 231747Kit35P fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+292 B0HQK7J5X7 231747Kit34GG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+293 B0HQKKM2DN 231747Kit34G fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+294 B0HQKMVC6Z 231747Kit34M fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+295 B0HQKHJ8H4 231747Kit34P fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+296 B0HQKR4J13 231747Kit33GG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+297 B0HQKGSSSL 231747Kit33G fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+298 B0HQKGH374 231747Kit33M fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+299 B0HQK4DMC1 231747Kit33P fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+300 B0HQKQZ9RL 231747Kit32GG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+301 B0HQKMGWQR 231747Kit32P fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+302 B0HQK8S69F 231747Kit32M fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+303 B0HQKJPKNL 231747Kit31P fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+304 B0HQKBHSSH 231747Kit31GG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+305 B0HQKM6YWQ 231747Kit31G fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+306 B0HQK9NM9X 231747Kit31M fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+307 B0HQKHX9S8 231747Kit37P fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+308 B0HQKQ4KHL 231747Kit37GG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+309 B0HQKGWT7G 231747Kit37G fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+310 B0HQKHBZTZ 231747Kit32G fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+311 B0HQKFPT47 231747Kit36GG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+312 B0HQKMH6HD 231747Kit36G fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+313 B0HQKD4Z5F 231747Kit36M fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+314 B0HQKS2SS3 231747Kit36P fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+315 B0HQKPXBFY 231747Kit35GG fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+316 B0HQKK9HTJ 25764Kit31P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+317 B0HQKD7T79 25764Kit312G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+318 B0HQKM9RZ8 25764Kit32G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+319 B0HQKK69S2 25764Kit31G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+320 B0HQKD9PLK 25764Kit32GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+321 B0HQKQLNZ3 25764Kit35P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+322 B0HQKHXWY2 25764Kit36M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+323 B0HQKR2324 25764Kit35GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+324 B0HQK2B9D7 25764Kit34GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+325 B0HQKKKG6Q 25764Kit32P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+326 B0HQKFFHH9 25764Kit311G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+327 B0HQKCFSGL 25764Kit36GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+328 B0HQKMF3KX 25764Kit36P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+329 B0HQKPHK5F 25764Kit311M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+330 B0HQKNQPQF 25764Kit311GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+331 B0HQKP7NZ8 25764Kit33G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+332 B0HQKMHL8N 25764Kit32M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+333 B0HQK8T6T9 25764Kit35M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+334 B0HQKG8X6C 25764Kit31GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+335 B0HQKNNCVV 25764Kit31M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+336 B0HQKR9YGS 25764Kit311P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+337 B0HQKR8RP2 25764Kit33GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+338 B0HQKMSFNS 25764Kit33P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+339 B0HQKN2CWW 25764Kit35G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+340 B0HQKPHXW2 25764Kit312GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+341 B0HQKJWQM2 25764Kit34M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+342 B0HQKR1BVL 25764Kit312M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+343 B0HQKS7L3G 25764Kit36G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+344 B0HQKD11MQ 25764Kit33M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+345 B0HQKK6WDB 25764Kit34G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+346 B0HQKM5LBX 25764Kit34P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+347 B0HQKQGLJY 25764Kit312P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+348 B0HQN2NF95 26072204BegeGG neck=Gola com colarinho
+349 B0HQMZVG62 26072204BegeG neck=Gola com colarinho
+350 B0HQN8B4D6 26072204BegeM neck=Gola com colarinho
+351 B0HQN5VGK4 26072204BegeP neck=Gola com colarinho
+352 B0HQN4RR65 26072204CaquiGG neck=Gola com colarinho
+353 B0HQMWC1TD 26072204CaquiG neck=Gola com colarinho
+354 B0HQMPFJSQ 26072204CaquiM neck=Gola com colarinho
+355 B0HQMYG7SJ 26072204CaquiP neck=Gola com colarinho
+356 B0HRMHML12 2007113unPinkp fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+357 B0HRMFL7ZJ 2007113unPretoM fit_type=Regular|style=Camiseta|target_gender=female
+358 B0HRN23J8P 2007113unPretoGG fit_type=Regular|style=Camiseta|target_gender=female
+359 B0HRM1LYJ9 2007113unBrancoP fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+360 B0HRLV5666 2007113unBrancoM fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+361 B0D8BQJYFQ 195466AKit4P neck=Gola redonda
+362 B0D6C69TCC 2007113Kit39M fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+363 B0D6C3HYQY 2007113Kit311GG fit_type=Regular|neck=Gola em V|style=Camiseta
+364 B0D6C3R288 2007113Kit39P fit_type=Regular|neck=Gola em V|style=Camiseta
+365 B0D6C55BFK 2007113Kit311G fit_type=Regular|neck=Gola em V|style=Camiseta
+366 B0D6C56SNF 2007113Kit311M fit_type=Regular|neck=Gola em V|style=Camiseta
+367 B0HQFVMFQN 25343Kit311P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+368 B0HQFSSXRJ 25343Kit312P fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+369 B0HQF3F69J 25343Kit310GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+370 B0HQFZMSP7 25343Kit35GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+371 B0HQFP8F7M 25343Kit36GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+372 B0HQFL9BWR 25343Kit33GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+373 B0HQGG8Q6M 25343Kit31GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+374 B0HQFWL9MP 25343Kit312GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+375 B0HQG7MJLX 25343Kit311GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+376 B0HQFYZYD7 25343Kit32GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+377 B0HQFGDMZ6 1911283ZebraPbP fit_type=Ajustado|neck=Gola alta|style=Moderno|target_gender=female
+378 B0HQFBRZ98 1911283ZebraPretoGG fit_type=Ajustado|neck=Gola alta|style=Moderno|target_gender=female
+379 B0HQF6HZ6F 1911283ZebraPretoM fit_type=Ajustado|neck=Gola alta|style=Moderno|target_gender=female
+380 B0HQFHCYDN 1911283OncaMarromM fit_type=Ajustado|neck=Gola alta|style=Moderno|target_gender=female
+381 B0HQFWR3L6 1911283TigreVermelhoP fit_type=Ajustado|neck=Gola alta|style=Moderno|target_gender=female
+382 B0HQFZZ3SK 1911283ZebraMarromG fit_type=Ajustado|neck=Gola alta|style=Moderno|target_gender=female
+383 B0HQFQ2583 1911283ZebraMarromP fit_type=Ajustado|neck=Gola alta|style=Moderno|target_gender=female
+384 B0HQFSQF74 1911283TigreVermelhoGG fit_type=Ajustado|neck=Gola alta|style=Moderno|target_gender=female
+385 B0HQGG91WG 1911283TigreVermelhoM fit_type=Ajustado|neck=Gola alta|style=Moderno|target_gender=female
+386 B0HQFPC8QM 1911283PretoP fit_type=Ajustado|neck=Gola alta|style=Moderno|target_gender=female
+387 B0HQGBZFHB 1911283ZebraPbM fit_type=Ajustado|neck=Gola alta|style=Moderno|target_gender=female
+388 B0HQFL91BC 1911283ZebraPretoG fit_type=Ajustado|neck=Gola alta|style=Moderno|target_gender=female
+389 B0HQFZB67P 1911283TigreVermelhoG fit_type=Ajustado|neck=Gola alta|style=Moderno|target_gender=female
+390 B0HQK2YYY7 25343Kit22GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+391 B0HQK1K1T4 25343Kit23GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+392 B0HQK7MY2C 25343Kit26GG fit_type=Ajustado|neck=Gola redonda|style=Clássico|target_gender=female
+393 B0HQKHGN4C 231747Kit24M fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+394 B0HQKHKDXD 2605086UnMarromGG fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+395 B0HQKG83ZK 2605086UnMarromG fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+396 B0HQKQGL2M 2605086UnPretoM fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+397 B0HQKY929H 2605086UnMarromM fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+398 B0HQKKHNQN 2605086UnPretoGG fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+399 B0HQKHSSZ2 2605086UnPoaAmareloG fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+400 B0HQK9SWW2 2605086UnPretoG fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+401 B0HQKQK36P 26072702VerdeM fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+402 B0HQKRZ4W7 26072702RosaM fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+403 B0HQKFPPJ5 26072702VerdeGG fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+404 B0HQKPQGQK 26072702AzulG fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+405 B0HQKLTGR8 26072702AzulM fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+406 B0HQK43TJ1 26072702RosaG fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+407 B0HQKDR222 26072702VerdeP fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+408 B0HQKGGP2B 26072702VerdeG fit_type=Regular|neck=Gola com colarinho|style=Clássico|target_gender=female
+409 B0HQK7F5NC 2605086Kit26M fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+410 B0HQKL5DFJ 2605086Kit25M fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+411 B0HQKR3TFS 2605086Kit23G fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+412 B0HQKMKJZT 2605086Kit23M fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+413 B0HQKCWZ9X 2605086Kit24M fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+414 B0HQKLP6ZH 2605086Kit24G fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+415 B0HQKLP6ZJ 2605086Kit21G fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+416 B0HQKD3N11 2605086Kit22GG fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+417 B0HQKCBXMG 2605086Kit22M fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+418 B0HQK4DM3F 2605086Kit26GG fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+419 B0HQKDVM1D 2605086Kit25G fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+420 B0HQKJD5PL 2605086Kit23GG fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+421 B0HQKKS7NJ 2605086Kit26G fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+422 B0HQKGKSW2 2605086Kit24GG fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+423 B0HQKF21MQ 2605086Kit25GG fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+424 B0HQKLJQJR 2605086Kit22G fit_type=Ajustado|neck=Gola alta|style=Clássico|target_gender=female
+425 B0HQKD5W9X 25764UnBrancoG neck=Gola em V|style=Clássico|target_gender=female
+426 B0HQKKKXQT 25764UnBrancoM neck=Gola em V|style=Clássico|target_gender=female
+427 B0HQKQTHGH 25764UnBrancoP neck=Gola em V|style=Clássico|target_gender=female
+428 B0HQKQWGYT 25764UnBrancoGG neck=Gola em V|style=Clássico|target_gender=female
+429 B0HQKL8M27 231747Kit37M fit_type=Ajustado|neck=Decote redondo|style=Clássico|target_gender=female
+430 B0HQKJGFY7 25764Kit39G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+431 B0HQKMTTX1 25764Kit37G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+432 B0HQKR4BCF 25764Kit310M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+433 B0HQKDN5WS 25764Kit38G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+434 B0HQKP82WP 25764Kit37P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+435 B0HQKLRMXK 25764Kit39M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+436 B0HQKJJNWZ 25764Kit39GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+437 B0HQKLMLHW 25764Kit39P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+438 B0HQKD9PLQ 25764Kit38P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+439 B0HQKN4Z2K 25764Kit37GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+440 B0HQKB7T1G 25764Kit38GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+441 B0HQKKPMW7 25764Kit310G fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+442 B0HQKHL11T 25764Kit310GG fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+443 B0HQKCVH4Q 25764Kit38M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+444 B0HQKLMDHX 25764Kit37M fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+445 B0HQKKPTM7 25764Kit310P fit_type=Ajustado|neck=Gola em V|style=Clássico|target_gender=female
+446 B0HQN5R8XX 26072204VerdeGG neck=Gola com colarinho
+447 B0HQMK21QP 26072204VerdeG neck=Gola com colarinho
+448 B0HQMNNN24 26072204VerdeM neck=Gola com colarinho
+449 B0HQMHT3MB 26072204VerdeP neck=Gola com colarinho
+450 B0HRMGS1RL 2007113UnVermelhoGG fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+451 B0HRMMC8S7 2007113UnVermelhoG fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+452 B0HRMHQQ3X 2007113UnVermelhoM fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+453 B0HRLXJDKH 2007113UnVermelhoP fit_type=Regular|neck=Gola em V|style=Camiseta|target_gender=female
+454 B0HT1S56YJ 2501141UnBrancoG neck=Gola quadrada|style=Clássico|target_gender=female
+455 B0HT1FYWP7 2501141UnPretoP neck=Gola quadrada|style=Clássico|target_gender=female
+456 B0HT1RVRLH 2501141UnPretoG neck=Gola quadrada|style=Clássico|target_gender=female
+457 B0HT1CD4C1 2501141UnVerdeMusgoGG neck=Gola quadrada|style=Clássico|target_gender=female
+458 B0HT1NDLXM 2501141UnBrancoGG neck=Gola quadrada|style=Clássico|target_gender=female
+459 B0HT1H39W1 2501141UnBrancoM neck=Gola quadrada|style=Clássico|target_gender=female
+460 B0HT1KKC39 2501141UnBrancoP neck=Gola quadrada|style=Clássico|target_gender=female
+461 B0HT15HL4J 2501141UnVerdeMusgoG neck=Gola quadrada|style=Clássico|target_gender=female
+462 B0HT19BR5W 2501141Kit210GG neck=Gola quadrada|style=Clássico|target_gender=female
+463 B0HT1FFZK6 2501141Kit21G neck=Gola quadrada|style=Clássico|target_gender=female
+464 B0HT1KJF97 2501141Kit212P neck=Gola quadrada|style=Clássico|target_gender=female
+465 B0HT15HWV5 2501141Kit22GG neck=Gola quadrada|style=Clássico|target_gender=female
+466 B0HT1XJBDH 2501141Kit27GG neck=Gola quadrada|style=Clássico|target_gender=female
+467 B0HT1QTT2H 2501141Kit211GG neck=Gola quadrada|style=Clássico|target_gender=female
+468 B0HT1NMRZW 2501141Kit21GG neck=Gola quadrada|style=Clássico|target_gender=female
+469 B0HT1MKQJ3 2501141Kit22M neck=Gola quadrada|style=Clássico|target_gender=female
+470 B0HT176NQQ 2501141Kit26G neck=Gola quadrada|style=Clássico|target_gender=female
+471 B0HT1LWH99 2501141Kit210G neck=Gola quadrada|style=Clássico|target_gender=female
+472 B0HT1H1RPP 2501141Kit211M neck=Gola quadrada|style=Clássico|target_gender=female
+473 B0HT1F1J5H 2501141Kit24P neck=Gola quadrada|style=Clássico|target_gender=female
+474 B0HT1Z12PD 2501141Kit26GG neck=Gola quadrada|style=Clássico|target_gender=female
+475 B0HT1RXY1N 2501141Kit27P neck=Gola quadrada|style=Clássico|target_gender=female
+476 B0HT1H3MB1 2501141Kit23GG neck=Gola quadrada|style=Clássico|target_gender=female
+477 B0HT1KQMY7 2501141Kit22G neck=Gola quadrada|style=Clássico|target_gender=female
+478 B0HT1RZVB2 2501141Kit23P neck=Gola quadrada|style=Clássico|target_gender=female
+479 B0HT1JGN6F 2501141Kit28P neck=Gola quadrada|style=Clássico|target_gender=female
+480 B0HT1S3C4F 2501141Kit211G neck=Gola quadrada|style=Clássico|target_gender=female
+481 B0HT1H9JCT 2501141Kit23G neck=Gola quadrada|style=Clássico|target_gender=female
+482 B0HT1XNZBQ 2501141Kit27G neck=Gola quadrada|style=Clássico|target_gender=female
+483 B0HT1JDS68 2501141Kit211P neck=Gola quadrada|style=Clássico|target_gender=female
+484 B0HT1VBBP9 2501141Kit22P neck=Gola quadrada|style=Clássico|target_gender=female
+485 B0HT1JS9ZG 2501141Kit27M neck=Gola quadrada|style=Clássico|target_gender=female
+486 B0HT1X38KM 2501141Kit21M neck=Gola quadrada|style=Clássico|target_gender=female
+487 B0HT1JYXW3 2501141Kit212G neck=Gola quadrada|style=Clássico|target_gender=female
+488 B0HT1N2NM4 2501141Kit21P neck=Gola quadrada|style=Clássico|target_gender=female
+489 B0HT1NC2HX 2501141Kit28G neck=Gola quadrada|style=Clássico|target_gender=female
+490 B0HT1RVRTR 2501141Kit24GG neck=Gola quadrada|style=Clássico|target_gender=female
+491 B0HT1GB75X 2501141Kit24G neck=Gola quadrada|style=Clássico|target_gender=female
+492 B0HT1MT6MX 2501141Kit25P neck=Gola quadrada|style=Clássico|target_gender=female
+493 B0HT12GKFW 2501141Kit24M neck=Gola quadrada|style=Clássico|target_gender=female
+494 B0HT1X7WCY 2501141Kit25G neck=Gola quadrada|style=Clássico|target_gender=female
