@@ -1,1 +1,1 @@
-feitos: B0HT1GP5F2 B0HT1F2RHK + fila.txt índices 0-54 e 77-166. Próximo: fila-ok.txt índice >= 167
+feitos: B0HT1GP5F2 B0HT1F2RHK + fila.txt índices 0-54 e 77-306. Próximo: fila-ok.txt índice >= 307
