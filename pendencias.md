@@ -25,6 +25,7 @@ Migrada do log em 2026-11-12. Os itens abaixo estavam abertos **segundo o log**;
 
 ## Promoções e ads
 
+- 2026-11-29 · daniel · Página do Kit 2 blusas renda (Kit23, entrada nº 1 do site): repor Offwhite 2605084 (M = 0; P 17, GG 20) ou apontar o anúncio do Meta para o Kit22 até repor; decidir os passos 2–7 do plano (título sem "Kit23", caixa "cada blusa sai por R$ 34,95", guia de tamanho, descrição, avaliações, selo mais vendido); conferir se o kit entra no Compre 2 Leve 3 → log 2026-11-29 16:06 e analises/2026-11-29_conversao-pagina-kit.md
 - 2026-11-27 · daniel · Megaeventos (12.12, Natal, 2027): decidir se cria regra de margem de evento (~8–10% em 3 a 5 produtos-âncora por 3–4 dias), verba reservada de Meta/Ads e calendário 11.11 × BF → log 2026-11-27 20:50 e analises/2026-11-27_black-friday.md
 
 - 2026-11-15 · daniel · Bagy: decidir se tira a categoria Blusas R$19 (1298822) do site, já que os preços voltaram → log 2026-11-15 23:47
