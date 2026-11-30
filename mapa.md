@@ -23,6 +23,7 @@
 - `precos/<data>_<loja>-<tema>-antes.csv` — preços salvos antes de uma mudança em lote (para poder voltar)
 - `analises/<data>_<tema>.md` — análises de vendas, margem, promoções e ads (relatórios completos; o log aponta para elas)
 - `site/<data>_script-<tema>.html` — scripts prontos para colar na Bagy (Scripts), com o que fazem e como desligar; `site/banners-black-friday/` — banners da Black (molde.html + PNGs)
+- `site/tabelas-medidas/` — tabelas de medidas com croqui (SVG/PNG/PDF, prontas para importar no Canva) e o script que as gera
 - `log/AAAA/MM/` — diário de ações, análises e decisões (buscar por etiqueta)
 
 ## Ferramentas

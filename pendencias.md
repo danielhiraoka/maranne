@@ -66,6 +66,7 @@ Migrada do log em 2026-11-12. Os itens abaixo estavam abertos **segundo o log**;
 - 2026-11-05 · daniel · Entender por que a Amazon vende pouco (R$ 334 em 90 dias) → log 2026-11-05 10:50
 
 ## Cadastro
+- 2026-11-30 · daniel · Tabela de medidas com croqui da blusa oversized com renda (Kit21/22/23) pronta em `site/tabelas-medidas/`: levar ao Canva se quiser ajustar e subir no site/marketplaces → log 2026-11-30 11:55
 
 - 2026-11-26 · daniel · Atributos ML que a descrição não resolve: fechamento das calças couro PU (6 anúncios, "estilo legging"); cintura e caimento do shorts MLB5783582112 e do conjunto colete MLB5904099438; composição do conjunto cardigan Duna MLB5904073144 (descrição copiada do conjunto colete — corrigir); GTIN repetido da manga 3/4 MLB5353470708; peso/medidas 0 em vários kits; conferir se sobrou anúncio fora das listas e se a nota de qualidade subiu → log 2026-11-26 16:52
 - 2026-11-03 · daniel, aline · 26101301 (blusa de tule manga curta): medidas, fotos (Drive e Bling) e publicar nos canais → log 2026-11-03 15:31
