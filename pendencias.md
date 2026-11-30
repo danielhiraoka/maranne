@@ -23,6 +23,7 @@ Migrada do log em 2026-11-12. Os itens abaixo estavam abertos **segundo o log**;
 - 2026-12-01 · daniel · Acaba a Moda Nov26 no ML (Pantalona 64,00; Kit 3 68,00; Kit 5 119,90; Tule segunda pele 30,00) e a Black Friday 2026: decidir o que vem depois → log 2026-11-03 12:47
 - 2026-12-03 · daniel · Acaba o desconto "11.11 Kits Maranne" da Shopee (id 521834793742377); decidir se termina antes → log 2026-11-03 12:47 e 2026-11-04 20:13
 - 2026-12-07 · daniel · Kit23 no site: lançar a semana 30/11–06/12 em `analises/acompanhamento-pagina-kit23.md` (toda segunda, Clent 7d). No ar desde 30/11: tabela de medidas, caixa "cada peça sai por R$ 34,95" e selo "mais vendido"; falta tirar "Kit23" do título → log 2026-11-30 13:23
+- 2026-12-14 · daniel · Kit 5 camisetas (Kit6) no site: melhoria Clent nº 2 no ar desde 30/11 (preço por peça + selo mais vendido) — medir 2 semanas cheias (Clent navegacao_resumo, entrada /kit-5-camisetas-de-malha-de-viscose-e-elastano-gola-v-2/kit6; base 2,83% compra e 274 kits/30d); reportar ao Clent que os blocos de tamanho esgotado não aparecem; conferir no Bling o G/GG dos kits (riscados no site); 2ª rodada (destaques, título sem "Kit6", complete o look) → log 2026-11-30 e analises/2026-11-30_pagina-kit5-camisetas.md
 
 ## Promoções e ads
 
