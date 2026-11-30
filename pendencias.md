@@ -22,6 +22,7 @@ Migrada do log em 2026-11-12. Os itens abaixo estavam abertos **segundo o log**;
 - 2026-12-01 · daniel · Laura (Clent): tirar o bloco [BLACK FRIDAY] das Políticas adicionais (ela já foi instruída a não oferecer depois de 30/11 23h59); decidir se "promoção não tem troca" vale para o pedido inteiro do leve 3 ou só para a peça grátis → log 2026-11-28 18:41
 - 2026-12-01 · daniel · Acaba a Moda Nov26 no ML (Pantalona 64,00; Kit 3 68,00; Kit 5 119,90; Tule segunda pele 30,00) e a Black Friday 2026: decidir o que vem depois → log 2026-11-03 12:47
 - 2026-12-03 · daniel · Acaba o desconto "11.11 Kits Maranne" da Shopee (id 521834793742377); decidir se termina antes → log 2026-11-03 12:47 e 2026-11-04 20:13
+- 2026-12-07 · daniel · Kit23 no site: lançar a semana 30/11–06/12 em `analises/acompanhamento-pagina-kit23.md` (toda segunda, Clent 7d). No ar desde 30/11: tabela de medidas, caixa "cada peça sai por R$ 34,95" e selo "mais vendido"; falta tirar "Kit23" do título → log 2026-11-30 13:23
 
 ## Promoções e ads
 
@@ -66,7 +67,7 @@ Migrada do log em 2026-11-12. Os itens abaixo estavam abertos **segundo o log**;
 - 2026-11-05 · daniel · Entender por que a Amazon vende pouco (R$ 334 em 90 dias) → log 2026-11-05 10:50
 
 ## Cadastro
-- 2026-11-30 · daniel · Tabela de medidas com croqui da blusa oversized com renda (Kit21/22/23) pronta em `site/tabelas-medidas/` e no Canva (DAHcZ5SwKGs): subir no site/marketplaces → log 2026-11-30 11:55
+- 2026-11-30 · daniel · Tabela de medidas com croqui da blusa oversized com renda (Kit21/22/23): já está no site (Kit23, galeria e Guia de tamanhos); falta subir nos marketplaces e conferir Kit21/Kit22 no site → log 2026-11-30 11:55
 
 - 2026-11-26 · daniel · Atributos ML que a descrição não resolve: fechamento das calças couro PU (6 anúncios, "estilo legging"); cintura e caimento do shorts MLB5783582112 e do conjunto colete MLB5904099438; composição do conjunto cardigan Duna MLB5904073144 (descrição copiada do conjunto colete — corrigir); GTIN repetido da manga 3/4 MLB5353470708; peso/medidas 0 em vários kits; conferir se sobrou anúncio fora das listas e se a nota de qualidade subiu → log 2026-11-26 16:52
 - 2026-11-03 · daniel, aline · 26101301 (blusa de tule manga curta): medidas, fotos (Drive e Bling) e publicar nos canais → log 2026-11-03 15:31
