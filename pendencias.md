@@ -27,6 +27,8 @@ Migrada do log em 2026-11-12. Os itens abaixo estavam abertos **segundo o log**;
 
 ## Promoções e ads
 
+- 2026-11-30 · daniel · Página "Monte seu kit" 5 camisetas por R$ 119,90 (`site/2026-11-30_monte-seu-kit-camisetas.html`): criar na Bagy o desconto só da camiseta avulsa 5926631 (5 peças = R$ 119,90, ou seja 19,8%/R$ 29,60) e testar no carrinho; criar a landing page com um bloco de HTML e colar o arquivo (ver se o bloco roda script); conferir no celular; pôr link na página do Kit6 → log 2026-11-30 19:50
+
 - 2026-11-30 · daniel · Fluxo Clent nº 5 (oferta + cupom 10% 15 dias após a entrega) criado desligado, modelo aprovado. Antes de ligar, no painel: reentrada 30 dias, imagem do cabeçalho = foto da oferta, conferir se as respostas no 4246 oficial ("só disparos") chegam ao atendimento, ver se o cupom soma com promoções da Bagy; decidir compra mínima, lembrete de vencimento e categorias → log 2026-11-30 17:10 e analises/2026-11-30_fluxo-oferta-pos-entrega.md
 - 2026-11-29 · daniel · Página do Kit 2 blusas renda (Kit23, entrada nº 1 do site): repor Offwhite 2605084 (M = 0; P 17, GG 20) ou apontar o anúncio do Meta para o Kit22 até repor; decidir os passos 2–7 do plano (título sem "Kit23", caixa "cada blusa sai por R$ 34,95", guia de tamanho, descrição, avaliações, selo mais vendido); conferir se o kit entra no Compre 2 Leve 3 → log 2026-11-29 16:06 e analises/2026-11-29_conversao-pagina-kit.md
 - 2026-11-27 · daniel · Megaeventos (12.12, Natal, 2027): decidir se cria regra de margem de evento (~8–10% em 3 a 5 produtos-âncora por 3–4 dias), verba reservada de Meta/Ads e calendário 11.11 × BF → log 2026-11-27 20:50 e analises/2026-11-27_black-friday.md

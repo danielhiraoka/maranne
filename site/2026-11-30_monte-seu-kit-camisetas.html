@@ -1,0 +1,312 @@
+<!--
+Monte seu kit - 5 camisetas gola V por R$ 119,90 (site Bagy)
+O que faz: a cliente escolhe 5 camisetas (cor x tamanho) da camiseta avulsa
+(produto 5926631) e o botao poe as 5 no carrinho. O estoque e o preco vem
+ao vivo das paginas de cada cor. O PRECO DE KIT NAO E FEITO AQUI: precisa de
+um desconto na Bagy (5 camisetas = R$ 119,90). Sem ele o carrinho cobra 5 x 29,90.
+Onde colar: bloco de HTML de uma landing page da Bagy.
+Como desligar: tirar o bloco ou despublicar a landing page.
+-->
+<div id="mk-root">
+<style>
+#mk-root{--mk-ink:#111;--mk-mute:#6b6b6b;--mk-line:#e6e6e6;--mk-soft:#f6f4f1;--mk-accent:#c2185b;max-width:1080px;margin:0 auto;padding:24px 16px 48px;font-family:inherit;color:var(--mk-ink);box-sizing:border-box}
+#mk-root *{box-sizing:border-box}
+.mk-head{text-align:center;margin-bottom:24px}
+.mk-eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mk-mute);margin:0 0 8px}
+.mk-title{font-size:28px;line-height:1.15;font-weight:500;margin:0 0 10px}
+.mk-sub{font-size:15px;color:var(--mk-mute);margin:0}
+.mk-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:start}
+.mk-photo{position:relative;background:var(--mk-soft);aspect-ratio:3/4;overflow:hidden}
+.mk-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .25s}
+.mk-thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto}
+.mk-thumbs img{width:56px;height:74px;object-fit:cover;cursor:pointer;opacity:.55;border:1px solid transparent}
+.mk-thumbs img.on{opacity:1;border-color:var(--mk-ink)}
+.mk-price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 4px}
+.mk-from{font-size:15px;color:var(--mk-mute);text-decoration:line-through}
+.mk-now{font-size:30px;font-weight:500}
+.mk-each{display:inline-block;background:var(--mk-soft);font-size:13px;padding:6px 10px;margin:4px 0 22px}
+.mk-label{font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 10px;display:flex;justify-content:space-between}
+.mk-label b{font-weight:500;text-transform:none;letter-spacing:0}
+.mk-colors{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.mk-sw{width:34px;height:34px;border-radius:50%;border:1px solid #cfcfcf;cursor:pointer;padding:0;position:relative}
+.mk-sw.on{box-shadow:0 0 0 2px #fff,0 0 0 3px var(--mk-ink)}
+.mk-sw.out{opacity:.35}
+.mk-sizes{display:flex;gap:8px;margin-bottom:22px}
+.mk-sz{min-width:56px;height:44px;border:1px solid var(--mk-line);background:#fff;cursor:pointer;font-size:14px;color:var(--mk-ink)}
+.mk-sz.on{border-color:var(--mk-ink);background:var(--mk-ink);color:#fff}
+.mk-sz:disabled{color:#bbb;background:#fafafa;cursor:not-allowed;text-decoration:line-through}
+.mk-btn{width:100%;height:52px;border:1px solid var(--mk-ink);background:#fff;color:var(--mk-ink);font-size:14px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.mk-btn.primary{background:var(--mk-ink);color:#fff}
+.mk-btn:disabled{opacity:.5;cursor:wait}
+.mk-msg{font-size:13px;color:var(--mk-accent);min-height:20px;margin:8px 0 0}
+.mk-kit{margin-top:28px;border-top:1px solid var(--mk-line);padding-top:20px}
+.mk-bar{height:3px;background:var(--mk-line);margin:0 0 14px}
+.mk-bar i{display:block;height:3px;background:var(--mk-ink);width:0;transition:width .3s}
+.mk-slots{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:16px}
+.mk-slot{aspect-ratio:3/4;border:1px dashed #cfcfcf;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;color:var(--mk-mute);position:relative;background:#fff;overflow:hidden}
+.mk-slot.full{border:1px solid var(--mk-line)}
+.mk-slot img{width:100%;height:100%;object-fit:cover}
+.mk-slot .mk-tag{position:absolute;left:0;right:0;bottom:0;background:rgba(255,255,255,.92);font-size:11px;padding:4px 2px;text-align:center;color:var(--mk-ink)}
+.mk-slot .mk-x{position:absolute;top:4px;right:4px;width:22px;height:22px;border-radius:50%;border:0;background:#fff;color:var(--mk-ink);font-size:14px;line-height:22px;cursor:pointer;padding:0}
+.mk-plus{font-size:22px;line-height:1;margin-bottom:4px}
+.mk-notes{list-style:none;padding:0;margin:20px 0 0;font-size:13px;color:var(--mk-mute)}
+.mk-notes li{margin:0 0 6px}
+@media (max-width:760px){.mk-grid{grid-template-columns:1fr;gap:20px}.mk-title{font-size:23px}.mk-photo{aspect-ratio:4/5}.mk-slots{gap:5px}}
+</style>
+
+<div class="mk-head">
+  <p class="mk-eyebrow">Monte seu kit</p>
+  <h1 class="mk-title">5 camisetas gola V do seu jeito</h1>
+  <p class="mk-sub">Escolha a cor e o tamanho de cada uma. Pode misturar tudo.</p>
+</div>
+
+<div class="mk-grid">
+  <div>
+    <div class="mk-photo"><img id="mk-img" alt="Camiseta gola V" src="https://cdn.dooca.store/117607/products/33-2.jpg?v=1730468892"></div>
+    <div class="mk-thumbs" id="mk-thumbs"></div>
+  </div>
+  <div>
+    <div class="mk-price"><span class="mk-from" id="mk-from">R$ 149,50</span><span class="mk-now">R$ 119,90</span></div>
+    <span class="mk-each" id="mk-each">Cada camiseta sai por R$ 23,98</span>
+
+    <p class="mk-label">Cor <b id="mk-color-name">Carregando...</b></p>
+    <div class="mk-colors" id="mk-colors"></div>
+
+    <p class="mk-label">Tamanho <b><a href="#" id="mk-guide" style="color:inherit">Guia de tamanhos</a></b></p>
+    <div class="mk-sizes" id="mk-sizes"></div>
+
+    <button class="mk-btn" id="mk-add" type="button">Adicionar ao kit</button>
+    <p class="mk-msg" id="mk-msg"></p>
+
+    <div class="mk-kit">
+      <p class="mk-label">Seu kit <b id="mk-count">0 de 5</b></p>
+      <div class="mk-bar"><i id="mk-bar"></i></div>
+      <div class="mk-slots" id="mk-slots"></div>
+      <button class="mk-btn primary" id="mk-buy" type="button">Escolha 5 camisetas</button>
+      <ul class="mk-notes">
+        <li>Malha de viscose com elastano, gola V, manga curta.</li>
+        <li>O desconto do kit aparece no carrinho.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var PRODUCT_SLUG = "camiseta-de-malha-de-viscose-gola-v";
+  var KIT_SIZE = 5;
+  var KIT_PRICE = 119.90;
+  var SIZE_GUIDE = "https://cdn.dooca.store/117607/size-guides/4.jpg?v=1729533556";
+  var CDN = "https://cdn.dooca.store/117607/products/";
+  /* nome, slug da cor, cor da bolinha, foto, ids das variacoes P, M, G, GG (produto 5926631) */
+  var COLORS = [
+    ["Preto", "preto", "#000000", "33-2.jpg?v=1730468892", [17760970, 17760969, 17760968, 17760965]],
+    ["Branco", "branco", "#FFFFFF", "42-13.jpg?v=1730468897", [17760963, 17760961, 17760958, 17760957]],
+    ["Marinho", "marinho", "#1c2a55", "16-4.jpg?v=1730468919", [17760955, 17760953, 17760942, 17760938]],
+    ["Pink", "pink", "#FF0084", "22-3.jpg?v=1730468901", [17760935, 17760929, 17760926, 17760923]],
+    ["Mostarda", "mostarda", "#E0B12E", "10-11.jpg?v=1730468906", [17760920, 17760915, 17760911, 17760908]],
+    ["Verde", "verde", "#2f7d32", "4-181.jpg?v=1730475122", [21995366, 21995367, 21995368, 21995369]],
+    ["Amarelo", "amarelo", "#F5E04A", "22-42.jpg?v=1730475402", [21995370, 21995372, 21995373, 21995374]],
+    ["Rosa Chiclete", "rosa-chiclete", "#FF5FA2", "7-119.jpg?v=1730475388", [21995375, 21995376, 21995377, 21995378]]
+  ];
+  var SIZES = ["P", "M", "G", "GG"];
+
+  var root = document.getElementById("mk-root");
+  if (!root || root.getAttribute("data-on")) return;
+  root.setAttribute("data-on", "1");
+  var $ = function (id) { return document.getElementById(id); };
+
+  var data = {};        /* slug -> {name, hex, images:[], unit, vars:{P:{id,balance}}} */
+  var cur = null;       /* slug da cor escolhida */
+  var size = null;
+  var kit = [];         /* [{slug,size,id}] */
+
+  function brl(n) { return "R$ " + n.toFixed(2).replace(".", ","); }
+  function msg(t) { $("mk-msg").textContent = t || ""; }
+
+  function parseProduct(html) {
+    var i = html.indexOf("product: {");
+    if (i < 0) return null;
+    var j = html.indexOf("\n", i);
+    var raw = html.slice(i + 9, j).trim().replace(/,$/, "");
+    try { return JSON.parse(raw); } catch (e) { return null; }
+  }
+
+  /* dados fixos ja servem para montar; o estoque (balance) e as fotos chegam
+     depois, uma cor por vez (a Bagy barra pedidos simultaneos com erro 429) */
+  COLORS.forEach(function (c) {
+    var d = { name: c[0], hex: c[2], unit: 0, images: [CDN + c[3]], vars: {}, loaded: false };
+    SIZES.forEach(function (s, i) { d.vars[s] = { id: c[4][i], balance: null }; });
+    data[c[1]] = d;
+  });
+
+  function load(slug, tries) {
+    var d = data[slug];
+    if (d.loaded) return Promise.resolve();
+    return fetch("/" + PRODUCT_SLUG + "/" + slug, { credentials: "same-origin" })
+      .then(function (r) {
+        if (r.status === 429 && (tries || 0) < 2) {
+          return new Promise(function (ok) { setTimeout(ok, 1500); }).then(function () { return load(slug, (tries || 0) + 1); });
+        }
+        return r.text().then(function (h) {
+          var p = parseProduct(h);
+          if (!p || !p.variations || !p.variations.length) return;
+          var v0 = p.variations[0];
+          d.unit = parseFloat(v0.price) || 0;
+          var imgs = (v0.images || []).map(function (x) { return x.src; });
+          if (imgs.length) d.images = imgs;
+          p.variations.forEach(function (v) {
+            var s = v.attribute && v.attribute.name;
+            if (s && d.vars[s]) d.vars[s] = { id: v.id, balance: v.balance || 0 };
+          });
+          d.loaded = true;
+        });
+      })
+      .catch(function () {});
+  }
+
+  var queue = [], busy = false;
+  function enqueue(slug, first) {
+    if (data[slug].loaded) return;
+    if (first) queue.unshift(slug); else queue.push(slug);
+    run();
+  }
+  function run() {
+    if (busy || !queue.length) return;
+    busy = true;
+    var slug = queue.shift();
+    load(slug).then(function () {
+      busy = false;
+      onLoaded(slug);
+      setTimeout(run, 350);
+    });
+  }
+
+  function used(id) { return kit.filter(function (k) { return k.id === id; }).length; }
+  function free(slug, s) {
+    var v = data[slug] && data[slug].vars[s];
+    if (!v) return 0;
+    if (v.balance === null) return 99; /* estoque ainda nao lido: deixa escolher */
+    return v.balance - used(v.id);
+  }
+  function colorHasStock(slug) { return SIZES.some(function (s) { return free(slug, s) > 0; }); }
+
+  function drawColors() {
+    var el = $("mk-colors"); el.innerHTML = "";
+    COLORS.forEach(function (c) {
+      if (!data[c[1]]) return;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "mk-sw" + (c[1] === cur ? " on" : "") + (colorHasStock(c[1]) ? "" : " out");
+      b.style.background = c[2];
+      b.title = c[0];
+      b.setAttribute("aria-label", c[0]);
+      b.onclick = function () { pick(c[1]); };
+      el.appendChild(b);
+    });
+  }
+
+  function drawSizes() {
+    var el = $("mk-sizes"); el.innerHTML = "";
+    SIZES.forEach(function (s) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "mk-sz" + (s === size ? " on" : ""); b.textContent = s;
+      if (!cur || free(cur, s) <= 0) { b.disabled = true; if (s === size) size = null; }
+      b.onclick = function () { size = s; msg(""); drawSizes(); };
+      el.appendChild(b);
+    });
+  }
+
+  function drawPhoto() {
+    var d = data[cur]; if (!d) return;
+    $("mk-img").src = d.images[0] || $("mk-img").src;
+    var t = $("mk-thumbs"); t.innerHTML = "";
+    d.images.slice(0, 6).forEach(function (src, i) {
+      var im = document.createElement("img");
+      im.src = src; im.alt = d.name; if (i === 0) im.className = "on";
+      im.onclick = function () { $("mk-img").src = src; [].forEach.call(t.children, function (x) { x.className = ""; }); im.className = "on"; };
+      t.appendChild(im);
+    });
+  }
+
+  function pick(slug) {
+    cur = slug; $("mk-color-name").textContent = data[slug].name; msg("");
+    drawColors(); drawSizes(); drawPhoto();
+    enqueue(slug, true);
+  }
+
+  var priced = false;
+  function onLoaded(slug) {
+    var d = data[slug];
+    if (!priced && d.unit > 0) {
+      priced = true;
+      $("mk-from").textContent = brl(d.unit * KIT_SIZE);
+      $("mk-each").textContent = "Cada camiseta sai por " + brl(KIT_PRICE / KIT_SIZE) + " (avulsa " + brl(d.unit) + ")";
+    }
+    /* tira do kit o que esgotou */
+    var before = kit.length;
+    kit = kit.filter(function (k) { var v = data[k.slug].vars[k.size]; return v.balance === null || used(v.id) <= v.balance; });
+    if (kit.length < before) msg("Uma camiseta que você escolheu acabou e saiu do kit. Escolha outra.");
+    drawColors(); drawSizes(); drawKit();
+    if (slug === cur) drawPhoto();
+  }
+
+  function drawKit() {
+    var el = $("mk-slots"); el.innerHTML = "";
+    for (var i = 0; i < KIT_SIZE; i++) {
+      var k = kit[i], d = document.createElement("div");
+      if (k) {
+        d.className = "mk-slot full";
+        d.innerHTML = '<img alt=""><span class="mk-tag"></span><button type="button" class="mk-x" aria-label="Remover">&times;</button>';
+        d.querySelector("img").src = data[k.slug].images[0] || "";
+        d.querySelector(".mk-tag").textContent = data[k.slug].name + " " + k.size;
+        (function (idx) { d.querySelector(".mk-x").onclick = function () { kit.splice(idx, 1); refresh(); }; })(i);
+      } else {
+        d.className = "mk-slot";
+        d.innerHTML = '<span class="mk-plus">+</span><span>Camiseta ' + (i + 1) + "</span>";
+      }
+      el.appendChild(d);
+    }
+    $("mk-count").textContent = kit.length + " de " + KIT_SIZE;
+    $("mk-bar").style.width = (kit.length / KIT_SIZE * 100) + "%";
+    var f = KIT_SIZE - kit.length;
+    $("mk-buy").textContent = f ? ("Escolha mais " + f + " camiseta" + (f > 1 ? "s" : "")) : ("Comprar meu kit - " + brl(KIT_PRICE));
+    $("mk-add").textContent = f ? "Adicionar ao kit" : "Kit completo";
+  }
+
+  function refresh() { drawColors(); drawSizes(); drawKit(); }
+
+  $("mk-add").onclick = function () {
+    if (kit.length >= KIT_SIZE) { msg("Seu kit j\u00e1 tem 5 camisetas. Toque no \u00d7 para trocar uma."); return; }
+    if (!cur) return;
+    if (!size) { msg("Escolha o tamanho."); return; }
+    if (free(cur, size) <= 0) { msg("Esse tamanho acabou nessa cor."); return; }
+    kit.push({ slug: cur, size: size, id: data[cur].vars[size].id });
+    msg(""); refresh();
+    if (kit.length < KIT_SIZE) $("mk-slots").scrollIntoView({ behavior: "smooth", block: "nearest" });
+  };
+
+  function addToCart(id, q) {
+    var body = new URLSearchParams({ variation_id: String(id), quantity: String(q) });
+    return fetch("/action/cart/add", { method: "POST", body: body, credentials: "same-origin", headers: { "X-Requested-With": "XMLHttpRequest" } })
+      .then(function (r) { if (!r.ok) throw new Error("add " + r.status); });
+  }
+
+  $("mk-buy").onclick = function () {
+    if (kit.length < KIT_SIZE) { msg("Faltam " + (KIT_SIZE - kit.length) + " camisetas para fechar o kit."); return; }
+    var q = {}; kit.forEach(function (k) { q[k.id] = (q[k.id] || 0) + 1; });
+    var ids = Object.keys(q), btn = $("mk-buy");
+    btn.disabled = true; btn.textContent = "Adicionando...";
+    ids.reduce(function (p, id) { return p.then(function () { return addToCart(id, q[id]); }); }, Promise.resolve())
+      .then(function () { window.location.href = "/carrinho"; })
+      .catch(function () { btn.disabled = false; drawKit(); msg("N\u00e3o conseguimos adicionar. Tente de novo."); });
+  };
+
+  $("mk-guide").onclick = function (e) { e.preventDefault(); window.open(SIZE_GUIDE, "_blank"); };
+
+  pick(COLORS[0][1]);
+  drawKit();
+  COLORS.forEach(function (c) { enqueue(c[1]); });
+})();
+</script>
+</div>
