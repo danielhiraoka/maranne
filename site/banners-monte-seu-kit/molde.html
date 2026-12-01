@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Molde do banner "Monte seu kit" da home (01/12/2026), versao 2: modelos sem fundo, grandes e sobrepostas.
+     Mesmo visual dos banners Novidades e Kits essenciais (off-white, Montserrat + Cormorant italico).
+     Renderizado com Chrome headless: molde.html?f=D (computador 1920x650) | molde.html?f=M (celular 650x900)
+     Fotos: camiseta gola V avulsa (produto Bagy 5926631), fotos/ = originais da CDN, sem-fundo/ = recorte
+     (rembg birefnet-portrait, mesma funcao da skill criar-combos).
+     Oferta: leve 5, pague 4 (promocao na Bagy). Preco 4 x 29,90 = 119,60: conferir antes de subir. -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=block" rel="stylesheet">
+<style>
+:root{--fundo:#F4EFEA;--texto:#2B2426;--suave:#8A7C78;--nude:#D8BAAF;--nude2:#EADBD3}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fff}
+.b{position:relative;overflow:hidden;background:var(--fundo);font-family:Montserrat,sans-serif;color:var(--texto)}
+.D{width:1920px;height:650px}.M{width:650px;height:900px}
+.olho{font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--suave)}
+.tit{font-weight:300;line-height:1.02;letter-spacing:-.01em}
+.tit em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;letter-spacing:0}
+.fio{height:1px;background:var(--nude)}
+.sub{font-weight:400;color:var(--suave);line-height:1.55}
+.sub b{color:var(--texto);font-weight:600}
+.cta{display:inline-flex;align-items:center;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#fff;background:var(--texto)}
+.preco{display:flex;align-items:baseline;gap:14px}
+.preco .de{color:var(--suave);text-decoration:line-through}
+.preco .por{font-weight:600}
+.cinco{position:absolute;font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--nude2);line-height:.8;pointer-events:none}
+.mod{position:absolute;bottom:0;filter:drop-shadow(-10px 0 18px rgba(60,40,30,.16))}
+.mod img{display:block;width:100%;height:auto}
+.num{position:absolute;font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--texto);text-align:center}
+.selo{position:absolute;border-radius:50%;background:var(--texto);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-10deg);box-shadow:0 10px 24px rgba(43,36,38,.25)}
+.selo i{font-family:'Cormorant Garamond',serif;font-style:italic;line-height:1}
+.selo b{font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.selo s{text-decoration:none;font-weight:400;letter-spacing:.04em;opacity:.8}
+</style></head>
+<body>
+<div id="r"></div>
+<script>
+var f=new URLSearchParams(location.search).get('f')||'D';
+var seta='<svg width="22" height="10" viewBox="0 0 22 10"><path d="M0 5h20M16 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
+/* ordem da esquerda para a direita; a 5a (marinho) fica na frente, com o selo */
+var C=['preto','branco','pink','mostarda','marinho'];
+var PRECO='119,60', DE='149,50', CADA='23,92';
+/* modelos: foto 1024x1280, a modelo ocupa ~x 210-800. w = largura da foto inteira no banner */
+function fila(x0,passo,w,baixo,topoNum,fnum){return C.map(function(c,i){
+  var x=x0+i*passo;
+  return `<div class="mod" style="left:${x}px;width:${w}px;bottom:${baixo}px;z-index:${i+1}"><img src="sem-fundo/${c}.png"></div>`
+   + `<div class="num" style="left:${x+w*.5-30}px;width:60px;top:${topoNum}px;font-size:${fnum}px;z-index:9">${i+1}ª</div>`}).join('')}
+var T={
+D:`<div style="position:absolute;left:50%;top:0;height:650px;width:1440px;transform:translateX(-50%)">
+  <div style="position:absolute;left:20px;top:0;height:650px;width:520px;display:flex;flex-direction:column;justify-content:center;z-index:10">
+   <div class="olho" style="font-size:15px">Monte seu kit · camisetas gola V</div>
+   <div class="tit" style="font-size:84px;margin-top:22px">Leve 5,<br><em style="font-size:118px">pague 4</em></div>
+   <div class="sub" style="font-size:19px;margin-top:22px">Escolha cor e tamanho de cada uma.<br><b>A 5ª camiseta sai de graça.</b></div>
+   <div class="preco" style="margin-top:26px"><span class="de" style="font-size:18px">R$ ${DE}</span><span class="por" style="font-size:34px">R$ ${PRECO}</span><span class="sub" style="font-size:16px">R$ ${CADA} cada</span></div>
+   <div><div class="cta" style="font-size:14px;margin-top:30px;gap:14px;padding:18px 30px">Montar meu kit ${seta}</div></div>
+  </div>
+  ${fila(560,150,560,-150,62,30)}
+  <div class="selo" style="width:156px;height:156px;left:1478px;top:372px;z-index:12"><i style="font-size:56px">5ª</i><b style="font-size:15px;margin-top:4px">grátis</b></div>
+ </div>`,
+M:`<div style="position:absolute;inset:0">
+  <div style="position:absolute;left:0;right:0;top:44px;text-align:center;z-index:10">
+   <div class="olho" style="font-size:13px">Monte seu kit · camisetas gola V</div>
+   <div class="tit" style="font-size:62px;margin-top:14px">Leve 5, <em style="font-size:84px">pague 4</em></div>
+   <div class="sub" style="font-size:18px;margin-top:8px">Escolha cor e tamanho de cada uma.<br><b>A 5ª camiseta sai de graça.</b></div>
+  </div>
+  ${fila(-112,108,506,-40,284,24)}
+  <div class="selo" style="width:118px;height:118px;left:518px;top:580px;z-index:12"><i style="font-size:42px">5ª</i><b style="font-size:12px;margin-top:2px">grátis</b></div>
+  <div style="position:absolute;left:0;right:0;bottom:0;height:150px;z-index:11;background:linear-gradient(rgba(244,239,234,0),var(--fundo) 38%);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:30px;gap:14px">
+   <div class="preco"><span class="de" style="font-size:16px">R$ ${DE}</span><span class="por" style="font-size:28px">R$ ${PRECO}</span><span class="sub" style="font-size:15px">R$ ${CADA} cada</span></div>
+   <div class="cta" style="font-size:14px;gap:12px;padding:15px 28px">Montar meu kit ${seta}</div>
+  </div>
+ </div>`
+};
+document.getElementById('r').innerHTML='<div class="b '+f+'">'+T[f]+'</div>';
+</script>
+</body></html>
