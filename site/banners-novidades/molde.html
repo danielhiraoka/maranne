@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- Molde do banner "Novidades" (pós-Black Friday, 30/11/2026). Renderizado com Chrome headless:
+     molde.html?f=d (computador 1920x300) | molde.html?f=m (celular 800x300)
+     Fotos direto da CDN da Bagy (short saia rosa, pantalona poá creme, blusa oversized renda preta). -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=block" rel="stylesheet">
+<style>
+:root{--fundo:#F4EFEA;--texto:#2B2426;--suave:#8A7C78;--nude:#D8BAAF}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fff}
+.b{position:relative;overflow:hidden;background:var(--fundo);font-family:Montserrat,sans-serif;color:var(--texto);display:flex;align-items:center}
+.d{width:1920px;height:300px}.m{width:800px;height:300px}.D{width:1920px;height:650px}.M{width:650px;height:900px}
+.f{background-repeat:no-repeat;background-color:#E6E1E3;flex:none}
+.short{background-image:url(https://cdn.dooca.store/117607/products/6-6rlmg.jpg)}
+.calca{background-image:url(https://cdn.dooca.store/117607/products/2-db2lk.jpg)}
+.blusa{background-image:url(https://cdn.dooca.store/117607/products/8-3fvz8.jpg)}
+.olho{font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--suave)}
+.tit{font-weight:300;line-height:1;letter-spacing:-.01em}
+.tit em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;letter-spacing:0}
+.fio{height:1px;background:var(--nude)}
+.cta{display:inline-flex;align-items:center;gap:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;border-bottom:1px solid var(--texto);padding-bottom:6px}
+.nomes{font-weight:400;color:var(--suave);letter-spacing:.04em}
+</style></head>
+<body>
+<div id="r"></div>
+<script>
+var f=new URLSearchParams(location.search).get('f')||'d';
+var seta='<svg width="22" height="10" viewBox="0 0 22 10"><path d="M0 5h20M16 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>';
+/* recorte: mostra do topo t ao fim b (fração da altura da foto 1024x1280), centralizado em cx */
+function fr(cls,w,h,t,b,cx){var H=Math.max(h/(b-t),h),W=H*0.8;if(W<w){W=w;H=W*1.25}
+ var x=w/2-W*(cx||.5),y=-t*H;
+ return '<div class="f '+cls+'" style="width:'+w+'px;height:'+h+'px;background-size:'+W+'px '+H+'px;background-position:'+x+'px '+y+'px"></div>'}
+var T={
+d:`<div style="position:absolute;left:50%;top:0;height:300px;width:1440px;transform:translateX(-50%);display:flex;align-items:center">
+  <div style="width:560px;padding-left:40px">
+   <div class="olho" style="font-size:12px">Nova coleção</div>
+   <div class="tit" style="font-size:50px;margin-top:16px">Chegaram as <em style="font-size:66px">novidades</em></div>
+   <div class="nomes" style="font-size:15px;margin-top:14px">Short saia · Pantalona de poá · Blusa com renda</div>
+   <div class="cta" style="font-size:12px;margin-top:24px">Confira ${seta}</div>
+  </div>
+  <div style="flex:1;display:flex;justify-content:flex-end;gap:14px;height:300px">
+   ${fr('calca',270,300,.175,.965)}
+   ${fr('short',270,300,.215,.78)}
+   ${fr('blusa',270,300,.25,.78)}
+  </div>
+ </div>`,
+m:`<div style="width:340px;padding-left:34px;flex:none">
+   <div class="olho" style="font-size:10px">Nova coleção</div>
+   <div class="tit" style="font-size:34px;margin-top:12px">Chegaram as<br><em style="font-size:48px">novidades</em></div>
+   <div class="cta" style="font-size:10px;margin-top:20px;gap:8px">Confira ${seta}</div>
+  </div>
+  <div style="flex:1;display:flex;justify-content:flex-end;gap:8px;height:300px">
+   ${fr('calca',146,300,.175,.965)}
+   ${fr('short',146,300,.215,.76)}
+   ${fr('blusa',146,300,.25,.86,.47)}
+  </div>`,
+/* padrão do carrossel da home (informado pelo daniel em 01/12): 1920x650 e 650x900 */
+D:`<div style="position:absolute;left:50%;top:0;height:650px;width:1440px;transform:translateX(-50%);display:flex;align-items:center">
+  <div style="width:540px;padding-left:20px">
+   <div class="olho" style="font-size:15px">Nova coleção</div>
+   <div class="tit" style="font-size:70px;margin-top:24px">Chegaram as<br><em style="font-size:96px">novidades</em></div>
+   <div class="fio" style="width:64px;margin:34px 0 26px"></div>
+   <div class="nomes" style="font-size:19px;line-height:1.7">Short saia<br>Pantalona de poá<br>Blusa com renda</div>
+   <div class="cta" style="font-size:14px;margin-top:38px;gap:14px">Confira ${seta}</div>
+  </div>
+  <div style="flex:1;display:flex;justify-content:flex-end;gap:14px;height:650px">
+   ${fr('calca',290,650,.04,.80)}
+   ${fr('short',290,650,.04,.80)}
+   ${fr('blusa',290,650,.04,.80)}
+  </div>
+ </div>`,
+M:`<div style="position:absolute;left:0;top:0;width:650px;height:900px">
+  <div style="padding:52px 40px 0">
+   <div class="olho" style="font-size:12px">Nova coleção</div>
+   <div class="tit" style="font-size:44px;margin-top:16px">Chegaram as <em style="font-size:60px">novidades</em></div>
+   <div style="display:flex;justify-content:space-between;align-items:center;margin-top:20px">
+    <div class="nomes" style="font-size:14px">Short saia · Pantalona de poá · Blusa com renda</div>
+   </div>
+   <div class="cta" style="font-size:12px;margin-top:22px;gap:10px">Confira ${seta}</div>
+  </div>
+  <div style="position:absolute;left:24px;right:24px;bottom:24px;height:584px;display:flex;gap:10px">
+   ${fr('calca',296,584,.04,.97)}
+   <div style="display:flex;flex-direction:column;gap:10px">
+    ${fr('short',295,287,.25,.73)}
+    ${fr('blusa',295,287,.36,.84)}
+   </div>
+  </div>
+ </div>`
+};
+document.getElementById('r').innerHTML='<div class="b '+f+'">'+T[f]+'</div>';
+</script>
+</body></html>

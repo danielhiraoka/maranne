@@ -27,6 +27,8 @@ Migrada do log em 2026-11-12. Os itens abaixo estavam abertos **segundo o log**;
 
 ## Promoções e ads
 
+- 2026-12-01 · daniel · Banner Novidades da home (1920×650 e 650×900, `site/banners-novidades/novidades-home-*`; editáveis no Canva: https://www.canva.com/d/U3cyb2phVrQNJcn e https://www.canva.com/d/wtd1qk561NNivma): subir na Bagy no lugar do banner da Black, com link para a categoria Novidades; conferir no celular → log 2026-12-01 00:05 e 00:08
+
 - 2026-11-30 · daniel · Página "Monte seu kit" 5 camisetas por R$ 119,90 (`site/2026-11-30_monte-seu-kit-camisetas.html`): criar na Bagy o desconto só da camiseta avulsa 5926631 (5 peças = R$ 119,90, ou seja 19,8%/R$ 29,60) e testar no carrinho; criar a landing page com um bloco de HTML e colar o arquivo (ver se o bloco roda script); conferir no celular; pôr link na página do Kit6 → log 2026-11-30 19:50
 
 - 2026-11-30 · daniel · Fluxo Clent nº 5 (oferta + cupom 10% 15 dias após a entrega) criado desligado, modelo aprovado. Antes de ligar, no painel: reentrada 30 dias, imagem do cabeçalho = foto da oferta, conferir se as respostas no 4246 oficial ("só disparos") chegam ao atendimento, ver se o cupom soma com promoções da Bagy; decidir compra mínima, lembrete de vencimento e categorias → log 2026-11-30 17:10 e analises/2026-11-30_fluxo-oferta-pos-entrega.md
