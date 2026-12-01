@@ -23,7 +23,7 @@
 - `precos/<data>_<loja>-<tema>-antes.csv` — preços salvos antes de uma mudança em lote (para poder voltar)
 - `analises/<data>_<tema>.md` — análises de vendas, margem, promoções e ads (relatórios completos; o log aponta para elas)
 - `analises/acompanhamento-<tema>.md` — páginas vivas de acompanhamento (uma linha por semana + registro das mudanças); ex.: `acompanhamento-pagina-kit23.md` (conversão da página do Kit23 no site)
-- `site/<data>_script-<tema>.html` — scripts prontos para colar na Bagy (Scripts), com o que fazem e como desligar; `site/<data>_<pagina>.html` — blocos de HTML para landing pages da Bagy (ex.: `2026-11-30_monte-seu-kit-camisetas.html`); `site/banners-black-friday/` — banners da Black (molde.html + PNGs); `site/banners-novidades/` — banner Novidades pós-Black (home 1920×650 e 650×900; faixa das categorias 1920×300 e 800×300)
+- `site/<data>_script-<tema>.html` — scripts prontos para colar na Bagy (Scripts), com o que fazem e como desligar; `site/<data>_<pagina>.html` — blocos de HTML para landing pages da Bagy (ex.: `2026-11-30_monte-seu-kit-camisetas.html`); `site/banners-black-friday/` — banners da Black (molde.html + PNGs); `site/banners-novidades/` — banner Novidades pós-Black (home 1920×650 e 650×900; faixa das categorias 1920×300 e 800×300); `site/banners-kits-essenciais/` — banner Kits essenciais da home (1920×650 e 650×900)
 - `site/tabelas-medidas/` — tabelas de medidas com croqui (SVG/PNG/PDF, prontas para importar no Canva) e o script que as gera
 - `log/AAAA/MM/` — diário de ações, análises e decisões (buscar por etiqueta)
 

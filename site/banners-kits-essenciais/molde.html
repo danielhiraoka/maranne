@@ -1,0 +1,70 @@
+<!doctype html>
+<!-- Molde do banner "Kits essenciais" da home (01/12/2026). Renderizado com Chrome headless:
+     molde.html?f=D (computador 1920x650) | molde.html?f=M (celular 650x900)
+     Fotos de capa dos kits de 2 na CDN da Bagy (duas modelos, fundo branco). Preços de 01/12/2026: conferir antes de subir. -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=block" rel="stylesheet">
+<style>
+:root{--fundo:#F4EFEA;--texto:#2B2426;--suave:#8A7C78;--nude:#D8BAAF}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fff}
+.b{position:relative;overflow:hidden;background:var(--fundo);font-family:Montserrat,sans-serif;color:var(--texto)}
+.D{width:1920px;height:650px}.M{width:650px;height:900px}
+.f{background-repeat:no-repeat;background-color:#fff;flex:none}
+.blusa{background-image:url(https://cdn.dooca.store/117607/products/13-zx4gw.jpg)}
+.regata{background-image:url(https://cdn.dooca.store/117607/products/1-276.jpg)}
+.calca{background-image:url(https://cdn.dooca.store/117607/products/1-26.jpg)}
+.olho{font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--suave)}
+.tit{font-weight:300;line-height:1.02;letter-spacing:-.01em}
+.tit em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;letter-spacing:0}
+.fio{height:1px;background:var(--nude)}
+.sub{font-weight:400;color:var(--suave);line-height:1.6}
+.cta{display:inline-flex;align-items:center;font-weight:600;letter-spacing:.24em;text-transform:uppercase;border-bottom:1px solid var(--texto);padding-bottom:6px}
+.card .nome{font-weight:500;letter-spacing:.02em}
+.card .preco{color:var(--suave);font-weight:400}
+.card .preco b{color:var(--texto);font-weight:600}
+</style></head>
+<body>
+<div id="r"></div>
+<script>
+var f=new URLSearchParams(location.search).get('f')||'D';
+var seta='<svg width="22" height="10" viewBox="0 0 22 10"><path d="M0 5h20M16 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>';
+/* recorte: mostra do topo t ao fim b (fração da altura da foto 1024x1280), centralizado em cx */
+function fr(cls,w,h,t,b,cx){var H=Math.max(h/(b-t),h),W=H*0.8;if(W<w){W=w;H=W*1.25}
+ var x=w/2-W*(cx||.5),y=-t*H;
+ return '<div class="f '+cls+'" style="width:'+w+'px;height:'+h+'px;background-size:'+W+'px '+H+'px;background-position:'+x+'px '+y+'px"></div>'}
+var K=[['blusa','Kit 2 blusas com renda','69,90','34,95'],['regata','Kit 2 regatas decote V','99,90','49,95'],['calca','Kit 2 pantalonas com pregas','119,90','59,95']];
+var KM=[['blusa','Blusas com renda','69,90'],['regata','Regatas decote V','99,90'],['calca','Pantalonas','119,90']];
+function card(k,w,h,t,b,fn,fp,gap){return `<div class="card" style="width:${w}px">${fr(k[0],w,h,t,b)}
+ <div class="nome" style="font-size:${fn}px;margin-top:${gap}px">${k[1]}</div>
+ <div class="preco" style="font-size:${fp}px;margin-top:4px">2 por <b>R$ ${k[2]}</b> · R$ ${k[3]} cada</div></div>`}
+var T={
+D:`<div style="position:absolute;left:50%;top:0;height:650px;width:1440px;transform:translateX(-50%);display:flex;align-items:center">
+  <div style="width:470px;padding-left:20px">
+   <div class="olho" style="font-size:15px">Kits essenciais</div>
+   <div class="tit" style="font-size:66px;margin-top:24px">O básico que<br>vale <em style="font-size:90px">em dobro</em></div>
+   <div class="fio" style="width:64px;margin:34px 0 26px"></div>
+   <div class="sub" style="font-size:19px">Peças que combinam com tudo,<br>em kits de 2 com preço especial.</div>
+   <div class="cta" style="font-size:14px;margin-top:38px;gap:14px">Ver os kits ${seta}</div>
+  </div>
+  <div style="flex:1;display:flex;justify-content:flex-end;gap:24px;align-items:center">
+   ${K.map(k=>card(k,300,375,0,1,17,16,18)).join('')}
+  </div>
+ </div>`,
+M:`<div style="position:absolute;inset:0">
+  <div style="padding:50px 40px 0">
+   <div class="olho" style="font-size:14px">Kits essenciais</div>
+   <div class="tit" style="font-size:48px;margin-top:16px">O básico que vale<br><em style="font-size:66px">em dobro</em></div>
+   <div class="sub" style="font-size:18px;margin-top:14px">Peças que combinam com tudo, em kits de 2.</div>
+  </div>
+  <div style="position:absolute;left:24px;right:24px;top:322px;display:flex;gap:10px">
+   ${KM.map(k=>`<div class="card" style="width:194px">${fr(k[0],194,380,0,1)}
+    <div class="nome" style="font-size:16px;margin-top:12px">${k[1]}</div>
+    <div class="preco" style="font-size:16px;margin-top:4px">2 por <b>R$ ${k[2]}</b></div></div>`).join('')}
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:46px;text-align:center"><div class="cta" style="font-size:15px;gap:12px">Ver os kits ${seta}</div></div>
+ </div>`
+};
+document.getElementById('r').innerHTML='<div class="b '+f+'">'+T[f]+'</div>';
+</script>
+</body></html>
