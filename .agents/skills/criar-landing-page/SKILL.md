@@ -11,10 +11,11 @@ só `<div>`, que o daniel cola na Bagy. O agente **não tem acesso ao painel da
 Bagy**: ele prepara, testa no site e entrega; quem cola e cria promoção é o
 usuário.
 
-Modelo pronto e já no ar: `site/2026-11-30_monte-seu-kit-camisetas.html`
-(Monte seu kit, leve 5 pague 4). **Comece copiando e adaptando esse arquivo**:
-ele já resolve leitura de estoque, fila contra o erro 429, carrinho, celular e
-seções de conteúdo.
+Modelo pronto: `site/2026-12-04_monte-seu-kit-blusas-manga-34.html` (kit de 3
+com preço fixo de kit, v1.1). **Comece copiando e adaptando esse arquivo**:
+ele já resolve leitura de estoque, fila contra o erro 429, cores novas que
+entram sozinhas, carrinho, celular e seções de conteúdo. Para "leve X, pague Y"
+(vaga grátis no kit), veja `site/2026-11-30_monte-seu-kit-camisetas.html`.
 
 ## 1. Entender o pedido (antes de escrever)
 
@@ -53,6 +54,16 @@ Regras que já custaram tempo:
 - Cada página pesa ~850 KB. No bloco, ponha os **ids e a primeira foto fixos**
   (tirados do passo 2) para a página abrir na hora, e leia estoque e fotos ao
   vivo em fila, começando pela cor que a cliente está vendo.
+- **Cores novas entram sozinhas**: a lista fixa é só para abrir rápido. Ao ler
+  cada página, o bloco compara `product.colors` com a lista e põe na fila as
+  cores que faltam (nome, bolinha, fotos, ids e estoque saem da página da cor).
+  Cor nova só aparece depois de carregar e se tiver estoque. Assim, cadastrar
+  uma cor na Bagy não exige mexer no bloco. Teste: tire uma cor da lista fixa
+  e veja se ela aparece com os ids certos e entra no kit.
+- **Cor sem estoque nenhum fica escondida** e volta sozinha quando repor. Se o
+  usuário disser "faltou a cor X", confira o estoque real (Bling 1 + MRN II,
+  regra do `AGENTS.md`) antes de mexer: na blusa 3/4 Verde Salsa o Bling 1
+  tinha centenas e o MRN II o mesmo negativo, soma 0, igual ao site.
 - **Não use a API GraphQL da loja** (`shop_ctx.api_url`): o acesso foi barrado
   como não autorizado. Fique nas páginas públicas e nas rotas do carrinho abaixo.
 
