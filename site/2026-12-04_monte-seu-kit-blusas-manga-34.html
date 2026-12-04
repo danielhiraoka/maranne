@@ -12,7 +12,12 @@ unidades), limitada a blusa 8405336. Sem ela o carrinho cobra 3 x 39,90.
 Se a promocao ficar com outro valor, mude DESCONTO_KIT no script.
 Video: preencher VIDEO_URL (link .mp4 ou do YouTube) para aparecer a secao.
 Como desligar: tirar o bloco ou despublicar a landing page.
+Cores: as 4 abaixo vem com ids e foto fixos (abrem na hora). Cor nova
+cadastrada no produto 8405336 da Bagy aparece sozinha, sem mexer aqui.
+Cor sem estoque nenhum (hoje a Verde: Bling 1 + MRN II = 0) fica escondida
+e volta sozinha quando o site tiver estoque.
 Versao 1 (04/12/2026), adaptada do Monte seu kit de camisetas.
+Versao 1.1 (04/12/2026): cores novas do produto entram sozinhas.
 -->
 <div id="m3-root">
 <style>
@@ -307,6 +312,7 @@ body.m3-st-on .app-fab,body.m3-st-on [id^="___ratingbadge"]{bottom:68px!importan
         }
         return r.text().then(function (h) {
           var p = parseProduct(h);
+          if (p && p.colors) newColors(p.colors);
           if (!p || !p.variations || !p.variations.length) return;
           var v0 = p.variations[0];
           d.unit = parseFloat(v0.price) || 0;
@@ -320,6 +326,19 @@ body.m3-st-on .app-fab,body.m3-st-on [id^="___ratingbadge"]{bottom:68px!importan
         });
       })
       .catch(function () {});
+  }
+
+  /* cor nova cadastrada no produto da Bagy entra sozinha: nome, bolinha, fotos,
+     ids e estoque saem da pagina da cor. So aparece depois de carregar e se tiver estoque. */
+  function newColors(list) {
+    list.forEach(function (c) {
+      if (!c || !c.slug || data[c.slug]) return;
+      COLORS.push([c.name, c.slug, c.hexadecimal || "#cccccc", null, null]);
+      var d = { name: c.name, hex: c.hexadecimal, images: [], vars: {}, loaded: false, isNew: true };
+      SIZES.forEach(function (s) { d.vars[s] = { id: null, balance: null }; });
+      data[c.slug] = d;
+      queue.push(c.slug);
+    });
   }
 
   var queue = [], busy = false;
@@ -345,7 +364,8 @@ body.m3-st-on .app-fab,body.m3-st-on [id^="___ratingbadge"]{bottom:68px!importan
   function colorHasStock(slug) { return SIZES.some(function (s) { return free(slug, s) > 0; }); }
 
   /* cor sem estoque nenhum some da lista (ex.: Verde hoje); volta sozinha quando repor */
-  function visible(c) { return !data[c[1]].loaded || colorHasStock(c[1]) || c[1] === cur; }
+  function okColor(c) { var d = data[c[1]]; return d.loaded ? colorHasStock(c[1]) : !d.isNew; }
+  function visible(c) { return okColor(c) || c[1] === cur; }
 
   function drawColors() {
     var el = $("m3-colors"); el.innerHTML = "";
@@ -400,7 +420,7 @@ body.m3-st-on .app-fab,body.m3-st-on [id^="___ratingbadge"]{bottom:68px!importan
     if (kit.length < before) msg("Uma blusa que voc\u00ea escolheu acabou e saiu do kit. Escolha outra.");
     /* se a cor aberta nao tem estoque, abre a primeira que tem */
     if (slug === cur && d.loaded && !colorHasStock(slug)) {
-      var alt = COLORS.filter(function (c) { return !data[c[1]].loaded || colorHasStock(c[1]); })[0];
+      var alt = COLORS.filter(okColor)[0];
       if (alt && alt[1] !== cur) { pick(alt[1]); return; }
     }
     drawColors(); drawSizes(); drawKit();
