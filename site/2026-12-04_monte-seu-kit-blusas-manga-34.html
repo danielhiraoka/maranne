@@ -1,0 +1,506 @@
+<!--
+Monte seu kit - 3 blusas manga 3/4 com abertura nas costas (site Bagy)
+Pagina: landing page nova (bloco de HTML); URL a definir pelo daniel.
+O que faz: a cliente escolhe 3 blusas (cor x tamanho) da blusa avulsa
+(produto 8405336, R$ 39,90) e o botao poe as 3 no carrinho. Estoque, fotos e
+preco vem ao vivo das paginas de cada cor. Preco do kit mostrado =
+3 x avulsa - DESCONTO_KIT (hoje 3 x 39,90 - 9,80 = R$ 109,90, o mesmo do
+Kit 3 fixo, produto 8405345).
+O DESCONTO NAO E FEITO AQUI: precisa de uma promocao na Bagy que deixe
+3 blusas avulsas = R$ 109,90 (desconto de R$ 9,80 ou ~8,2% a partir de 3
+unidades), limitada a blusa 8405336. Sem ela o carrinho cobra 3 x 39,90.
+Se a promocao ficar com outro valor, mude DESCONTO_KIT no script.
+Video: preencher VIDEO_URL (link .mp4 ou do YouTube) para aparecer a secao.
+Como desligar: tirar o bloco ou despublicar a landing page.
+Versao 1 (04/12/2026), adaptada do Monte seu kit de camisetas.
+-->
+<div id="m3-root">
+<style>
+#m3-root{--m3-ink:#1a1a1a;--m3-mute:#6b6b6b;--m3-line:#e7e2dc;--m3-soft:#f5f0ea;--m3-accent:#8a5a3c;--m3-accent-soft:#f3e9e1;max-width:1120px;margin:0 auto;padding:8px 16px 56px;font-family:inherit;color:var(--m3-ink);box-sizing:border-box}
+#m3-root *{box-sizing:border-box}
+#m3-root h1,#m3-root h2,#m3-root h3,#m3-root p{margin:0}
+#m3-root .m3-promo{display:flex;justify-content:center;margin:0 0 18px}
+#m3-root .m3-promo span{background:var(--m3-accent);color:#fff;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:7px 14px;font-weight:600}
+#m3-root .m3-head{text-align:center;margin-bottom:28px}
+#m3-root .m3-eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--m3-mute);margin-bottom:10px}
+#m3-root .m3-title{font-size:44px;line-height:1.05;font-weight:600;letter-spacing:-.01em;margin-bottom:12px}
+#m3-root .m3-title em{font-style:normal;color:var(--m3-accent)}
+#m3-root .m3-sub{font-size:16px;color:var(--m3-mute);max-width:540px;margin:0 auto;line-height:1.5}
+#m3-root .m3-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;align-items:start}
+#m3-root .m3-photo{position:relative;background:var(--m3-soft);aspect-ratio:3/4;overflow:hidden}
+#m3-root .m3-photo img{width:100%;height:100%;object-fit:cover;display:block}
+#m3-root .m3-badge{position:absolute;top:14px;left:14px;background:#fff;font-size:12px;padding:6px 10px;letter-spacing:.04em}
+#m3-root .m3-thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto}
+#m3-root .m3-thumbs img{width:56px;height:74px;object-fit:cover;cursor:pointer;opacity:.55;border:1px solid transparent;flex:none}
+#m3-root .m3-thumbs img.on{opacity:1;border-color:var(--m3-ink)}
+#m3-root .m3-price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+#m3-root .m3-from{font-size:16px;color:var(--m3-mute);text-decoration:line-through}
+#m3-root .m3-now{font-size:34px;font-weight:600}
+#m3-root .m3-deal{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 24px}
+#m3-root .m3-chip{font-size:13px;padding:7px 11px;background:var(--m3-soft)}
+#m3-root .m3-chip.hot{background:var(--m3-accent-soft);color:var(--m3-accent);font-weight:600}
+#m3-root .m3-label{font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 10px;display:flex;justify-content:space-between;align-items:baseline}
+#m3-root .m3-label b{font-weight:500;text-transform:none;letter-spacing:0}
+#m3-root .m3-label a{color:inherit;text-transform:none;letter-spacing:0;font-size:13px}
+#m3-root .m3-colors{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+#m3-root .m3-sw{width:36px;height:36px;border-radius:50%;border:1px solid #cfcfcf;cursor:pointer;padding:0}
+#m3-root .m3-sw.on{box-shadow:0 0 0 2px #fff,0 0 0 3px var(--m3-ink)}
+#m3-root .m3-sw.out{opacity:.3}
+#m3-root .m3-sizes{display:flex;gap:8px;margin-bottom:8px}
+#m3-root .m3-sz{min-width:58px;height:46px;border:1px solid var(--m3-line);background:#fff;cursor:pointer;font-size:14px;color:var(--m3-ink)}
+#m3-root .m3-sz.on{border-color:var(--m3-ink);background:var(--m3-ink);color:#fff}
+#m3-root .m3-sz:disabled{color:#bbb;background:#faf8f6;cursor:not-allowed;text-decoration:line-through}
+#m3-root .m3-hint{font-size:12px;color:var(--m3-mute);margin:0 0 20px}
+#m3-root .m3-btn{width:100%;height:54px;border:1px solid var(--m3-ink);background:#fff;color:var(--m3-ink);font-size:14px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;font-family:inherit}
+#m3-root .m3-btn.primary{background:var(--m3-ink);color:#fff}
+#m3-root .m3-btn.primary.ready{background:var(--m3-accent);border-color:var(--m3-accent)}
+#m3-root .m3-btn:disabled{opacity:.5;cursor:wait}
+#m3-root .m3-msg{font-size:13px;color:var(--m3-accent);min-height:20px;margin:8px 0 0}
+#m3-root .m3-kit{margin-top:22px;border:1px solid var(--m3-line);padding:18px}
+#m3-root .m3-bar{height:4px;background:var(--m3-line);margin:0 0 6px}
+#m3-root .m3-bar i{display:block;height:4px;background:var(--m3-accent);width:0;transition:width .3s}
+#m3-root .m3-goal{font-size:13px;margin:0 0 14px;color:var(--m3-ink)}
+#m3-root .m3-slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:16px}
+#m3-root .m3-slot{aspect-ratio:3/4;border:1px dashed #cfc7bf;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;color:var(--m3-mute);position:relative;background:#fff;overflow:hidden;text-align:center}
+#m3-root .m3-slot.full{border:1px solid var(--m3-line)}
+#m3-root .m3-slot img{width:100%;height:100%;object-fit:cover}
+#m3-root .m3-slot .m3-tag{position:absolute;left:0;right:0;bottom:0;background:rgba(255,255,255,.93);font-size:11px;padding:4px 2px;color:var(--m3-ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#m3-root .m3-slot .m3-x{position:absolute;top:4px;right:4px;width:22px;height:22px;border-radius:50%;border:0;background:#fff;color:var(--m3-ink);font-size:14px;line-height:22px;cursor:pointer;padding:0}
+#m3-root .m3-plus{font-size:22px;line-height:1;margin-bottom:4px}
+#m3-root .m3-notes{list-style:none;padding:0;margin:14px 0 0;font-size:13px;color:var(--m3-mute)}
+#m3-root .m3-notes li{margin:0 0 5px}
+#m3-root .m3-sec{margin-top:72px}
+#m3-root .m3-sec-title{font-size:28px;font-weight:600;text-align:center;margin-bottom:8px;letter-spacing:-.01em}
+#m3-root .m3-sec-sub{font-size:15px;color:var(--m3-mute);text-align:center;margin-bottom:30px}
+#m3-root .m3-feats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#m3-root .m3-feat{background:var(--m3-soft);padding:22px 18px}
+#m3-root .m3-feat h3{font-size:15px;font-weight:600;margin-bottom:6px}
+#m3-root .m3-feat p{font-size:14px;color:var(--m3-mute);line-height:1.5}
+#m3-root .m3-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:m3}
+#m3-root .m3-step{border-top:2px solid var(--m3-ink);padding-top:16px}
+#m3-root .m3-step:before{counter-increment:m3;content:counter(m3);display:block;font-size:30px;font-weight:600;color:var(--m3-accent);margin-bottom:6px}
+#m3-root .m3-step h3{font-size:16px;font-weight:600;margin-bottom:6px}
+#m3-root .m3-step p{font-size:14px;color:var(--m3-mute);line-height:1.5}
+#m3-root .m3-video{max-width:420px;margin:0 auto;aspect-ratio:9/16;background:var(--m3-soft)}
+#m3-root .m3-video video,#m3-root .m3-video iframe{width:100%;height:100%;border:0;display:block;object-fit:cover}
+#m3-root .m3-size{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:start}
+#m3-root .m3-table{width:100%;border-collapse:collapse;font-size:14px}
+#m3-root .m3-table th,#m3-root .m3-table td{padding:11px 8px;border-bottom:1px solid var(--m3-line);text-align:center}
+#m3-root .m3-table th{font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--m3-mute)}
+#m3-root .m3-table td:first-child{font-weight:600}
+#m3-root .m3-fit{background:var(--m3-soft);padding:22px}
+#m3-root .m3-fit h3{font-size:15px;font-weight:600;margin-bottom:10px}
+#m3-root .m3-fit ul{margin:0;padding:0 0 0 18px;font-size:14px;line-height:1.7}
+#m3-root .m3-faq{max-width:760px;margin:0 auto}
+#m3-root .m3-faq details{border-bottom:1px solid var(--m3-line);padding:16px 0}
+#m3-root .m3-faq summary{cursor:pointer;font-size:16px;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:16px}
+#m3-root .m3-faq summary::-webkit-details-marker{display:none}
+#m3-root .m3-faq summary:after{content:"+";font-size:20px;line-height:1;color:var(--m3-mute)}
+#m3-root .m3-faq details[open] summary:after{content:"\2212"}
+#m3-root .m3-faq details p{font-size:14px;color:var(--m3-mute);line-height:1.6;margin-top:10px}
+#m3-root .m3-final{margin-top:72px;background:var(--m3-soft);padding:40px 20px;text-align:center}
+#m3-root .m3-final h2{font-size:28px;font-weight:600;margin-bottom:8px}
+#m3-root .m3-final p{color:var(--m3-mute);margin-bottom:20px}
+#m3-root .m3-final .m3-btn{max-width:360px}
+#m3-root .m3-sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--m3-line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:none;align-items:center;gap:12px;box-shadow:0 -4px 16px rgba(0,0,0,.06)}
+#m3-root .m3-sticky.show{display:flex}
+#m3-root .m3-sticky-info{font-size:12px;line-height:1.3;white-space:nowrap}
+#m3-root .m3-sticky-info b{display:block;font-size:15px}
+#m3-root .m3-sticky .m3-btn{height:46px;font-size:12px;flex:1}
+body.m3-st-on .app-fab,body.m3-st-on [id^="___ratingbadge"]{bottom:68px!important}
+@media (min-width:761px){#m3-root .m3-sticky{display:none!important}}
+@media (max-width:760px){
+  #m3-root .m3-title{font-size:32px}
+  #m3-root .m3-grid{grid-template-columns:minmax(0,1fr);gap:20px}
+  #m3-root .m3-photo{aspect-ratio:4/5}
+  #m3-root .m3-slots{gap:6px}
+  #m3-root .m3-kit{padding:14px}
+  #m3-root .m3-feats{grid-template-columns:1fr 1fr;gap:10px}
+  #m3-root .m3-feat{padding:16px 14px}
+  #m3-root .m3-steps{grid-template-columns:1fr;gap:22px}
+  #m3-root .m3-size{grid-template-columns:1fr;gap:20px}
+  #m3-root .m3-sec{margin-top:56px}
+  #m3-root .m3-sec-title,#m3-root .m3-final h2{font-size:23px}
+  #m3-root .m3-table{font-size:13px}
+}
+</style>
+
+<div class="m3-promo"><span id="m3-promo">Kit com 3 &middot; economize R$ 9,80</span></div>
+
+<div class="m3-head">
+  <p class="m3-eyebrow">Monte seu kit de blusas manga 3/4</p>
+  <h1 class="m3-title">3 blusas por <em id="m3-title-price">R$ 109,90</em></h1>
+  <p class="m3-sub">Escolha a cor e o tamanho de cada blusa, do jeito que quiser. Manga 3/4 e um charme nas costas.</p>
+</div>
+
+<div class="m3-grid" id="m3-top">
+  <div>
+    <div class="m3-photo"><img id="m3-img" alt="Blusa manga 3/4 com abertura nas costas" src="https://cdn.dooca.store/117607/products/1-255.jpg?v=1745856939"><span class="m3-badge">Abertura nas costas</span></div>
+    <div class="m3-thumbs" id="m3-thumbs"></div>
+  </div>
+  <div>
+    <div class="m3-price"><span class="m3-from" id="m3-from">R$ 119,70</span><span class="m3-now" id="m3-now">R$ 109,90</span></div>
+    <div class="m3-deal">
+      <span class="m3-chip hot" id="m3-save">Economize R$ 9,80</span>
+      <span class="m3-chip" id="m3-each">Cada uma sai por R$ 36,63</span>
+    </div>
+
+    <p class="m3-label">Cor <b id="m3-color-name">Carregando...</b></p>
+    <div class="m3-colors" id="m3-colors"></div>
+
+    <p class="m3-label">Tamanho <a href="#m3-medidas">Qual &#233; o meu tamanho?</a></p>
+    <div class="m3-sizes" id="m3-sizes"></div>
+    <p class="m3-hint">Veste do 36 ao 46. Na d&#250;vida entre dois, escolha o maior.</p>
+
+    <button class="m3-btn" id="m3-add" type="button">Adicionar ao kit</button>
+    <p class="m3-msg" id="m3-msg"></p>
+
+    <div class="m3-kit">
+      <p class="m3-label">Seu kit <b id="m3-count">0 de 3</b></p>
+      <div class="m3-bar"><i id="m3-bar"></i></div>
+      <p class="m3-goal" id="m3-goal">Escolha 3 blusas para ganhar o pre&#231;o de kit.</p>
+      <div class="m3-slots" id="m3-slots"></div>
+      <button class="m3-btn primary" id="m3-buy" type="button">Escolha 3 blusas</button>
+      <ul class="m3-notes">
+        <li>&#10003; Pode repetir cor e misturar tamanhos.</li>
+        <li>&#10003; O desconto do kit aparece no carrinho.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<section class="m3-sec">
+  <h2 class="m3-sec-title">A blusa que fica bonita de frente e de costas</h2>
+  <p class="m3-sec-sub">B&#225;sica no jeans, arrumada com saia ou alfaiataria. Vale ter em mais de uma cor.</p>
+  <div class="m3-feats">
+    <div class="m3-feat"><h3>Abertura nas costas</h3><p>O detalhe que deixa o look diferente sem perder a discri&#231;&#227;o na frente.</p></div>
+    <div class="m3-feat"><h3>Manga 3/4</h3><p>Leve para o calor e pr&#225;tica para o dia todo, sem precisar dobrar.</p></div>
+    <div class="m3-feat"><h3>Viscolycra macia</h3><p>95% viscose e 5% elastano: fresca, leve e com caimento que acompanha o corpo.</p></div>
+    <div class="m3-feat"><h3>Cores que combinam</h3><p>Preto, offwhite e marrom: misture e monte looks para a semana inteira.</p></div>
+  </div>
+</section>
+
+<section class="m3-sec" id="m3-video-sec" style="display:none">
+  <h2 class="m3-sec-title">Veja a blusa no corpo</h2>
+  <p class="m3-sec-sub">Caimento, tecido e o detalhe das costas de perto.</p>
+  <div class="m3-video" id="m3-video"></div>
+</section>
+
+<section class="m3-sec">
+  <h2 class="m3-sec-title">Como funciona</h2>
+  <p class="m3-sec-sub">Em menos de um minuto seu kit est&#225; pronto.</p>
+  <div class="m3-steps">
+    <div class="m3-step"><h3>Escolha cor e tamanho</h3><p>Toque na cor, depois no tamanho, e em "Adicionar ao kit". Repita at&#233; completar 3.</p></div>
+    <div class="m3-step"><h3>Misture como quiser</h3><p>3 cores diferentes, 3 iguais ou tamanhos variados para dar de presente.</p></div>
+    <div class="m3-step"><h3>Pague o pre&#231;o de kit</h3><p>Com as 3 no carrinho, o desconto aparece antes de pagar.</p></div>
+  </div>
+</section>
+
+<section class="m3-sec" id="m3-medidas">
+  <h2 class="m3-sec-title">Qual &#233; o meu tamanho?</h2>
+  <p class="m3-sec-sub">Medidas aproximadas da pe&#231;a, em cent&#237;metros.</p>
+  <div class="m3-size">
+    <table class="m3-table">
+      <thead><tr><th>Tam.</th><th>Veste</th><th>Busto</th><th>Cintura</th><th>Compr.</th><th>Manga</th></tr></thead>
+      <tbody>
+        <tr><td>P</td><td>36 e 38</td><td>80</td><td>66</td><td>52</td><td>31</td></tr>
+        <tr><td>M</td><td>40 e 42</td><td>82</td><td>74</td><td>58</td><td>32</td></tr>
+        <tr><td>G</td><td>44</td><td>85</td><td>77</td><td>59</td><td>34</td></tr>
+        <tr><td>GG</td><td>46</td><td>88</td><td>80</td><td>61</td><td>35</td></tr>
+      </tbody>
+    </table>
+    <div class="m3-fit">
+      <h3>Dicas</h3>
+      <ul>
+        <li>A modelo tem 1,55 m, busto 88 cm e veste P.</li>
+        <li>A malha estica: as medidas s&#227;o da pe&#231;a, sem esticar.</li>
+        <li>Pode encolher at&#233; 10% na primeira lavagem.</li>
+        <li>Lave na m&#225;quina, sem secadora, e n&#227;o tor&#231;a &#224; m&#227;o.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="m3-sec">
+  <h2 class="m3-sec-title">D&#250;vidas</h2>
+  <p class="m3-sec-sub">&nbsp;</p>
+  <div class="m3-faq">
+    <details><summary>Posso escolher 3 cores diferentes?</summary><p>Pode. Tamb&#233;m pode repetir a mesma cor ou misturar tamanhos. Cada vaga do kit &#233; uma blusa.</p></details>
+    <details><summary>Onde vejo o desconto?</summary><p>No carrinho, logo depois de clicar em "Comprar meu kit", antes de ir para o pagamento.</p></details>
+    <details><summary>E se eu quiser mais de 3?</summary><p>Monte um kit, finalize a compra e depois monte outro. Cada kit de 3 sai pelo pre&#231;o de kit.</p></details>
+    <details><summary>A abertura nas costas aparece muito?</summary><p>&#201; um recorte delicado, que aparece de costas e deixa a frente lisa. D&#225; para usar no trabalho e no fim de semana.</p></details>
+    <details><summary>Posso trocar o tamanho?</summary><p>Pode. Veja as condi&#231;&#245;es na nossa <a href="/pagina/trocas-e-devolucoes" style="color:inherit">pol&#237;tica de trocas e devolu&#231;&#245;es</a>.</p></details>
+  </div>
+</section>
+
+<div class="m3-final">
+  <h2>Monte o seu kit de 3</h2>
+  <p id="m3-final-txt">3 blusas manga 3/4 por R$ 109,90.</p>
+  <button class="m3-btn primary" type="button" id="m3-final-btn">Montar meu kit</button>
+</div>
+
+<div class="m3-sticky" id="m3-sticky">
+  <div class="m3-sticky-info"><b id="m3-st-count">0 de 3</b><span id="m3-st-txt">pre&#231;o de kit</span></div>
+  <button class="m3-btn primary" id="m3-st-btn" type="button">Escolher</button>
+</div>
+
+<script>
+(function () {
+  var PRODUCT_SLUG = "blusa-feminina-manga-34-com-abertura-nas-costas";
+  var KIT_SIZE = 3;
+  var DESCONTO_KIT = 9.80;  /* R$ de desconto no kit de 3: 3 x 39,90 - 9,80 = 109,90 */
+  var UNIT_FALLBACK = 39.90;
+  var VIDEO_URL = "";       /* ex.: https://cdn.../video.mp4 ou https://www.youtube.com/watch?v=... */
+  var CDN = "https://cdn.dooca.store/117607/products/";
+  /* nome, slug da cor, cor da bolinha, foto, ids das variacoes P, M, G, GG (produto 8405336) */
+  var COLORS = [
+    ["Preto", "preto", "#000000", "1-255.jpg?v=1745856939", [24490024, 24490027, 24490028, 24490036]],
+    ["Offwhite", "offwhite", "#F5F2D0", "7-37.jpg?v=1745856722", [24490044, 24490046, 24490047, 24490049]],
+    ["Marrom", "marrom", "#964B00", "13-89.jpg?v=1745856743", [24490053, 24490056, 24490060, 24490065]],
+    ["Verde", "verde", "#2f6b3a", "64-2.jpg?v=1756840764", [26557183, 26557184, 26557185, 26557186]]
+  ];
+  var SIZES = ["P", "M", "G", "GG"];
+
+  var root = document.getElementById("m3-root");
+  if (!root || root.getAttribute("data-on")) return;
+  root.setAttribute("data-on", "1");
+  var $ = function (id) { return document.getElementById(id); };
+
+  var data = {}, cur = null, size = null, kit = [], unit = UNIT_FALLBACK;
+
+  function brl(n) { return "R$ " + n.toFixed(2).replace(".", ","); }
+  function msg(t) { $("m3-msg").textContent = t || ""; }
+  function kitPrice() { return Math.round((unit * KIT_SIZE - DESCONTO_KIT) * 100) / 100; }
+
+  function drawPrice() {
+    var save = brl(DESCONTO_KIT);
+    $("m3-from").textContent = brl(unit * KIT_SIZE);
+    $("m3-now").textContent = brl(kitPrice());
+    $("m3-title-price").textContent = brl(kitPrice());
+    $("m3-save").textContent = "Economize " + save;
+    $("m3-promo").textContent = "Kit com 3 \u00b7 economize " + save;
+    $("m3-each").textContent = "Cada uma sai por " + brl(Math.round(kitPrice() / KIT_SIZE * 100) / 100);
+    $("m3-final-txt").textContent = KIT_SIZE + " blusas manga 3/4 por " + brl(kitPrice()) + ". Voc\u00ea economiza " + save + ".";
+  }
+
+  function parseProduct(html) {
+    var i = html.indexOf("product: {");
+    if (i < 0) return null;
+    var j = html.indexOf("\n", i);
+    var raw = html.slice(i + 9, j).trim().replace(/,$/, "");
+    try { return JSON.parse(raw); } catch (e) { return null; }
+  }
+
+  COLORS.forEach(function (c) {
+    var d = { name: c[0], hex: c[2], images: [CDN + c[3]], vars: {}, loaded: false };
+    SIZES.forEach(function (s, i) { d.vars[s] = { id: c[4][i], balance: null }; });
+    data[c[1]] = d;
+  });
+
+  function load(slug, tries) {
+    var d = data[slug];
+    if (d.loaded) return Promise.resolve();
+    return fetch("/" + PRODUCT_SLUG + "/" + slug, { credentials: "same-origin" })
+      .then(function (r) {
+        if (r.status === 429 && (tries || 0) < 2) {
+          return new Promise(function (ok) { setTimeout(ok, 1500); }).then(function () { return load(slug, (tries || 0) + 1); });
+        }
+        return r.text().then(function (h) {
+          var p = parseProduct(h);
+          if (!p || !p.variations || !p.variations.length) return;
+          var v0 = p.variations[0];
+          d.unit = parseFloat(v0.price) || 0;
+          var imgs = (v0.images || []).map(function (x) { return x.src; });
+          if (imgs.length) d.images = imgs;
+          p.variations.forEach(function (v) {
+            var s = v.attribute && v.attribute.name;
+            if (s && d.vars[s]) d.vars[s] = { id: v.id, balance: v.balance || 0 };
+          });
+          d.loaded = true;
+        });
+      })
+      .catch(function () {});
+  }
+
+  var queue = [], busy = false;
+  function enqueue(slug, first) {
+    if (data[slug].loaded) return;
+    if (first) queue.unshift(slug); else queue.push(slug);
+    run();
+  }
+  function run() {
+    if (busy || !queue.length) return;
+    busy = true;
+    var slug = queue.shift();
+    load(slug).then(function () { busy = false; onLoaded(slug); setTimeout(run, 350); });
+  }
+
+  function used(id) { return kit.filter(function (k) { return k.id === id; }).length; }
+  function free(slug, s) {
+    var v = data[slug] && data[slug].vars[s];
+    if (!v) return 0;
+    if (v.balance === null) return 99;
+    return v.balance - used(v.id);
+  }
+  function colorHasStock(slug) { return SIZES.some(function (s) { return free(slug, s) > 0; }); }
+
+  /* cor sem estoque nenhum some da lista (ex.: Verde hoje); volta sozinha quando repor */
+  function visible(c) { return !data[c[1]].loaded || colorHasStock(c[1]) || c[1] === cur; }
+
+  function drawColors() {
+    var el = $("m3-colors"); el.innerHTML = "";
+    COLORS.forEach(function (c) {
+      if (!visible(c)) return;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "m3-sw" + (c[1] === cur ? " on" : "") + (colorHasStock(c[1]) ? "" : " out");
+      b.style.background = c[2];
+      b.title = c[0];
+      b.setAttribute("aria-label", c[0]);
+      b.onclick = function () { pick(c[1]); };
+      el.appendChild(b);
+    });
+  }
+
+  function drawSizes() {
+    var el = $("m3-sizes"); el.innerHTML = "";
+    SIZES.forEach(function (s) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "m3-sz" + (s === size ? " on" : ""); b.textContent = s;
+      if (!cur || free(cur, s) <= 0) { b.disabled = true; if (s === size) size = null; }
+      b.onclick = function () { size = s; msg(""); drawSizes(); drawKit(); };
+      el.appendChild(b);
+    });
+  }
+
+  function drawPhoto() {
+    var d = data[cur]; if (!d) return;
+    $("m3-img").src = d.images[0] || $("m3-img").src;
+    var t = $("m3-thumbs"); t.innerHTML = "";
+    d.images.slice(0, 6).forEach(function (src, i) {
+      var im = document.createElement("img");
+      im.src = src; im.alt = d.name; if (i === 0) im.className = "on";
+      im.onclick = function () { $("m3-img").src = src; [].forEach.call(t.children, function (x) { x.className = ""; }); im.className = "on"; };
+      t.appendChild(im);
+    });
+  }
+
+  function pick(slug) {
+    cur = slug; $("m3-color-name").textContent = data[slug].name; msg("");
+    drawColors(); drawSizes(); drawPhoto(); drawKit();
+    enqueue(slug, true);
+  }
+
+  var priced = false;
+  function onLoaded(slug) {
+    var d = data[slug];
+    if (!priced && d.unit > 0) { priced = true; unit = d.unit; drawPrice(); }
+    var before = kit.length;
+    kit = kit.filter(function (k) { var v = data[k.slug].vars[k.size]; return v.balance === null || used(v.id) <= v.balance; });
+    if (kit.length < before) msg("Uma blusa que voc\u00ea escolheu acabou e saiu do kit. Escolha outra.");
+    /* se a cor aberta nao tem estoque, abre a primeira que tem */
+    if (slug === cur && d.loaded && !colorHasStock(slug)) {
+      var alt = COLORS.filter(function (c) { return !data[c[1]].loaded || colorHasStock(c[1]); })[0];
+      if (alt && alt[1] !== cur) { pick(alt[1]); return; }
+    }
+    drawColors(); drawSizes(); drawKit();
+    if (slug === cur) drawPhoto();
+  }
+
+  function drawKit() {
+    var el = $("m3-slots"); el.innerHTML = "";
+    for (var i = 0; i < KIT_SIZE; i++) {
+      var k = kit[i], d = document.createElement("div");
+      if (k) {
+        d.className = "m3-slot full";
+        d.innerHTML = '<img alt=""><span class="m3-tag"></span><button type="button" class="m3-x" aria-label="Remover">&times;</button>';
+        d.querySelector("img").src = data[k.slug].images[0] || "";
+        d.querySelector(".m3-tag").textContent = data[k.slug].name + " " + k.size;
+        (function (idx) { d.querySelector(".m3-x").onclick = function () { kit.splice(idx, 1); refresh(); }; })(i);
+      } else {
+        d.className = "m3-slot";
+        d.innerHTML = '<span class="m3-plus">+</span><span>Blusa ' + (i + 1) + "</span>";
+      }
+      el.appendChild(d);
+    }
+    var n = kit.length, f = KIT_SIZE - n;
+    $("m3-count").textContent = n + " de " + KIT_SIZE;
+    $("m3-bar").style.width = (n / KIT_SIZE * 100) + "%";
+    $("m3-goal").textContent = !n ? "Escolha 3 blusas para ganhar o pre\u00e7o de kit."
+      : f > 1 ? "Faltam " + f + " para fechar o kit."
+      : f === 1 ? "Falta s\u00f3 1 para o pre\u00e7o de kit!"
+      : "Pronto! Seu kit sai por " + brl(kitPrice()) + ".";
+    var buy = $("m3-buy");
+    buy.textContent = f ? ("Escolha mais " + f + " blusa" + (f > 1 ? "s" : "")) : ("Comprar meu kit \u00b7 " + brl(kitPrice()));
+    buy.className = "m3-btn primary" + (f ? "" : " ready");
+    $("m3-add").textContent = f ? "Adicionar ao kit" : "Kit completo";
+    $("m3-st-count").textContent = n + " de " + KIT_SIZE;
+    $("m3-st-txt").textContent = f ? "pre\u00e7o de kit" : brl(kitPrice());
+    $("m3-st-btn").textContent = f ? "Adicionar " + (cur ? data[cur].name : "") + (size ? " " + size : "") : "Comprar meu kit";
+    $("m3-st-btn").className = "m3-btn primary" + (f ? "" : " ready");
+  }
+
+  function refresh() { drawColors(); drawSizes(); drawKit(); }
+
+  function add() {
+    if (kit.length >= KIT_SIZE) { msg("Seu kit j\u00e1 tem 3 blusas. Toque no \u00d7 para trocar uma."); return false; }
+    if (!cur) return false;
+    if (!size) { msg("Escolha o tamanho."); return false; }
+    if (free(cur, size) <= 0) { msg("Esse tamanho acabou nessa cor."); return false; }
+    kit.push({ slug: cur, size: size, id: data[cur].vars[size].id });
+    msg(""); refresh();
+    return true;
+  }
+  $("m3-add").onclick = add;
+
+  function addToCart(id, q) {
+    var body = new URLSearchParams({ variation_id: String(id), quantity: String(q) });
+    return fetch("/action/cart/add", { method: "POST", body: body, credentials: "same-origin", headers: { "X-Requested-With": "XMLHttpRequest" } })
+      .then(function (r) { if (!r.ok) throw new Error("add " + r.status); });
+  }
+
+  function buy() {
+    if (kit.length < KIT_SIZE) { msg("Faltam " + (KIT_SIZE - kit.length) + " blusas para fechar o kit."); return; }
+    var q = {}; kit.forEach(function (k) { q[k.id] = (q[k.id] || 0) + 1; });
+    var ids = Object.keys(q), btn = $("m3-buy");
+    btn.disabled = true; btn.textContent = "Adicionando...";
+    ids.reduce(function (p, id) { return p.then(function () { return addToCart(id, q[id]); }); }, Promise.resolve())
+      .then(function () { window.location.href = "/carrinho"; })
+      .catch(function () { btn.disabled = false; drawKit(); msg("N\u00e3o conseguimos adicionar. Tente de novo."); });
+  }
+  $("m3-buy").onclick = buy;
+
+  function toTop() { $("m3-top").scrollIntoView({ behavior: "smooth", block: "start" }); }
+  $("m3-final-btn").onclick = toTop;
+  $("m3-st-btn").onclick = function () {
+    if (kit.length >= KIT_SIZE) { buy(); return; }
+    if (!size) { toTop(); msg("Escolha o tamanho."); return; }
+    add();
+  };
+
+  /* barra fixa no celular: aparece quando o botao do kit sai da tela */
+  if ("IntersectionObserver" in window) {
+    var seen = {};
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { seen[e.target.id] = e.isIntersecting; });
+      var on = !(seen["m3-buy"] || seen["m3-add"]) && window.innerWidth <= 760;
+      $("m3-sticky").className = "m3-sticky" + (on ? " show" : "");
+      document.body.classList.toggle("m3-st-on", on);
+    });
+    io.observe($("m3-buy")); io.observe($("m3-add"));
+  }
+
+  if (VIDEO_URL) {
+    var yt = VIDEO_URL.match(/(?:youtu\.be\/|v=|shorts\/)([\w-]{6,})/);
+    $("m3-video").innerHTML = yt
+      ? '<iframe src="https://www.youtube.com/embed/' + yt[1] + '?rel=0" allowfullscreen loading="lazy"></iframe>'
+      : '<video src="' + VIDEO_URL + '" controls playsinline muted loop preload="metadata"></video>';
+    $("m3-video-sec").style.display = "";
+  }
+
+  drawPrice();
+  pick(COLORS[0][1]);
+  COLORS.forEach(function (c) { enqueue(c[1]); });
+})();
+</script>
+</div>
