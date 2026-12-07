@@ -1,0 +1,547 @@
+<!--
+Monte seu kit - Leve 5 regatas decote quadrado, pague 4 (site Bagy)
+Pagina: landing page nova (bloco de HTML); URL sugerida /kit-5-regatas-decote-quadrado-alca-larga.
+O que faz: a cliente escolhe 5 regatas (cor x tamanho) da regata avulsa
+(produto 8008496, SKU 2501141Un, R$ 34,90) e o botao poe as 5 no carrinho.
+Estoque, fotos e preco vem ao vivo das paginas de cada cor. Preco do kit
+mostrado = 4 x avulsa (hoje 4 x 34,90 = R$ 139,60; "de" 174,50).
+O DESCONTO NAO E FEITO AQUI: precisa da promocao na Bagy "Compre 4 Leve 5"
+(ou desconto que deixe 5 regatas = 4 x avulsa) so para a regata 8008496.
+Sem ela o carrinho cobra 5 x 34,90.
+Links para os kits fixos (Kit 2, 3 e 4) para quem quer menos pecas.
+Video: preencher VIDEO_URL (link .mp4 ou do YouTube) para aparecer a secao.
+Como desligar: tirar o bloco ou despublicar a landing page.
+Cores: as 5 abaixo vem com ids e foto fixos (abrem na hora). Cor nova
+cadastrada no produto 8008496 aparece sozinha. Cor sem estoque nenhum (hoje
+o Branco) fica escondida e volta sozinha quando o site tiver estoque.
+Versao 1 (07/12/2026), adaptada do Monte seu kit de camisetas (v2) com as
+cores automaticas do Monte seu kit de blusas 3/4 (v1.1).
+-->
+<div id="rg-root">
+<style>
+#rg-root{--rg-ink:#1a1a1a;--rg-mute:#6b6b6b;--rg-line:#e7e2dc;--rg-soft:#f5f0ea;--rg-accent:#5f7f5a;--rg-accent-soft:#e8efe4;max-width:1120px;margin:0 auto;padding:8px 16px 56px;font-family:inherit;color:var(--rg-ink);box-sizing:border-box}
+#rg-root *{box-sizing:border-box}
+#rg-root h1,#rg-root h2,#rg-root h3,#rg-root p{margin:0}
+#rg-root .rg-promo{display:flex;justify-content:center;margin:0 0 18px}
+#rg-root .rg-promo span{background:var(--rg-accent);color:#fff;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:7px 14px;font-weight:600}
+#rg-root .rg-head{text-align:center;margin-bottom:28px}
+#rg-root .rg-eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--rg-mute);margin-bottom:10px!important}
+#rg-root .rg-title{font-size:44px;line-height:1.05;font-weight:600;letter-spacing:-.01em;margin-bottom:12px!important}
+#rg-root .rg-title em{font-style:normal;color:var(--rg-accent)}
+#rg-root .rg-sub{font-size:16px;color:var(--rg-mute);max-width:520px;margin:0 auto!important;line-height:1.5}
+#rg-root .rg-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;align-items:start}
+#rg-root .rg-photo{position:relative;background:var(--rg-soft);aspect-ratio:3/4;overflow:hidden}
+#rg-root .rg-photo img{width:100%;height:100%;object-fit:cover;display:block}
+#rg-root .rg-badge{position:absolute;top:14px;left:14px;background:#fff;font-size:12px;padding:6px 10px;letter-spacing:.04em}
+#rg-root .rg-thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto}
+#rg-root .rg-thumbs img{width:56px;height:74px;object-fit:cover;cursor:pointer;opacity:.55;border:1px solid transparent;flex:none}
+#rg-root .rg-thumbs img.on{opacity:1;border-color:var(--rg-ink)}
+#rg-root .rg-price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+#rg-root .rg-from{font-size:16px;color:var(--rg-mute);text-decoration:line-through}
+#rg-root .rg-now{font-size:34px;font-weight:600}
+#rg-root .rg-deal{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 24px}
+#rg-root .rg-chip{font-size:13px;padding:7px 11px;background:var(--rg-soft)}
+#rg-root .rg-chip.hot{background:var(--rg-accent-soft);color:var(--rg-accent);font-weight:600}
+#rg-root .rg-label{font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 10px!important;display:flex;justify-content:space-between;align-items:baseline}
+#rg-root .rg-label b{font-weight:500;text-transform:none;letter-spacing:0}
+#rg-root .rg-label a{color:inherit;text-transform:none;letter-spacing:0;font-size:13px}
+#rg-root .rg-colors{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+#rg-root .rg-sw{width:36px;height:36px;border-radius:50%;border:1px solid #cfcfcf;cursor:pointer;padding:0}
+#rg-root .rg-sw.on{box-shadow:0 0 0 2px #fff,0 0 0 3px var(--rg-ink)}
+#rg-root .rg-sw.out{opacity:.3}
+#rg-root .rg-sizes{display:flex;gap:8px;margin-bottom:8px}
+#rg-root .rg-sz{min-width:58px;height:46px;border:1px solid var(--rg-line);background:#fff;cursor:pointer;font-size:14px;color:var(--rg-ink)}
+#rg-root .rg-sz.on{border-color:var(--rg-ink);background:var(--rg-ink);color:#fff}
+#rg-root .rg-sz:disabled{color:#bbb;background:#faf8f6;cursor:not-allowed;text-decoration:line-through}
+#rg-root .rg-hint{font-size:12px;color:var(--rg-mute);margin:0 0 20px!important}
+#rg-root .rg-btn{width:100%;height:54px;border:1px solid var(--rg-ink);background:#fff;color:var(--rg-ink);font-size:14px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;font-family:inherit}
+#rg-root .rg-btn.primary{background:var(--rg-ink);color:#fff}
+#rg-root .rg-btn.primary.ready{background:var(--rg-accent);border-color:var(--rg-accent)}
+#rg-root .rg-btn:disabled{opacity:.5;cursor:wait}
+#rg-root .rg-msg{font-size:13px;color:var(--rg-accent);min-height:20px;margin:8px 0 0!important}
+#rg-root .rg-kit{margin-top:22px;border:1px solid var(--rg-line);padding:18px}
+#rg-root .rg-bar{height:4px;background:var(--rg-line);margin:0 0 6px}
+#rg-root .rg-bar i{display:block;height:4px;background:var(--rg-accent);width:0;transition:width .3s}
+#rg-root .rg-goal{font-size:13px;margin:0 0 14px!important;color:var(--rg-ink)}
+#rg-root .rg-slots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:16px}
+#rg-root .rg-slot{aspect-ratio:3/4;border:1px dashed #cfc7bf;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;color:var(--rg-mute);position:relative;background:#fff;overflow:hidden;text-align:center}
+#rg-root .rg-slot.full{border:1px solid var(--rg-line)}
+#rg-root .rg-slot.free{border-color:var(--rg-accent);background:var(--rg-accent-soft);color:var(--rg-accent)}
+#rg-root .rg-slot.free.full{background:#fff}
+#rg-root .rg-slot img{width:100%;height:100%;object-fit:cover}
+#rg-root .rg-slot .rg-tag{position:absolute;left:0;right:0;bottom:0;background:rgba(255,255,255,.93);font-size:11px;padding:4px 2px;color:var(--rg-ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rg-root .rg-slot .rg-ribbon{position:absolute;top:0;left:0;right:0;background:var(--rg-accent);color:#fff;font-size:10px;letter-spacing:.12em;text-transform:uppercase;padding:3px 0;font-weight:600}
+#rg-root .rg-slot .rg-x{position:absolute;top:20px;right:4px;width:22px;height:22px;border-radius:50%;border:0;background:#fff;color:var(--rg-ink);font-size:14px;line-height:22px;cursor:pointer;padding:0}
+#rg-root .rg-slot:not(.free) .rg-x{top:4px}
+#rg-root .rg-plus{font-size:22px;line-height:1;margin-bottom:4px}
+#rg-root .rg-notes{list-style:none;padding:0;margin:14px 0 0;font-size:13px;color:var(--rg-mute)}
+#rg-root .rg-notes li{margin:0 0 5px}
+#rg-root .rg-more{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--rg-line);font-size:13px;color:var(--rg-mute)}
+#rg-root .rg-more a{color:var(--rg-ink);margin-right:12px;white-space:nowrap}
+/* secoes de venda */
+#rg-root .rg-sec{margin-top:72px}
+#rg-root .rg-sec-title{font-size:28px;font-weight:600;text-align:center;margin-bottom:8px!important;letter-spacing:-.01em}
+#rg-root .rg-sec-sub{font-size:15px;color:var(--rg-mute);text-align:center;margin-bottom:30px!important}
+#rg-root .rg-feats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#rg-root .rg-feat{background:var(--rg-soft);padding:22px 18px}
+#rg-root .rg-feat h3{font-size:15px;font-weight:600;margin-bottom:6px!important}
+#rg-root .rg-feat p{font-size:14px;color:var(--rg-mute);line-height:1.5}
+#rg-root .rg-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:mk}
+#rg-root .rg-step{border-top:2px solid var(--rg-ink);padding-top:16px}
+#rg-root .rg-step:before{counter-increment:mk;content:counter(mk);display:block;font-size:30px;font-weight:600;color:var(--rg-accent);margin-bottom:6px}
+#rg-root .rg-step h3{font-size:16px;font-weight:600;margin-bottom:6px!important}
+#rg-root .rg-step p{font-size:14px;color:var(--rg-mute);line-height:1.5}
+#rg-root .rg-video{max-width:420px;margin:0 auto;aspect-ratio:9/16;background:var(--rg-soft)}
+#rg-root .rg-video video,#rg-root .rg-video iframe{width:100%;height:100%;border:0;display:block;object-fit:cover}
+#rg-root .rg-size{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:start}
+#rg-root .rg-table{width:100%;border-collapse:collapse;font-size:14px}
+#rg-root .rg-table th,#rg-root .rg-table td{padding:11px 8px;border-bottom:1px solid var(--rg-line);text-align:center}
+#rg-root .rg-table th{font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--rg-mute)}
+#rg-root .rg-table td:first-child{font-weight:600}
+#rg-root .rg-fit{background:var(--rg-soft);padding:22px}
+#rg-root .rg-fit h3{font-size:15px;font-weight:600;margin-bottom:10px!important}
+#rg-root .rg-fit ul{margin:0;padding:0 0 0 18px;font-size:14px;line-height:1.7}
+#rg-root .rg-fit p{font-size:13px;color:var(--rg-mute);margin-top:12px!important;line-height:1.5}
+#rg-root .rg-faq{max-width:760px;margin:0 auto}
+#rg-root .rg-faq details{border-bottom:1px solid var(--rg-line);padding:16px 0}
+#rg-root .rg-faq summary{cursor:pointer;font-size:16px;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:16px}
+#rg-root .rg-faq summary::-webkit-details-marker{display:none}
+#rg-root .rg-faq summary:after{content:"+";font-size:20px;line-height:1;color:var(--rg-mute)}
+#rg-root .rg-faq details[open] summary:after{content:"\2212"}
+#rg-root .rg-faq details p{font-size:14px;color:var(--rg-mute);line-height:1.6;margin-top:10px!important}
+#rg-root .rg-final{margin-top:72px;background:var(--rg-soft);padding:40px 20px;text-align:center}
+#rg-root .rg-final h2{font-size:28px;font-weight:600;margin-bottom:8px!important}
+#rg-root .rg-final p{color:var(--rg-mute);margin-bottom:20px!important}
+#rg-root .rg-final .rg-btn{max-width:360px}
+/* barra fixa no celular */
+#rg-root .rg-sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--rg-line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:none;align-items:center;gap:12px;box-shadow:0 -4px 16px rgba(0,0,0,.06)}
+#rg-root .rg-sticky.show{display:flex}
+#rg-root .rg-sticky-info{font-size:12px;line-height:1.3;white-space:nowrap}
+#rg-root .rg-sticky-info b{display:block;font-size:15px}
+#rg-root .rg-sticky .rg-btn{height:46px;font-size:12px;flex:1}
+body.rg-st-on .app-fab,body.rg-st-on [id^="___ratingbadge"]{bottom:68px!important}
+@media (min-width:761px){#rg-root .rg-sticky{display:none!important}}
+@media (max-width:760px){
+  #rg-root .rg-title{font-size:32px}
+  #rg-root .rg-grid{grid-template-columns:minmax(0,1fr);gap:20px}
+  #rg-root .rg-slot{font-size:10px}
+  #rg-root .rg-slot .rg-tag{font-size:10px}
+  #rg-root .rg-photo{aspect-ratio:4/5}
+  #rg-root .rg-slots{gap:5px}
+  #rg-root .rg-kit{padding:14px}
+  #rg-root .rg-feats{grid-template-columns:1fr 1fr;gap:10px}
+  #rg-root .rg-feat{padding:16px 14px}
+  #rg-root .rg-steps{grid-template-columns:1fr;gap:22px}
+  #rg-root .rg-size{grid-template-columns:1fr;gap:20px}
+  #rg-root .rg-sec{margin-top:56px}
+  #rg-root .rg-sec-title,#rg-root .rg-final h2{font-size:23px}
+  #rg-root .rg-table{font-size:13px}
+}
+</style>
+
+<div class="rg-promo"><span>Compre 5 &middot; 1 sai de gra&#231;a</span></div>
+
+<div class="rg-head">
+  <p class="rg-eyebrow">Monte seu kit de regatas decote quadrado</p>
+  <h1 class="rg-title">Leve 5, <em>pague 4</em></h1>
+  <p class="rg-sub">Escolha a cor e o tamanho de cada regata, do jeito que quiser. A quinta &#233; por nossa conta.</p>
+</div>
+
+<div class="rg-grid" id="rg-top">
+  <div>
+    <div class="rg-photo"><img id="rg-img" alt="Regata decote quadrado al&#231;a larga" src="https://cdn.dooca.store/117607/products/7-153.jpg?v=1756839896"><span class="rg-badge">Combine as cores</span></div>
+    <div class="rg-thumbs" id="rg-thumbs"></div>
+  </div>
+  <div>
+    <div class="rg-price"><span class="rg-from" id="rg-from">R$ 174,50</span><span class="rg-now" id="rg-now">R$ 139,60</span></div>
+    <div class="rg-deal">
+      <span class="rg-chip hot">1 regata gr&#225;tis</span>
+      <span class="rg-chip" id="rg-each">Cada uma sai por R$ 27,92</span>
+    </div>
+
+    <p class="rg-label">Cor <b id="rg-color-name">Carregando...</b></p>
+    <div class="rg-colors" id="rg-colors"></div>
+
+    <p class="rg-label">Tamanho <a href="#rg-medidas">Qual &#233; o meu tamanho?</a></p>
+    <div class="rg-sizes" id="rg-sizes"></div>
+    <p class="rg-hint">Malha com elastano, ajusta ao corpo. Na d&#250;vida entre dois, escolha o maior.</p>
+
+    <button class="rg-btn" id="rg-add" type="button">Adicionar ao kit</button>
+    <p class="rg-msg" id="rg-msg"></p>
+
+    <div class="rg-kit">
+      <p class="rg-label">Seu kit <b id="rg-count">0 de 5</b></p>
+      <div class="rg-bar"><i id="rg-bar"></i></div>
+      <p class="rg-goal" id="rg-goal">Escolha 5 regatas e a 5&#170; sai de gra&#231;a.</p>
+      <div class="rg-slots" id="rg-slots"></div>
+      <button class="rg-btn primary" id="rg-buy" type="button">Escolha 5 regatas</button>
+      <ul class="rg-notes">
+        <li>&#10003; Pode repetir cor e misturar tamanhos.</li>
+        <li>&#10003; O desconto da 5&#170; regata aparece no carrinho.</li>
+      </ul>
+      <p class="rg-more">Quer menos pe&#231;as?
+        <a href="/kit-2-regatas-feminina-decote-quadrado-alca-larga">Kit 2</a>
+        <a href="/kit-3-regatas-feminina-decote-quadrado-alca-larga">Kit 3</a>
+        <a href="/kit-4-regatas-feminina-decote-quadrado-alca-larga">Kit 4</a>
+      </p>
+    </div>
+  </div>
+</div>
+
+<section class="rg-sec">
+  <h2 class="rg-sec-title">A regata que vai com tudo</h2>
+  <p class="rg-sec-sub">Com jeans e shorts no dia a dia, com alfaiataria quando pede mais. Por isso vale ter em v&#225;rias cores.</p>
+  <div class="rg-feats">
+    <div class="rg-feat"><h3>Macia e fresca</h3><p>Malha viscolycra (96% viscose, 4% elastano), leve e com toque suave.</p></div>
+    <div class="rg-feat"><h3>Forro duplo na frente</h3><p>Mais seguran&#231;a e acabamento bonito, sem transpar&#234;ncia.</p></div>
+    <div class="rg-feat"><h3>Decote quadrado</h3><p>Al&#231;a larga e decote reto, que valoriza o colo e fica elegante sem esfor&#231;o.</p></div>
+    <div class="rg-feat"><h3>Do casual ao arrumado</h3><p>Combina com cal&#231;a, saia, shorts, blazer ou cardigan.</p></div>
+  </div>
+</section>
+
+<section class="rg-sec" id="rg-video-sec" style="display:none">
+  <h2 class="rg-sec-title">Veja a regata no corpo</h2>
+  <p class="rg-sec-sub">Caimento, tecido e as cores de perto.</p>
+  <div class="rg-video" id="rg-video"></div>
+</section>
+
+<section class="rg-sec">
+  <h2 class="rg-sec-title">Como funciona</h2>
+  <p class="rg-sec-sub">Em menos de um minuto seu kit est&#225; pronto.</p>
+  <div class="rg-steps">
+    <div class="rg-step"><h3>Escolha cor e tamanho</h3><p>Toque na cor, depois no tamanho, e em "Adicionar ao kit". Repita at&#233; completar 5.</p></div>
+    <div class="rg-step"><h3>Misture como quiser</h3><p>5 cores diferentes, 5 iguais ou tamanhos variados para dar de presente.</p></div>
+    <div class="rg-step"><h3>A 5&#170; sai de gra&#231;a</h3><p>Com as 5 no carrinho, voc&#234; paga s&#243; 4. O desconto aparece antes de pagar.</p></div>
+  </div>
+</section>
+
+<section class="rg-sec" id="rg-medidas">
+  <h2 class="rg-sec-title">Qual &#233; o meu tamanho?</h2>
+  <p class="rg-sec-sub">Medidas aproximadas da pe&#231;a, em cent&#237;metros.</p>
+  <div class="rg-size">
+    <table class="rg-table">
+      <thead><tr><th>Tam.</th><th>Compr.</th><th>Busto</th><th>Cintura</th></tr></thead>
+      <tbody>
+        <tr><td>P</td><td>54</td><td>65</td><td>75</td></tr>
+        <tr><td>M</td><td>57</td><td>70</td><td>80</td></tr>
+        <tr><td>G</td><td>60</td><td>75</td><td>82</td></tr>
+        <tr><td>GG</td><td>61</td><td>80</td><td>85</td></tr>
+      </tbody>
+    </table>
+    <div class="rg-fit">
+      <h3>Dicas</h3>
+      <ul>
+        <li>A modelo tem 1,60 m, busto 90 cm, veste 38 e usa M.</li>
+        <li>Por ser malha, pode encolher at&#233; 10% na primeira lavagem.</li>
+        <li>Lave na m&#225;quina, sem secadora, e n&#227;o tor&#231;a &#224; m&#227;o.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="rg-sec">
+  <h2 class="rg-sec-title">D&#250;vidas</h2>
+  <p class="rg-sec-sub">&nbsp;</p>
+  <div class="rg-faq">
+    <details><summary>Posso escolher 5 cores diferentes?</summary><p>Pode. Tamb&#233;m pode repetir a mesma cor ou misturar tamanhos. Cada vaga do kit &#233; uma regata.</p></details>
+    <details><summary>Qual regata sai de gra&#231;a?</summary><p>Todas t&#234;m o mesmo pre&#231;o, ent&#227;o tanto faz: com 5 regatas no carrinho voc&#234; paga 4.</p></details>
+    <details><summary>Onde vejo o desconto?</summary><p>No carrinho, logo depois de clicar em "Comprar meu kit", antes de ir para o pagamento.</p></details>
+    <details><summary>Quero s&#243; 2, 3 ou 4 regatas.</summary><p>Temos os kits prontos: <a href="/kit-2-regatas-feminina-decote-quadrado-alca-larga" style="color:inherit">Kit 2</a>, <a href="/kit-3-regatas-feminina-decote-quadrado-alca-larga" style="color:inherit">Kit 3</a> e <a href="/kit-4-regatas-feminina-decote-quadrado-alca-larga" style="color:inherit">Kit 4</a>. O melhor pre&#231;o por pe&#231;a &#233; o kit de 5.</p></details>
+    <details><summary>E se eu quiser mais de 5?</summary><p>Monte um kit, finalize a compra e depois monte outro. Cada kit de 5 tem uma regata gr&#225;tis.</p></details>
+    <details><summary>Posso trocar o tamanho?</summary><p>Pode. Veja as condi&#231;&#245;es na nossa <a href="/pagina/trocas-e-devolucoes" style="color:inherit">pol&#237;tica de trocas e devolu&#231;&#245;es</a>.</p></details>
+  </div>
+</section>
+
+<div class="rg-final">
+  <h2>Monte o seu e leve 1 gr&#225;tis</h2>
+  <p id="rg-final-txt">5 regatas decote quadrado por R$ 139,60.</p>
+  <button class="rg-btn primary" type="button" id="rg-final-btn">Montar meu kit</button>
+</div>
+
+<div class="rg-sticky" id="rg-sticky">
+  <div class="rg-sticky-info"><b id="rg-st-count">0 de 5</b><span id="rg-st-txt">a 5&#170; &#233; gr&#225;tis</span></div>
+  <button class="rg-btn primary" id="rg-st-btn" type="button">Escolher</button>
+</div>
+
+<script>
+(function () {
+  var PRODUCT_SLUG = "regata-feminina-decote-quadrado-alca-larga";
+  var KIT_SIZE = 5;
+  var PAY_FOR = 4;          /* leve 5, pague 4 */
+  var UNIT_FALLBACK = 34.90;
+  var VIDEO_URL = "";       /* ex.: https://cdn.../video.mp4 ou https://www.youtube.com/watch?v=... */
+  var CDN = "https://cdn.dooca.store/117607/products/";
+  /* nome, slug da cor, cor da bolinha, foto, ids das variacoes P, M, G, GG (produto 8008496).
+     Lista so para abrir rapido: cor nova do produto entra sozinha; cor sem estoque fica escondida. */
+  var COLORS = [
+    ["Verde", "verde", "#2f7d32", "7-153.jpg?v=1756839896", [26843210, 26843213, 26843215, 26843217]],
+    ["Marrom", "marrom", "#7a4a2a", "1-219.jpg?v=1740138300", [23629260, 23629261, 23629262, 23629263]],
+    ["Preto", "preto", "#000000", "3-61.jpg?v=1738862794", [23387537, 23387555, 23387560, 23387565]],
+    ["Verde Musgo", "verde-musgo", "#77B277", "16-11.jpg?v=1738862811", [23387585, 23387598, 23387610, 23387620]],
+    ["Branco", "branco", "#FFFFFF", "9-23.jpg?v=1738862804", [23387567, 23387569, 23387570, 23387576]]
+  ];
+  var SIZES = ["P", "M", "G", "GG"];
+
+  var root = document.getElementById("rg-root");
+  if (!root || root.getAttribute("data-on")) return;
+  root.setAttribute("data-on", "1");
+  var $ = function (id) { return document.getElementById(id); };
+
+  var data = {}, cur = null, size = null, kit = [], unit = UNIT_FALLBACK;
+
+  function brl(n) { return "R$ " + n.toFixed(2).replace(".", ","); }
+  function msg(t) { $("rg-msg").textContent = t || ""; }
+  function kitPrice() { return Math.round(unit * PAY_FOR * 100) / 100; }
+
+  function drawPrice() {
+    $("rg-from").textContent = brl(unit * KIT_SIZE);
+    $("rg-now").textContent = brl(kitPrice());
+    $("rg-each").textContent = "Cada uma sai por " + brl(kitPrice() / KIT_SIZE);
+    $("rg-final-txt").textContent = KIT_SIZE + " regatas decote quadrado por " + brl(kitPrice()) + ". Voc\u00ea economiza " + brl(unit * (KIT_SIZE - PAY_FOR)) + ".";
+  }
+
+  function parseProduct(html) {
+    var i = html.indexOf("product: {");
+    if (i < 0) return null;
+    var j = html.indexOf("\n", i);
+    var raw = html.slice(i + 9, j).trim().replace(/,$/, "");
+    try { return JSON.parse(raw); } catch (e) { return null; }
+  }
+
+  COLORS.forEach(function (c) {
+    var d = { name: c[0], hex: c[2], images: [CDN + c[3]], vars: {}, loaded: false };
+    SIZES.forEach(function (s, i) { d.vars[s] = { id: c[4][i], balance: null }; });
+    data[c[1]] = d;
+  });
+
+  function load(slug, tries) {
+    var d = data[slug];
+    if (d.loaded) return Promise.resolve();
+    return fetch("/" + PRODUCT_SLUG + "/" + slug, { credentials: "same-origin" })
+      .then(function (r) {
+        if (r.status === 429 && (tries || 0) < 2) {
+          return new Promise(function (ok) { setTimeout(ok, 1500); }).then(function () { return load(slug, (tries || 0) + 1); });
+        }
+        return r.text().then(function (h) {
+          var p = parseProduct(h);
+          if (p && p.colors) newColors(p.colors);
+          if (!p || !p.variations || !p.variations.length) return;
+          var v0 = p.variations[0];
+          d.unit = parseFloat(v0.price) || 0;
+          var imgs = (v0.images || []).map(function (x) { return x.src; });
+          if (imgs.length) d.images = imgs;
+          p.variations.forEach(function (v) {
+            var s = v.attribute && v.attribute.name;
+            if (s && d.vars[s]) d.vars[s] = { id: v.id, balance: v.balance || 0 };
+          });
+          d.loaded = true;
+        });
+      })
+      .catch(function () {});
+  }
+
+  /* cor nova cadastrada no produto da Bagy entra sozinha: nome, bolinha, fotos,
+     ids e estoque saem da pagina da cor. So aparece depois de carregar e se tiver estoque. */
+  function newColors(list) {
+    list.forEach(function (c) {
+      if (!c || !c.slug || data[c.slug]) return;
+      COLORS.push([c.name, c.slug, c.hexadecimal || "#cccccc", null, null]);
+      var d = { name: c.name, hex: c.hexadecimal, images: [], vars: {}, loaded: false, isNew: true };
+      SIZES.forEach(function (s) { d.vars[s] = { id: null, balance: null }; });
+      data[c.slug] = d;
+      queue.push(c.slug);
+    });
+  }
+
+  var queue = [], busy = false;
+  function enqueue(slug, first) {
+    if (data[slug].loaded) return;
+    if (first) queue.unshift(slug); else queue.push(slug);
+    run();
+  }
+  function run() {
+    if (busy || !queue.length) return;
+    busy = true;
+    var slug = queue.shift();
+    load(slug).then(function () { busy = false; onLoaded(slug); setTimeout(run, 350); });
+  }
+
+  function used(id) { return kit.filter(function (k) { return k.id === id; }).length; }
+  function free(slug, s) {
+    var v = data[slug] && data[slug].vars[s];
+    if (!v) return 0;
+    if (v.balance === null) return 99;
+    return v.balance - used(v.id);
+  }
+  function colorHasStock(slug) { return SIZES.some(function (s) { return free(slug, s) > 0; }); }
+
+  /* cor sem estoque nenhum some da lista (ex.: Branco hoje); volta sozinha quando repor */
+  function okColor(c) { var d = data[c[1]]; return d.loaded ? colorHasStock(c[1]) : !d.isNew; }
+  function visible(c) { return okColor(c) || c[1] === cur; }
+
+  function drawColors() {
+    var el = $("rg-colors"); el.innerHTML = "";
+    COLORS.forEach(function (c) {
+      if (!visible(c)) return;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "rg-sw" + (c[1] === cur ? " on" : "") + (colorHasStock(c[1]) ? "" : " out");
+      b.style.background = c[2];
+      b.title = c[0];
+      b.setAttribute("aria-label", c[0]);
+      b.onclick = function () { pick(c[1]); };
+      el.appendChild(b);
+    });
+  }
+
+  function drawSizes() {
+    var el = $("rg-sizes"); el.innerHTML = "";
+    SIZES.forEach(function (s) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "rg-sz" + (s === size ? " on" : ""); b.textContent = s;
+      if (!cur || free(cur, s) <= 0) { b.disabled = true; if (s === size) size = null; }
+      b.onclick = function () { size = s; msg(""); drawSizes(); };
+      el.appendChild(b);
+    });
+  }
+
+  function drawPhoto() {
+    var d = data[cur]; if (!d) return;
+    $("rg-img").src = d.images[0] || $("rg-img").src;
+    var t = $("rg-thumbs"); t.innerHTML = "";
+    d.images.slice(0, 6).forEach(function (src, i) {
+      var im = document.createElement("img");
+      im.src = src; im.alt = d.name; if (i === 0) im.className = "on";
+      im.onclick = function () { $("rg-img").src = src; [].forEach.call(t.children, function (x) { x.className = ""; }); im.className = "on"; };
+      t.appendChild(im);
+    });
+  }
+
+  function pick(slug) {
+    if (!data[slug].images.length) return;
+    cur = slug; $("rg-color-name").textContent = data[slug].name; msg("");
+    drawColors(); drawSizes(); drawPhoto();
+    enqueue(slug, true);
+  }
+
+  var priced = false;
+  function onLoaded(slug) {
+    var d = data[slug];
+    if (!priced && d.unit > 0) { priced = true; unit = d.unit; drawPrice(); }
+    var before = kit.length;
+    kit = kit.filter(function (k) { var v = data[k.slug].vars[k.size]; return v.balance === null || used(v.id) <= v.balance; });
+    if (kit.length < before) msg("Uma regata que voc\u00ea escolheu acabou e saiu do kit. Escolha outra.");
+    /* se a cor aberta nao tem estoque, abre a primeira que tem */
+    if (slug === cur && d.loaded && !colorHasStock(slug)) {
+      var alt = COLORS.filter(okColor)[0];
+      if (alt && alt[1] !== cur) { pick(alt[1]); return; }
+    }
+    drawColors(); drawSizes(); drawKit();
+    if (slug === cur) drawPhoto();
+  }
+
+  function drawKit() {
+    var el = $("rg-slots"); el.innerHTML = "";
+    for (var i = 0; i < KIT_SIZE; i++) {
+      var k = kit[i], d = document.createElement("div"), isFree = i >= PAY_FOR;
+      var ribbon = isFree ? '<span class="rg-ribbon">Gr\u00e1tis</span>' : "";
+      if (k) {
+        d.className = "rg-slot full" + (isFree ? " free" : "");
+        d.innerHTML = ribbon + '<img alt=""><span class="rg-tag"></span><button type="button" class="rg-x" aria-label="Remover">&times;</button>';
+        d.querySelector("img").src = data[k.slug].images[0] || "";
+        d.querySelector(".rg-tag").textContent = data[k.slug].name + " " + k.size;
+        (function (idx) { d.querySelector(".rg-x").onclick = function () { kit.splice(idx, 1); refresh(); }; })(i);
+      } else if (isFree) {
+        d.className = "rg-slot free";
+        d.innerHTML = ribbon + '<span class="rg-plus">+</span><span>5\u00aa regata</span>';
+      } else {
+        d.className = "rg-slot";
+        d.innerHTML = '<span class="rg-plus">+</span><span>Regata ' + (i + 1) + "</span>";
+      }
+      el.appendChild(d);
+    }
+    var n = kit.length, f = KIT_SIZE - n;
+    $("rg-count").textContent = n + " de " + KIT_SIZE;
+    $("rg-bar").style.width = (n / KIT_SIZE * 100) + "%";
+    $("rg-goal").textContent = !n ? "Escolha 5 regatas e a 5\u00aa sai de gra\u00e7a."
+      : f > 1 ? "Faltam " + f + " para ganhar a regata gr\u00e1tis."
+      : f === 1 ? "Falta s\u00f3 1! A pr\u00f3xima \u00e9 gr\u00e1tis."
+      : "Pronto! Voc\u00ea ganhou 1 regata gr\u00e1tis.";
+    var buy = $("rg-buy");
+    buy.textContent = f ? ("Escolha mais " + f + " regata" + (f > 1 ? "s" : "")) : ("Comprar meu kit \u00b7 " + brl(kitPrice()));
+    buy.className = "rg-btn primary" + (f ? "" : " ready");
+    $("rg-add").textContent = f ? "Adicionar ao kit" : "Kit completo";
+    $("rg-st-count").textContent = n + " de " + KIT_SIZE;
+    $("rg-st-txt").textContent = f ? "a 5\u00aa \u00e9 gr\u00e1tis" : brl(kitPrice());
+    $("rg-st-btn").textContent = f ? "Adicionar " + (cur ? data[cur].name : "") + (size ? " " + size : "") : "Comprar meu kit";
+    $("rg-st-btn").className = "rg-btn primary" + (f ? "" : " ready");
+  }
+
+  function refresh() { drawColors(); drawSizes(); drawKit(); }
+
+  function add() {
+    if (kit.length >= KIT_SIZE) { msg("Seu kit j\u00e1 tem 5 regatas. Toque no \u00d7 para trocar uma."); return false; }
+    if (!cur) return false;
+    if (!size) { msg("Escolha o tamanho."); return false; }
+    if (free(cur, size) <= 0) { msg("Esse tamanho acabou nessa cor."); return false; }
+    kit.push({ slug: cur, size: size, id: data[cur].vars[size].id });
+    msg(""); refresh();
+    return true;
+  }
+  $("rg-add").onclick = add;
+  var _sz = drawSizes; drawSizes = function () { _sz(); drawKit(); };
+
+  function addToCart(id, q) {
+    var body = new URLSearchParams({ variation_id: String(id), quantity: String(q) });
+    return fetch("/action/cart/add", { method: "POST", body: body, credentials: "same-origin", headers: { "X-Requested-With": "XMLHttpRequest" } })
+      .then(function (r) { if (!r.ok) throw new Error("add " + r.status); });
+  }
+
+  function buy() {
+    if (kit.length < KIT_SIZE) { msg("Faltam " + (KIT_SIZE - kit.length) + " regatas para fechar o kit."); return; }
+    var q = {}; kit.forEach(function (k) { q[k.id] = (q[k.id] || 0) + 1; });
+    var ids = Object.keys(q), btn = $("rg-buy");
+    btn.disabled = true; btn.textContent = "Adicionando...";
+    ids.reduce(function (p, id) { return p.then(function () { return addToCart(id, q[id]); }); }, Promise.resolve())
+      .then(function () { window.location.href = "/carrinho"; })
+      .catch(function () { btn.disabled = false; drawKit(); msg("N\u00e3o conseguimos adicionar. Tente de novo."); });
+  }
+  $("rg-buy").onclick = buy;
+
+  function toTop() { $("rg-top").scrollIntoView({ behavior: "smooth", block: "start" }); }
+  $("rg-final-btn").onclick = toTop;
+  $("rg-st-btn").onclick = function () {
+    if (kit.length >= KIT_SIZE) { buy(); return; }
+    if (!size) { toTop(); msg("Escolha o tamanho."); return; }
+    add();
+  };
+
+
+  /* barra fixa no celular: aparece quando o botao do kit sai da tela */
+  if ("IntersectionObserver" in window) {
+    var seen = {};
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { seen[e.target.id] = e.isIntersecting; });
+      var on = !(seen["rg-buy"] || seen["rg-add"]) && window.innerWidth <= 760;
+      $("rg-sticky").className = "rg-sticky" + (on ? " show" : "");
+      document.body.classList.toggle("rg-st-on", on);
+    });
+    io.observe($("rg-buy")); io.observe($("rg-add"));
+  }
+
+  /* video (opcional) */
+  if (VIDEO_URL) {
+    var yt = VIDEO_URL.match(/(?:youtu\.be\/|v=|shorts\/)([\w-]{6,})/);
+    $("rg-video").innerHTML = yt
+      ? '<iframe src="https://www.youtube.com/embed/' + yt[1] + '?rel=0" allowfullscreen loading="lazy"></iframe>'
+      : '<video src="' + VIDEO_URL + '" controls playsinline muted loop preload="metadata"></video>';
+    $("rg-video-sec").style.display = "";
+  }
+
+  drawPrice();
+  pick(COLORS[0][1]);
+  drawKit();
+  COLORS.forEach(function (c) { enqueue(c[1]); });
+})();
+</script>
+</div>
