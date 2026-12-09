@@ -12,6 +12,8 @@ costura nas oficinas — e gestão da fila de corte e dos apontamentos de costur
   User-Agent padrão do Python (`Python-urllib`). O script manda `User-Agent: maranne-wiki/1.0`.
   Se chamar por outro meio, mande um User-Agent próprio.
 
+Para montar a ordem de corte / prioridade de costura, use a skill `ordem-de-corte` (`.agents/skills/ordem-de-corte/SKILL.md`).
+
 ## Consultas (GET) — só leitura
 
 ```

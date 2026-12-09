@@ -23,6 +23,7 @@
 - `pessoas.md` — sócios, equipe, quem cuida de quê, contatos externos
 - `precos/<data>_<loja>-<tema>-antes.csv` — preços salvos antes de uma mudança em lote (para poder voltar)
 - `analises/<data>_<tema>.md` — análises de vendas, margem, promoções e ads (relatórios completos; o log aponta para elas; ex.: `2026-12-04_monte-seu-kit-vs-kit6.md`)
+- `analises/dados/<data>_*` — dados brutos e scripts de uma análise (JSON da produção, estoque real, cálculo), para refazer ou conferir
 - `analises/acompanhamento-<tema>.md` — páginas vivas de acompanhamento (uma linha por semana + registro das mudanças); ex.: `acompanhamento-pagina-kit23.md` (conversão da página do Kit23 no site)
 - `site/<data>_script-<tema>.html` — scripts prontos para colar na Bagy (Scripts), com o que fazem e como desligar; `site/<data>_<pagina>.html` — blocos de HTML para landing pages da Bagy (ex.: `2026-11-30_monte-seu-kit-camisetas.html`, bloco "Leve 5, pague 4" da página /kit-5-camisetas-malha-gola-v-manga-curta-feminina; `site/2026-12-07_monte-seu-kit-regatas-decote-quadrado.html`, leve 5 pague 4 da regata decote quadrado); `site/banners-black-friday/` — banners da Black (molde.html + PNGs); `site/banners-novidades/` — banner Novidades pós-Black (home 1920×650 e 650×900; faixa das categorias 1920×300 e 800×300); `site/banners-kits-essenciais/` — banner Kits essenciais da home (1920×650 e 650×900); `site/banners-monte-seu-kit/` — banner Monte seu kit / Leve 5, pague 4 (1920×650 e 650×900)
 - `site/tabelas-medidas/` — tabelas de medidas com croqui (SVG/PNG/PDF, prontas para importar no Canva) e o script que as gera
@@ -35,6 +36,7 @@
 - Skill `converter-heic` (`.agents/skills/converter-heic/`) — converte fotos .HEIC do iPhone para .JPG: abre a caixa para escolher as fotos e salva na subpasta `jpg` da pasta delas, sem apagar o original. Dois cliques: `converter-heic.command` (Mac) ou `converter-heic.bat` (Windows), na raiz
 - Skill `criar-produto` (`.agents/skills/criar-produto/`) — cadastra produto novo no Bling (título, descrição no modelo, preços, cores × tamanhos, fiscal de produto parecido, GTIN) e sobe as fotos de uma pasta (computador ou Drive) para o Drive e para o Bling
 - Skill `criar-kit-bling` (`.agents/skills/criar-kit-bling/`) — cadastra kits no Bling a partir de um SKU com cores × tamanhos (padrão `<base>Kit21P`)
+- Skill `ordem-de-corte` (`.agents/skills/ordem-de-corte/`) — ordem de corte e prioridade de costura: vendas/estoque do NFE DAH (2 Blings, kits desmembrados) × status das folhas na API de produção, sempre com folha + pedido do Bling (`scripts/situacao_producao.py`); só enviar a reordenação com pedido do usuário
 - Skill `vincular-amazon-bling` (`.agents/skills/vincular-amazon-bling/`) — vincula no Bling as variações de um anúncio novo da Amazon (código = SKU, pai sem vínculo)
 - Skill `criar-landing-page` (`.agents/skills/criar-landing-page/`) — landing pages do site como bloco de HTML para colar na Bagy (oferta, "monte seu kit"): lê produto/estoque pelo navegador (`scripts/ler_produto.js`), prepara e confere o bloco (`scripts/preparar_bloco.py`), testa no site e no carrinho de teste
 
