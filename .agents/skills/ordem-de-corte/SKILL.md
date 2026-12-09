@@ -36,6 +36,8 @@ para a API de produção (passo 5). Costura nunca se mexe por esta skill.
 - **≤ 7 dias de estoque = urgente**; curva A sem estoque (inclusive lançamento com pouca venda e sem estoque) vem antes de tudo.
 - Prazo real: a folha fica **2–4 semanas na costura**. Se estoque + o que está na costura cobre menos de ~25 dias, cortar já.
 - Com **40–45 dias** de cobertura dá para intercalar produto novo ou de outra curva.
+- **Grade quebrada pesa mais que o total**: se a cor/tamanho que mais vende está zerada, a venda de 7 dias cai e o produto parece "sem pressa". Olhe a grade (`producao_modelo`) e use a venda de 30 dias. Folha pequena (≈2 h de corte) que repõe a cor principal entra cedo — atrasar uma camiseta 2 h não muda nada.
+- **Não amontoar a mesma referência no fim**: intercale as folhas de camiseta com as de outros produtos, para os menores não ficarem para o fim da fila.
 - Empate: maior **receita em risco** primeiro; tendência "acelerando" sobe.
 - Folha programada com data passada (ex.: programada 08/12 e ainda aberta): perguntar se já foi cortada — se sim, é `concluir_corte` (também só com OK).
 

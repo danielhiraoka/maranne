@@ -166,6 +166,10 @@ Corpo para aplicar: `analises/dados/2026-12-09_ordenar-cortes.json` (mesma sequ�
 - Pedidos abertos no Bling sem folha aberta na produção: 1292 (folha 111423, blusa 3/4, 35 peças) e 1295 (folha 111520, regata, 285 peças) — provavelmente já entregues; dar entrada/baixar no Bling.
 - Quantidade pedida × cortada: 111602 740 → 440; 111522 680 → 560; 111525 1.211 → 1.099; 111611 pedido 483, folha 640.
 
+## Revisão 16:23 — macacão 111604 e camisetas espalhadas (aplicada às 16:25)
+Macacão 2605085: 113 peças, mas **Preto M = 0 e Preto G = −1** (a cor que mais vende: 32 peças/30d nesses 2 tamanhos), Vinho M −1, Vermelho P/GG 0. A venda caiu de 166 (30d) para 14 (7d) por falta de grade, não de procura. 111604 (pedido 1326, 200 peças) repõe Preto/Vinho/Vermelho — R$ 2,8 mil de receita recuperável — e leva ~2 h de corte. Camiseta tem 2.494 em estoque + 3.293 na costura (~25 dias): atrasar as camisetas 2 h não muda nada.
+Proposta: 111601 → 111614 → 111606 → 111526 → **111604** → 111610 → 111603 → 111612 → 111615 → 111613 → 111616 → 111611 → 111507 (camisetas intercaladas com regata, vestido e regata poliamida). Corpo: `analises/dados/2026-12-09_ordenar-cortes-v2.json`. Mandar 111527 (pedido 1307, aguardando desde 19/11) para a costura também repõe Preto.
+
 ## Para aplicar
 Com OK: `ordenar_cortes` com `modo: "substituir"` e a lista de folhas acima (corpo em
 `dados/2026-12-09_ordenar-cortes.json`), depois `GET ?recurso=ordem_corte` para conferir.
