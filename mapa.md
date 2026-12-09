@@ -18,6 +18,7 @@
 - `.agents/indice.py` — linha do tempo de um SKU, anúncio, loja ou tema a partir das etiquetas do log (`python3 .agents/indice.py sku/2605084`)
 
 ## Wiki
+- `guias/api-producao-emori.md` — API de produção do Admin Emori (corte, fila de corte, costura nas oficinas): como chamar com `.agents/producao.py`, parâmetros, ações de escrita e cuidados
 - `guias/descricao-produto.md` — padrão de títulos, descrições, medidas, tecidos e kits (usado pelas skills de cadastro)
 - `pessoas.md` — sócios, equipe, quem cuida de quê, contatos externos
 - `precos/<data>_<loja>-<tema>-antes.csv` — preços salvos antes de uma mudança em lote (para poder voltar)
@@ -46,4 +47,5 @@ Detalhes, quem precisa e como conectar em cada ferramenta: `integracoes.md`.
 - **Emori** — análises e ações nos marketplaces (ML, Shopee, TikTok, Amazon)
 - **Bling** (ERP) — produtos, variações, kits (composição), estoque, pedidos, NF-e. Não publica nos canais: isso é feito no Bling ou via Emori
 - **NFE DAH** — ponte marketplaces ↔ Bling: vínculos produto↔loja e anúncios
+- **API de produção (Admin Emori)** — onde está cada folha/peça (corte, costura, oficinas) e fila de corte; chave no `.env`, guia `guias/api-producao-emori.md`
 - **Clent** — CRM do site (Bagy): segmentos de clientes, campanhas e modelos de WhatsApp, carrinho abandonado, Pix pendente, Laura (atendente IA)
