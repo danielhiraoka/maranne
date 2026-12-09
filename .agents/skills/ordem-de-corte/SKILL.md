@@ -23,8 +23,8 @@ para a API de produção (passo 5). Costura nunca se mexe por esta skill.
 3. **Cruzamento** — rode:
    `python3 .agents/skills/ordem-de-corte/scripts/situacao_producao.py --pedidos analises/dados/<data>_pedidos-compra.json --cobertura analises/dados/<data>_dias-estoque.json`
    (Windows: `py .agents\skills\ordem-de-corte\scripts\situacao_producao.py ...`). Sai em Markdown: A) já cortado, B) a cortar (ordem atual × sugestão) e divergências produção × Bling.
-4. **Decidir e entregar** ao usuário, sempre com **folha + pedido Bling**:
-   - **A) Já cortado — prioridade de costura**: estoque que acaba antes vem primeiro; folhas "aguardando costura" de produto urgente → mandar para oficina. Dê a ordem **por oficina** (ex.: Geralda 111602 → 111524 → …).
+4. **Decidir e entregar** ao usuário, sempre com **folha + pedido Bling + datas** (já cortado: data do corte, entrada na oficina e dias na oficina — destaque 14+ dias; a cortar: criação da folha, início/fim do corte programado e entrega prevista). Data estranha (futura, anterior ao corte) → apontar para conferir:
+   - **A) Já cortado — prioridade de costura**: abra os itens de cada pedido (`pedidos_compra` `modo: detalhe`, `id_pedido_compra`) e veja quais cor × tamanho zerados ou com poucos dias cada folha repõe — é isso que define a ordem, não o total do modelo. estoque que acaba antes vem primeiro; folhas "aguardando costura" de produto urgente → mandar para oficina. Dê a ordem **por oficina** (ex.: Geralda 111602 → 111524 → …).
    - **B) Falta cortar — ordem de corte**: critérios abaixo. Mostre também a programação atual.
    - **Divergências**: folha sem pedido no Bling, pedido aberto sem folha aberta (entregue sem entrada), quantidade pedida × cortada com diferença > 10%.
    - Candidatos sem nenhuma folha (curva A/B ou lançamento vendendo, com < 45 dias de estoque) — sugerir criar folha.
@@ -46,6 +46,9 @@ para a API de produção (passo 5). Costura nunca se mexe por esta skill.
 - A previsão IA do NFE é de um horário fixo (veja `frescor`): pedido de compra criado depois não entra em `compras_em_aberto` — some pela lista de `pedidos_compra`.
 - A fila semanal do NFE (`producao_fila_semanal`) trata todo pedido aberto como "a produzir"; o status real (cortado/costura) vem da API de produção.
 - Estoque = soma Bling 1 + MRN II (regra do `AGENTS.md`).
+
+## Imagem para compartilhar
+Se pedirem imagem da tabela: PNG com Pillow do `.venv` (modelo: `analises/dados/2026-12-09_tabela-costura.py`), com as mesmas colunas e datas, salva em `analises/<data>_prioridade-costura.png`; envie ao usuário.
 
 ## Registrar
 Tabelas em `analises/<data>_ordem-corte-costura.md`; log `#tema/producao #tema/estoque` + `#sku/` dos modelos; divergências e envio pendente em `pendencias.md`. Envio da ordem = log `alteração` com a fila aplicada.

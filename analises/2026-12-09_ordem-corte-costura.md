@@ -170,6 +170,29 @@ Corpo para aplicar: `analises/dados/2026-12-09_ordenar-cortes.json` (mesma sequ�
 Macacão 2605085: 113 peças, mas **Preto M = 0 e Preto G = −1** (a cor que mais vende: 32 peças/30d nesses 2 tamanhos), Vinho M −1, Vermelho P/GG 0. A venda caiu de 166 (30d) para 14 (7d) por falta de grade, não de procura. 111604 (pedido 1326, 200 peças) repõe Preto/Vinho/Vermelho — R$ 2,8 mil de receita recuperável — e leva ~2 h de corte. Camiseta tem 2.494 em estoque + 3.293 na costura (~25 dias): atrasar as camisetas 2 h não muda nada.
 Proposta: 111601 → 111614 → 111606 → 111526 → **111604** → 111610 → 111603 → 111612 → 111615 → 111613 → 111616 → 111611 → 111507 (camisetas intercaladas com regata, vestido e regata poliamida). Corpo: `analises/dados/2026-12-09_ordenar-cortes-v2.json`. Mandar 111527 (pedido 1307, aguardando desde 19/11) para a costura também repõe Preto.
 
+## Prioridade de costura por grade — 16:29
+Cruzamento: itens de cada pedido de compra (cor × tamanho, `pedidos_compra` modo detalhe) × grade de estoque (`producao_modelo`). "Dias" = estoque ÷ venda/dia dos últimos 30 dias. Folhas sem pedido no Bling: cores inferidas do padrão da referência.
+
+| # | Folha | Pedido Bling | Produto | Peças | Onde | O que repõe que está acabando |
+|---|---|---|---|---|---|---|
+| 1 | 111602 | 1324 | blusa 3/4 | 440 | Geralda | Preto G **0**, Preto GG 4 (~1 dia), Verde Salsa **toda zerada**, Offwhite GG 6, Marrom G 9 |
+| 2 | 111522 | 1302 | regata decote quadrado | 560 | Daniela | **Branco zerado em todos os tamanhos**, Preto P 0 e G −3, Verde Musgo G/GG 0, Marrom G 0 — venda caiu de 26/dia para 6/dia |
+| 3 | 111524 | — | blusa renda | 774 | Geralda | Offwhite G 11 (~2 dias), Offwhite P 1, Preto GG 16 (~3 dias), Offwhite M 40 (~6 dias) |
+| 4 | 111607 | 1329 | camiseta (só GG) | 864 | Geralda | Preto GG 504 pç (estoque 89 = ~5 dias, o SKU que mais vende), Pink GG 144 (~5 dias), Branco GG 204 (~7 dias) |
+| 5 | 111525 | 1305 | camiseta (grade toda) | 1.099 | Geralda | Marinho G/GG (~7–8 dias) — só esta folha repõe Marinho —, Mostarda G, Branco M/G |
+| 6 | 111517 | 1285 | pantalona lisa | 556 | Elza | Marrom M **0**, Marrom P 5 (~2 dias), Marrom G 19, Preto G 43 (~11 dias) |
+| 7 | 111605 | 1327 | pantalona lisa | 410 | **aguardando** | Preto e Marrom, mais M (Marrom M zerado) |
+| 8 | 111609 | 1331 | pantacourt preta | 120 | Ivanda | G 5 (~7 dias), GG 9 (~10 dias) |
+| 9 | 111527 | 1307 | macacão | 132 | **aguardando** | Preto M **0** e G −1 (metade da folha é Marinho, que quase não vende) |
+| 10 | 111608 | 1330 | camiseta (só G) | 504 | Cristina | Branco G (~12 dias), Preto G (~17 dias), Pink G |
+| 11 | 111514 | — | camiseta | 826 | Daniela | sem pedido no Bling — confirmar cores (Amarelo Manteiga G e Verde Salsa G estão zerados) |
+| 12 | 111506 | — | camiseta de tule | 212 | Daniela | sem dados de venda urgentes |
+| 13 | 111508 | — | kit baby doll | 84 | **aguardando** | sem urgência |
+| 14 | 111516 | — | regata franzida | 252 | Geralda | só Poá Branco M (1 peça); resto com 30+ dias |
+
+Por oficina: **Geralda** 111602 → 111524 → 111607 → 111525 → 111516 · **Daniela** 111522 → 111514 → 111506 · **Elza** 111517 · **Ivanda** 111609 · **Cristina** 111608 · **Aguardando, mandar nesta ordem** 111605 → 111527 → 111508.
+Mudanças contra a lista anterior: 111607 (camiseta GG) passa à frente da 111525; regata 111522 passa à frente da camiseta 111514 na Daniela.
+
 ## Para aplicar
 Com OK: `ordenar_cortes` com `modo: "substituir"` e a lista de folhas acima (corpo em
 `dados/2026-12-09_ordenar-cortes.json`), depois `GET ?recurso=ordem_corte` para conferir.

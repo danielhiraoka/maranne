@@ -10,6 +10,7 @@ Uso (Windows): py .agents\\skills\\ordem-de-corte\\scripts\\situacao_producao.py
 Só lê; não altera nada. Saída em Markdown.
 """
 import argparse
+import datetime as dt
 import json
 import sys
 import urllib.parse
@@ -63,27 +64,37 @@ def main():
     aguard = get("aguardando")["aguardando_costura"]
     costura = get("costura")["em_costura"]
 
-    cortado = [dict(x, onde="**aguardando costura** desde " + str(x.get("data_corte"))) for x in aguard]
-    cortado += [dict(x, onde="costura · " + str(x.get("costureira"))) for x in costura]
+    hoje = dt.date.today()
+
+    def br(data):
+        return dt.date.fromisoformat(str(data)[:10]).strftime("%d/%m") if data else "—"
+
+    def dias_desde(data):
+        return (hoje - dt.date.fromisoformat(str(data)[:10])).days if data else ""
+
+    cortado = [dict(x, onde="**aguardando costura**", corte=br(x.get("data_corte")), entrada="—",
+                    parado=dias_desde(x.get("data_corte"))) for x in aguard]
+    cortado += [dict(x, onde="costura · " + str(x.get("costureira")), corte="—", entrada=br(x.get("data_entrada")),
+                     parado=dias_desde(x.get("data_entrada"))) for x in costura]
     cortado.sort(key=lambda x: (dias(x["referencia"]), x["onde"].startswith("costura")))
 
     print("### A) Já cortado — prioridade de costura (estoque que acaba antes vem primeiro)")
-    print("| # | Folha | Pedido Bling | Ref Bling | Produto | Peças | Onde está | Estoque dura |")
-    print("|---|---|---|---|---|---|---|---|")
+    print("| # | Folha | Pedido Bling | Ref Bling | Produto | Peças | Onde está | Corte | Entrada oficina | Dias parada/na oficina | Estoque dura |")
+    print("|---|---|---|---|---|---|---|---|---|---|---|")
     for i, x in enumerate(cortado, 1):
         d = dias(x["referencia"])
         print(f"| {i} | {x['folha']} | {ped(x['folha'])} | {ref_bling(x['referencia'])} | {x['descricao']} | "
-              f"{x['qtd_cortada']} | {x['onde']} | {'—' if d == 999 else f'{d} dias'} |")
+              f"{x['qtd_cortada']} | {x['onde']} | {x['corte']} | {x['entrada']} | {x['parado']} | {'—' if d == 999 else f'{d} dias'} |")
 
     print("\n### B) Falta cortar — ordem atual na produção e sugestão pela cobertura")
-    print("| Atual | Sugestão | Folha | Pedido Bling | Ref Bling | Produto | Peças | Programação | Estoque dura |")
-    print("|---|---|---|---|---|---|---|---|---|")
+    print("| Atual | Sugestão | Folha | Pedido Bling | Ref Bling | Produto | Peças | Folha criada | Corte início → fim | Entrega prevista | Estoque dura |")
+    print("|---|---|---|---|---|---|---|---|---|---|---|")
     sug = {x["folha"]: i for i, x in enumerate(sorted(cortes, key=lambda x: dias(x["referencia"])), 1)}
     for x in sorted(cortes, key=lambda x: (x["ordem"] or 999)):
         d = dias(x["referencia"])
-        prog = x["data_inicio"] if x.get("programado") else "sem programação"
+        prog = f"{x['data_inicio'][:16]} → {x['data_fim'][11:16]}" if x.get("programado") else "sem programação"
         print(f"| {x['ordem'] or '—'} | {sug[x['folha']]} | {x['folha']} | {ped(x['folha'])} | {ref_bling(x['referencia'])} | "
-              f"{x['descricao']} | {x['qtd_pedido']} | {prog} | {'—' if d == 999 else f'{d} dias'} |")
+              f"{x['descricao']} | {x['qtd_pedido']} | {br(x.get('data_criacao'))} | {prog} | {br(x.get('data_entrega'))} | {'—' if d == 999 else f'{d} dias'} |")
 
     if pedidos:
         print("\n### Divergências produção × Bling")
