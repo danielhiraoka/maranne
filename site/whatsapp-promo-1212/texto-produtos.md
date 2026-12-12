@@ -62,3 +62,16 @@ Pijama candy calça e manga curta coração
 ~R$ 79,90~ por *R$ 63,92* 🔥
 
 👉 https://www.maranne.com.br/pijama-candy-calca-e-manga-curta-coracao-preto?utm_source=whatsapp&utm_medium=grupo&utm_campaign=promo1212
+
+---
+
+## 6. Últimas horas (`promo-1212-ultimas-horas-1080x1350.png`, molde `molde-ultimas-horas.html`)
+
+Não cita horário de fim (a data de fim da promoção ainda não foi definida). Se ela acabar à meia-noite, dá para trocar "Últimas horas" por "Só até hoje às 23h59".
+
+⏳ *ÚLTIMAS HORAS da Promoção 12.12!*
+
+Até *75% OFF* e *blusas por R$ 19,90* 😱
+Camisa acetinada, macacão, regatas… tudo com desconto, mas o estoque está acabando!
+
+👉 https://www.maranne.com.br/promocao-1212?utm_source=whatsapp&utm_medium=grupo&utm_campaign=promo1212
