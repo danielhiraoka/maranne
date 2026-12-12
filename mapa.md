@@ -26,6 +26,7 @@
 - `analises/dados/<data>_*` — dados brutos e scripts de uma análise (JSON da produção, estoque real, cálculo), para refazer ou conferir
 - `analises/acompanhamento-<tema>.md` — páginas vivas de acompanhamento (uma linha por semana + registro das mudanças); ex.: `acompanhamento-pagina-kit23.md` (conversão da página do Kit23 no site)
 - `site/<data>_script-<tema>.html` — scripts prontos para colar na Bagy (Scripts), com o que fazem e como desligar; `site/<data>_<pagina>.html` — blocos de HTML para landing pages da Bagy (ex.: `2026-11-30_monte-seu-kit-camisetas.html`, bloco "Leve 5, pague 4" da página /kit-5-camisetas-malha-gola-v-manga-curta-feminina; `site/2026-12-07_monte-seu-kit-regatas-decote-quadrado.html`, leve 5 pague 4 da regata decote quadrado); `site/banners-black-friday/` — banners da Black (molde.html + PNGs); `site/banners-novidades/` — banner Novidades pós-Black (home 1920×650 e 650×900; faixa das categorias 1920×300 e 800×300); `site/banners-kits-essenciais/` — banner Kits essenciais da home (1920×650 e 650×900); `site/banners-monte-seu-kit/` — banner Monte seu kit / Leve 5, pague 4 (1920×650 e 650×900)
+- `site/whatsapp-<tema>/` — artes e textos para o grupo de WhatsApp (molde.html, fotos, PNG, `texto-whatsapp.md`; link do Canva editável no log). Ex.: `site/whatsapp-promo-1212/`
 - `site/tabelas-medidas/` — tabelas de medidas com croqui (SVG/PNG/PDF, prontas para importar no Canva) e o script que as gera
 - `log/AAAA/MM/` — diário de ações, análises e decisões (buscar por etiqueta)
 
