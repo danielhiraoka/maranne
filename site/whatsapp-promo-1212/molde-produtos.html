@@ -1,0 +1,57 @@
+<!doctype html>
+<!-- Artes WhatsApp, um produto por imagem, Promoção 12.12 (12/12/2026), 1080x1350.
+     molde-produtos.html?p=camisa | macacao | regatav | americana | pijama
+     Renderizar: Chrome headless --allow-file-access-from-files --window-size=1080,1350 --screenshot "molde-produtos.html?p=camisa"
+     Preços lidos na Bagy em 12/12 depois da promoção: conferir antes de reusar. -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=block" rel="stylesheet">
+<style>
+:root{--fundo:#F4EFEA;--texto:#2B2426;--suave:#8A7C78;--nude:#D8BAAF;--vinho:#8E3B46}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--fundo);font-family:Montserrat,sans-serif;color:var(--texto);overflow:hidden;position:relative}
+.topo{position:absolute;top:44px;left:60px;right:60px;display:flex;justify-content:space-between;align-items:baseline}
+.olho{font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--suave);font-size:21px}
+.tag{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:46px;color:var(--vinho)}
+.fotos{position:absolute;top:112px;left:60px;right:60px;height:800px;display:grid;grid-template-columns:600px 1fr;grid-template-rows:1fr 1fr;gap:16px}
+.f{background-size:cover;background-position:center 18%;border-radius:10px;position:relative}
+.f.big{grid-row:1/3}
+.off{position:absolute;top:22px;left:22px;background:var(--vinho);color:#fff;font-weight:700;font-size:34px;padding:12px 22px;border-radius:40px}
+.info{position:absolute;top:944px;left:60px;right:60px}
+.chamada{font-weight:600;font-size:20px;letter-spacing:.22em;text-transform:uppercase;color:var(--vinho)}
+.nome{font-weight:500;font-size:40px;line-height:1.18;margin-top:12px}
+.precos{display:flex;align-items:baseline;gap:22px;margin-top:18px}
+.de{color:var(--suave);text-decoration:line-through;font-size:34px}
+.por{font-weight:700;font-size:76px;letter-spacing:-.01em}
+.por small{font-size:38px;font-weight:600;margin-right:6px}
+.cores{margin-left:auto;align-self:center;border:2px solid var(--texto);border-radius:40px;padding:12px 24px;font-weight:600;font-size:21px;letter-spacing:.06em;text-transform:uppercase}
+.rodape{position:absolute;left:0;right:0;bottom:44px;text-align:center}
+.bt{display:inline-block;background:var(--texto);color:#fff;font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:22px;padding:20px 44px}
+.mini{margin-top:12px;font-size:19px;letter-spacing:.04em;color:var(--suave)}
+</style></head><body>
+<div class="topo"><div class="olho">Maranne · Promoção</div><div class="tag">12.12</div></div>
+<div class="fotos">
+ <div class="f big" id="f1"><span class="off" id="off"></span></div>
+ <div class="f" id="f2"></div>
+ <div class="f" id="f3"></div>
+</div>
+<div class="info">
+ <div class="chamada" id="chamada"></div>
+ <div class="nome" id="nome"></div>
+ <div class="precos"><span class="de" id="de"></span><span class="por"><small>R$</small><span id="por"></span></span><span class="cores" id="cores"></span></div>
+</div>
+<div class="rodape"><div class="bt">Compre no site</div><div class="mini">6x sem juros · Devolução grátis em 7 dias · Entrega para todo o Brasil</div></div>
+<script>
+var P={
+ camisa:{f:['camisa-branco','camisa-preto','camisa-marrom'],off:'-20%',chamada:'Queridinha do mês',nome:'Camisa acetinada manga longa',de:'79,90',por:'63,92',cores:'7 cores'},
+ macacao:{f:['macacao-marrom','macacao-preto','macacao-marinho'],off:'-20%',chamada:'Look pronto em uma peça',nome:'Macacão pantalona um ombro só',de:'79,90',por:'63,92',cores:'5 cores'},
+ regatav:{f:['regatav-branco','regatav-amarelo','regatav-marromclaro'],off:'-20%',chamada:'Sucesso de vendas',nome:'Regata decote V em poliamida',de:'54,90',por:'43,92',cores:'5 cores'},
+ americana:{f:['americana-amarelo','americana-branco','americana-preto'],off:'-43%',chamada:'Por menos de R$ 20',nome:'Regata cavada americana de viscose',de:'34,90',por:'19,90',cores:'4 cores'},
+ pijama:{f:['pijama-1','pijama-2','pijama-1'],off:'-20%',chamada:'Presente de Natal',nome:'Pijama candy calça e manga curta',de:'79,90',por:'63,92',cores:'Coração preto'}
+};
+var k=new URLSearchParams(location.search).get('p')||'camisa', d=P[k];
+['f1','f2','f3'].forEach(function(id,i){document.getElementById(id).style.backgroundImage='url(fotos/'+d.f[i]+'.jpg)'});
+if(k==='pijama'){document.getElementById('f3').style.backgroundPosition='center 78%';document.getElementById('f2').style.backgroundPosition='center 30%'}
+['off','chamada','nome','cores'].forEach(function(x){document.getElementById(x).textContent=d[x]});
+document.getElementById('de').textContent='R$ '+d.de; document.getElementById('por').textContent=d.por;
+</script>
+</body></html>
