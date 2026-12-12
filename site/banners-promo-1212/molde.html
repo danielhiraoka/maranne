@@ -1,0 +1,55 @@
+<!doctype html>
+<!-- Banner da categoria PROMOÇÃO 12.12 (12/12/2026), faixa no lugar do título da categoria.
+     molde.html (1680x400, medida informada pelo daniel em 12/12; um banner só). Chrome headless.
+     Fotos da CDN da Bagy (blusa oversized renda marrom, regata cavada americana branca, pantalona com bolsos bege, camisa acetinada branca).
+     Mesmo visual dos banners Novidades/Kits essenciais (off-white, Montserrat + Cormorant itálico), com o vinho da arte do WhatsApp. -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=block" rel="stylesheet">
+<style>
+:root{--fundo:#F4EFEA;--texto:#2B2426;--suave:#8A7C78;--nude:#D8BAAF;--vinho:#8E3B46}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fff}
+.b{position:relative;overflow:hidden;background:var(--fundo);font-family:Montserrat,sans-serif;color:var(--texto);display:flex;align-items:center}
+.u{width:1680px;height:400px}
+.f{background-repeat:no-repeat;background-color:#E6E1E3;flex:none}
+.renda{background-image:url(https://cdn.dooca.store/117607/products/1-wsyha.jpg)}
+.regata{background-image:url(https://cdn.dooca.store/117607/products/7-56.jpg)}
+.calca{background-image:url(https://cdn.dooca.store/117607/products/5-gmln2.jpg)}
+.camisa{background-image:url(https://cdn.dooca.store/117607/products/22-scdcg.jpg)}
+.olho{font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--suave)}
+.num{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;line-height:.85;color:var(--vinho)}
+.off{font-weight:300;letter-spacing:.01em}
+.off b{font-weight:700}
+.pill{display:inline-block;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border-radius:40px}
+.pill.v{background:var(--vinho);color:#fff}
+.pill.c{border:1.5px solid var(--texto)}
+</style></head>
+<body>
+<div id="r"></div>
+<script>
+var f=new URLSearchParams(location.search).get('f')||'u';
+/* recorte: mostra do topo t ao fim b (fração da altura da foto 1024x1280), centralizado em cx */
+function fr(cls,w,h,t,b,cx){var H=Math.max(h/(b-t),h),W=H*0.8;if(W<w){W=w;H=W*1.25}
+ var x=w/2-W*(cx||.5),y=-t*H;
+ return '<div class="f '+cls+'" style="width:'+w+'px;height:'+h+'px;background-size:'+W+'px '+H+'px;background-position:'+x+'px '+y+'px"></div>'}
+var T={
+u:`<div style="width:640px;padding-left:90px;flex:none">
+   <div class="olho" style="font-size:15px">Maranne · Promoção</div>
+   <div style="display:flex;align-items:baseline;gap:26px;margin-top:12px">
+    <div class="num" style="font-size:150px">12.12</div>
+    <div class="off" style="font-size:38px">Até <b>75% OFF</b></div>
+   </div>
+   <div style="display:flex;gap:12px;margin-top:26px">
+    <span class="pill v" style="font-size:15px;padding:10px 20px">Blusas por R$ 19,90</span>
+    <span class="pill c" style="font-size:15px;padding:9px 20px">Em todas as cores</span>
+   </div>
+  </div>
+  <div style="flex:1;display:flex;justify-content:flex-end;gap:14px;height:400px;padding-right:0">
+   ${fr('renda',230,400,.04,.66)}
+   ${fr('regata',230,400,.05,.70)}
+   ${fr('calca',230,400,.30,.98)}
+   ${fr('camisa',230,400,.03,.60)}
+  </div>`
+};
+document.getElementById('r').innerHTML='<div class="b '+f+'">'+T[f]+'</div>';
+</script></body></html>
