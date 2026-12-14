@@ -13,6 +13,7 @@ Decisões **em vigor** sobre preço, promoção, ads e Amazon. Leia antes de pro
 - Desconto com prazo: anotar a data de fim em `pendencias.md` ("Com data"). Sem prazo definido: anotar em "Descontos ativos sem data de fim".
 - Bagy: o preço fica nas variações e no produto pai. Para a vitrine mostrar "de X por Y", o pai precisa do preço novo e do preço "de". → log 2026-11-11 11:16
 - Bagy, categorias de desconto (ex.: "Desconto de 30%"): o % é calculado sobre o **preço cheio** (o preço "de", quando existe; senão o preço atual), arredondado para baixo na dezena (37% → 30%), teto na maior faixa. Desconto vale para **todas as cores**. Entra na categoria-mãe da ação e na faixa, sem tirar as categorias atuais. → log 2026-12-12
+- Bagy, cupom × promoção (compre X leve Y): não acumulam e o cupom **substitui** a promoção mesmo quando dá menos desconto (Monte seu kit: 119,60 → 134,55 com BEMVINDAMRN). Anúncios de landing com promoção não devem oferecer cupom. → log 2026-12-14 11:55
 
 ## Promoções (ML e Shopee)
 
