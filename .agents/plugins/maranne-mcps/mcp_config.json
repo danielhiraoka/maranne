@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "bling": {
+      "disabled": false,
+      "serverUrl": "https://mcp.bling.com.br/mcp"
+    },
+    "clent": {
+      "disabled": false,
+      "serverUrl": "https://clent.com.br/mcp"
+    },
+    "dahdigital": {
+      "disabled": false,
+      "serverUrl": "https://www.dahdigital.com.br/mcp"
+    },
+    "emori": {
+      "disabled": false,
+      "serverUrl": "https://emori.com.br/mcp"
+    },
+    "nfe-dah": {
+      "disabled": false,
+      "serverUrl": "https://nf.dahdigital.com.br/mcp/bling.php"
+    }
+  }
+}

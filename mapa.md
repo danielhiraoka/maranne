@@ -35,6 +35,7 @@
 
 ## Ferramentas
 - Skills ficam em `.agents/skills/` (`.claude/skills` é atalho)
+- Plugin MCP do Antigravity em `.agents/plugins/maranne-mcps/` — declara os 5 servidores MCP da Maranne (Bling, Clent, DAH Digital, Emori, NFE DAH) apenas para este projeto (sem segredos; cada pessoa faz o próprio login OAuth)
 - Skill `find-skills` (`.agents/skills/find-skills/`, da Vercel) — procura skills prontas no ecossistema (skills.sh) quando pedirem "tem skill para X?"; usa `npx skills` (precisa de Node)
 - Skill `criar-combos` (`.agents/skills/criar-combos/`) — fotos de kits 3:4 para a Bagy a partir das fotos individuais
 - Skill `converter-heic` (`.agents/skills/converter-heic/`) — converte fotos .HEIC do iPhone para .JPG: abre a caixa para escolher as fotos e salva na subpasta `jpg` da pasta delas, sem apagar o original. Dois cliques: `converter-heic.command` (Mac) ou `converter-heic.bat` (Windows), na raiz

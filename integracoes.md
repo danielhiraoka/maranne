@@ -13,7 +13,7 @@ caminho manual (ex.: pedir o GTIN para a pessoa colar no chat).
 | Integração | Para quê | Endereço (MCP) | Quem precisa |
 |---|---|---|---|
 | Emori | análises e ações nos marketplaces (ML, Shopee, TikTok, Amazon) | `https://emori.com.br/mcp` | daniel, aline |
-| Bling | ERP: produtos, kits, estoque, pedidos, NF-e | (conector do Bling) | aline, daniel |
+| Bling | ERP: produtos, kits, estoque, pedidos, NF-e | `https://mcp.bling.com.br/mcp` | aline, daniel |
 | NFE DAH | vínculos produto↔loja e anúncios no Bling (skill `vincular-amazon-bling`) | (conector NFE DAH) | daniel |
 | API de produção (Admin Emori) | corte, fila de corte e costura nas oficinas — guia `guias/api-producao-emori.md` | API HTTP; chave `EMORI_PRODUCAO_API_KEY` no `.env` de cada computador | daniel |
 | Google Sheets | planilha de GTINs livres (Drive da empresa) | conector oficial Google Sheets | aline, daniel |
@@ -25,7 +25,7 @@ caminho manual (ex.: pedir o GTIN para a pessoa colar no chat).
   `claude mcp add --transport http <nome> <endereço>`; depois faça login quando pedir.
 - **ChatGPT / Codex:** Codex CLI em `~/.codex/config.toml` (seção `[mcp_servers.<nome>]`
   com a `url`); no app do ChatGPT, em Configurações → Conectores/Apps.
-- **Antigravity:** painel de MCP Servers nas configurações do agente.
+- **Antigravity:** os 5 MCPs (`bling`, `clent`, `dahdigital`, `emori`, `nfe-dah`) já vêm declarados no plugin de workspace `.agents/plugins/maranne-mcps/mcp_config.json` (carregam só quando o projeto Maranne está aberto; cada pessoa faz o próprio login OAuth).
 
 Cada pessoa faz o próprio login. Senhas e tokens nunca entram nas páginas desta pasta: chaves de API ficam só no `.env` (ignorado pelo Git), um por computador.
 
