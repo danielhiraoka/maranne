@@ -31,6 +31,7 @@ Decisões **em vigor** sobre preço, promoção, ads e Amazon. Leia antes de pro
 ## Ads
 - **Google Ads: só uma compra principal** ("Website purchases", tag do Google). A compra importada do GA4 fica como secundária; com as duas principais, cada venda contava 2× e inflava o ROAS e o lance (log 2026-12-18 00:08).
 - **Google Ads: estrutura (18/12/2026), até R$ 300/dia aprovados pelo Daniel.** Marca ("TRÁFEGO - MARCA") só Pesquisa, Brasil, meta só Compras, AI Max desligado; Performance Max com a marca excluída (lista "Marca Maranne") e grupos por categoria (Todos os produtos, Calças e Pantalonas, Pijamas); "PESQUISA - CALÇAS" com palavras de frase/exata. Metas da conta: só Compra é padrão (log 2026-12-18 10:12 e 10:30).
+- **Merchant Center: frete = taxa fixa R$ 15, prazo 1–4 dias úteis** (sem frete grátis hoje). Se a loja mudar o frete (frete grátis acima de X, novo valor médio), atualizar a política "Frete de Maranne" no mesmo dia. Atualizações automáticas de preço e disponibilidade ligadas; frete automático desligado (log 2026-12-18 15:20 e seguinte).
 - **Pixel da Meta: "Eventos automáticos" desligado** (pixel 257293695419988). Em 11/12/2026 a IA da Meta criou uma Compra no clique de "FINALIZAR COMPRA" do carrinho e inflou as vendas ~5×, derrubando a conversão. A Compra vem só da integração Bagy + API de Conversões; não religar nem aceitar eventos sugeridos pela Meta (log 2026-12-17 23:54).
 
 - Ads na Emori é só leitura: mudanças de campanha, orçamento e ACOS são feitas no painel de cada plataforma e contadas aqui para registro. → log 2026-11-06 15:09
