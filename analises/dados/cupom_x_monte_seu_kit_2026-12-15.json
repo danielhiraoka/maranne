@@ -1,0 +1,707 @@
+{
+ "5926631": {
+  "ok": 177,
+  "cupom": [
+   {
+    "pedido": 51614646,
+    "data": "2026-12-15",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51614385,
+    "data": "2026-12-15",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51613457,
+    "data": "2026-12-15",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51612351,
+    "data": "2026-12-15",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51611457,
+    "data": "2026-12-15",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51609927,
+    "data": "2026-12-14",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51609037,
+    "data": "2026-12-14",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51607784,
+    "data": "2026-12-14",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 18.94,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 10.96
+   },
+   {
+    "pedido": 51606468,
+    "data": "2026-12-14",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51603000,
+    "data": "2026-12-14",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51602814,
+    "data": "2026-12-14",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51599504,
+    "data": "2026-12-13",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51594759,
+    "data": "2026-12-13",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51588371,
+    "data": "2026-12-12",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51587081,
+    "data": "2026-12-12",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51581832,
+    "data": "2026-12-12",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51578270,
+    "data": "2026-12-11",
+    "pecas": 6,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 17.94,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 11.96
+   },
+   {
+    "pedido": 51572887,
+    "data": "2026-12-11",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51571357,
+    "data": "2026-12-11",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51570564,
+    "data": "2026-12-11",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51570028,
+    "data": "2026-12-11",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51567648,
+    "data": "2026-12-10",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51565437,
+    "data": "2026-12-10",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51565021,
+    "data": "2026-12-10",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51555489,
+    "data": "2026-12-09",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51554393,
+    "data": "2026-12-09",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51551080,
+    "data": "2026-12-09",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51548169,
+    "data": "2026-12-09",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51537892,
+    "data": "2026-12-08",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51536642,
+    "data": "2026-12-08",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51534514,
+    "data": "2026-12-07",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 26.94,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 2.96
+   },
+   {
+    "pedido": 51529584,
+    "data": "2026-12-07",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51513465,
+    "data": "2026-12-05",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51510490,
+    "data": "2026-12-05",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51509526,
+    "data": "2026-12-05",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51509182,
+    "data": "2026-12-05",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51508704,
+    "data": "2026-12-05",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51508255,
+    "data": "2026-12-05",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51507861,
+    "data": "2026-12-05",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51506693,
+    "data": "2026-12-05",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51503941,
+    "data": "2026-12-04",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 20.94,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 8.96
+   },
+   {
+    "pedido": 51503280,
+    "data": "2026-12-04",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51501257,
+    "data": "2026-12-04",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51497717,
+    "data": "2026-12-04",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51496783,
+    "data": "2026-12-04",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51496702,
+    "data": "2026-12-04",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51496396,
+    "data": "2026-12-04",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 27.93,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 1.97
+   },
+   {
+    "pedido": 51495237,
+    "data": "2026-12-04",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51494853,
+    "data": "2026-12-04",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51494075,
+    "data": "2026-12-04",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   },
+   {
+    "pedido": 51481464,
+    "data": "2026-12-02",
+    "pecas": 5,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 14.95,
+    "promo_perdida": 29.9,
+    "pagou_a_mais": 14.95
+   }
+  ],
+  "sem": 1
+ },
+ "8405336": {
+  "ok": 11,
+  "cupom": [
+   {
+    "pedido": 51608853,
+    "data": "2026-12-14",
+    "pecas": 3,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 11.97,
+    "promo_perdida": 9.8,
+    "pagou_a_mais": -2.17
+   },
+   {
+    "pedido": 51596282,
+    "data": "2026-12-13",
+    "pecas": 3,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 11.97,
+    "promo_perdida": 9.8,
+    "pagou_a_mais": -2.17
+   },
+   {
+    "pedido": 51594865,
+    "data": "2026-12-13",
+    "pecas": 3,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 11.97,
+    "promo_perdida": 9.8,
+    "pagou_a_mais": -2.17
+   },
+   {
+    "pedido": 51593537,
+    "data": "2026-12-13",
+    "pecas": 3,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 11.97,
+    "promo_perdida": 9.8,
+    "pagou_a_mais": -2.17
+   },
+   {
+    "pedido": 51585594,
+    "data": "2026-12-12",
+    "pecas": 3,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 11.97,
+    "promo_perdida": 9.8,
+    "pagou_a_mais": -2.17
+   },
+   {
+    "pedido": 51581475,
+    "data": "2026-12-12",
+    "pecas": 3,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 11.97,
+    "promo_perdida": 9.8,
+    "pagou_a_mais": -2.17
+   },
+   {
+    "pedido": 51570659,
+    "data": "2026-12-11",
+    "pecas": 3,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 11.97,
+    "promo_perdida": 9.8,
+    "pagou_a_mais": -2.17
+   },
+   {
+    "pedido": 51548275,
+    "data": "2026-12-09",
+    "pecas": 3,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 15.96,
+    "promo_perdida": 9.8,
+    "pagou_a_mais": -6.16
+   },
+   {
+    "pedido": 51548262,
+    "data": "2026-12-09",
+    "pecas": 3,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 11.97,
+    "promo_perdida": 9.8,
+    "pagou_a_mais": -2.17
+   },
+   {
+    "pedido": 51537051,
+    "data": "2026-12-08",
+    "pecas": 3,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 11.97,
+    "promo_perdida": 9.8,
+    "pagou_a_mais": -2.17
+   },
+   {
+    "pedido": 51531869,
+    "data": "2026-12-07",
+    "pecas": 3,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 11.97,
+    "promo_perdida": 9.8,
+    "pagou_a_mais": -2.17
+   },
+   {
+    "pedido": 51528120,
+    "data": "2026-12-07",
+    "pecas": 3,
+    "codigos": [
+     "BEMVINDAMRN"
+    ],
+    "cupom": 17.95,
+    "promo_perdida": 9.8,
+    "pagou_a_mais": -8.15
+   }
+  ],
+  "sem": 0
+ }
+}
