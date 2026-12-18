@@ -29,6 +29,8 @@ Decisões **em vigor** sobre preço, promoção, ads e Amazon. Leia antes de pro
 - A Emori não troca o tipo; a troca é no painel do ML, e o ML pode recusar. → log 2026-11-03 14:50 e 20:08
 
 ## Ads
+- **Google Ads: só uma compra principal** ("Website purchases", tag do Google). A compra importada do GA4 fica como secundária; com as duas principais, cada venda contava 2× e inflava o ROAS e o lance (log 2026-12-18 00:08).
+- **Pixel da Meta: "Eventos automáticos" desligado** (pixel 257293695419988). Em 11/12/2026 a IA da Meta criou uma Compra no clique de "FINALIZAR COMPRA" do carrinho e inflou as vendas ~5×, derrubando a conversão. A Compra vem só da integração Bagy + API de Conversões; não religar nem aceitar eventos sugeridos pela Meta (log 2026-12-17 23:54).
 
 - Ads na Emori é só leitura: mudanças de campanha, orçamento e ACOS são feitas no painel de cada plataforma e contadas aqui para registro. → log 2026-11-06 15:09
 
