@@ -18,6 +18,9 @@ Cor sem estoque nenhum (hoje a Verde: Bling 1 + MRN II = 0) fica escondida
 e volta sozinha quando o site tiver estoque.
 Versao 1 (04/12/2026), adaptada do Monte seu kit de camisetas.
 Versao 1.1 (04/12/2026): cores novas do produto entram sozinhas.
+Versao 1.2 (18/12/2026): avisa os pixels da Bagy (Meta, API de Conversoes, GA4) quando a
+cliente ve uma cor (tracker.viewProduct) e quando poe o kit no carrinho
+(tracker.addToCart, 1 aviso por kit, com o valor do kit).
 -->
 <div id="m3-root">
 <style>
@@ -316,6 +319,7 @@ body.m3-st-on .app-fab,body.m3-st-on [id^="___ratingbadge"]{bottom:68px!importan
           if (!p || !p.variations || !p.variations.length) return;
           var v0 = p.variations[0];
           d.unit = parseFloat(v0.price) || 0;
+          d.info = { pid: p.id, name: p.name, category: p.category, brand: p.brand, vid: v0.id };
           var imgs = (v0.images || []).map(function (x) { return x.src; });
           if (imgs.length) d.images = imgs;
           p.variations.forEach(function (v) {
@@ -409,6 +413,26 @@ body.m3-st-on .app-fab,body.m3-st-on [id^="___ratingbadge"]{bottom:68px!importan
     cur = slug; $("m3-color-name").textContent = data[slug].name; msg("");
     drawColors(); drawSizes(); drawPhoto(); drawKit();
     enqueue(slug, true);
+    trackView(slug);
+  }
+
+  /* avisos para os pixels: usa os eventos internos da Bagy, que mandam para a
+     Meta (navegador e servidor) e o GA4 sem contar em dobro. Erro aqui nunca trava a compra. */
+  var viewed = {};
+  function named(x) { return x ? (x.name ? x : { name: String(x) }) : null; }
+  function track(type, slug, vid, price) {
+    try {
+      var d = data[slug], f = d.info || {};
+      document.dispatchEvent(new CustomEvent("tracker." + type, { detail: {
+        id: f.pid, product_id: f.pid, variation_id: vid || f.vid, name: f.name || d.name,
+        category: named(f.category), brand: named(f.brand), color: d.name, price: price, quantity: 1
+      } }));
+    } catch (e) {}
+  }
+  function trackView(slug) {
+    if (slug !== cur || viewed[slug] || !data[slug].info) return;
+    viewed[slug] = true;
+    track("viewProduct", slug, null, data[slug].unit);
   }
 
   var priced = false;
@@ -425,6 +449,7 @@ body.m3-st-on .app-fab,body.m3-st-on [id^="___ratingbadge"]{bottom:68px!importan
     }
     drawColors(); drawSizes(); drawKit();
     if (slug === cur) drawPhoto();
+    trackView(slug);
   }
 
   function drawKit() {
@@ -485,7 +510,11 @@ body.m3-st-on .app-fab,body.m3-st-on [id^="___ratingbadge"]{bottom:68px!importan
     var ids = Object.keys(q), btn = $("m3-buy");
     btn.disabled = true; btn.textContent = "Adicionando...";
     ids.reduce(function (p, id) { return p.then(function () { return addToCart(id, q[id]); }); }, Promise.resolve())
-      .then(function () { window.location.href = "/carrinho"; })
+      .then(function () {
+        track("addToCart", kit[0].slug, kit[0].id, kitPrice());
+        /* espera o aviso sair antes de trocar de pagina */
+        setTimeout(function () { window.location.href = "/carrinho"; }, 900);
+      })
       .catch(function () { btn.disabled = false; drawKit(); msg("N\u00e3o conseguimos adicionar. Tente de novo."); });
   }
   $("m3-buy").onclick = buy;

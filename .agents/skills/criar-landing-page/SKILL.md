@@ -102,10 +102,14 @@ Layout e conteúdo (o que funcionou no Monte seu kit):
   "veste do 36 ao 46", cuidados, dúvidas com link de trocas. Medidas e tecido
   saem da descrição do produto (`guias/descricao-produto.md`).
 - Vídeo só se existir: deixe a seção escondida e ligada a uma variável.
-- **Medição:** o bloco não dispara sozinho o evento de carrinho dos pixels
-  (Meta/Clent), e o pixel não liga a compra à landing. Meça pela UTM da
-  campanha e pelas unidades vendidas do produto; se der, dispare o evento de
-  carrinho no clique do botão (pendência aberta em 2026-12-04).
+- **Medição:** o bloco precisa avisar os pixels, senão a Meta não vê produto nem
+  carrinho. Dispare os eventos internos da Bagy com `document.dispatchEvent`:
+  `tracker.viewProduct` (1 vez por cor vista) e `tracker.addToCart` (1 vez por
+  kit, depois de pôr no carrinho, esperando 0,9 s antes de ir ao `/carrinho`).
+  Eles mandam para Meta (navegador + API de Conversões) e GA4 sem contar em
+  dobro; **não chame `fbq` direto**. Veja `track` e `trackView` nos modelos
+  `site/*monte-seu-kit*.html`. O `variation_id` é o id do catálogo. Use também
+  a UTM da campanha.
 
 Banner ou arte para divulgar a página: segue a regra do `AGENTS.md`
 (editável no Canva, PNG e molde nesta pasta).

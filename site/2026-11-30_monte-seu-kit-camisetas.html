@@ -14,6 +14,12 @@ Versao 2 (01/12/2026): leve 5 pague 4, 5a vaga "gratis", barra fixa no celular,
 destaques, como funciona, medidas, cuidados e perguntas.
 Versao 3 (15/12/2026): aviso "Nao use cupom" abaixo do botao e pergunta "Posso usar cupom?"
 (na Bagy o cupom substitui a promocao: 119,60 -> 134,55 com BEMVINDAMRN).
+Versao 4 (18/12/2026): avisa os pixels da Bagy (Meta, API de Conversoes, GA4) quando a
+cliente ve uma cor (tracker.viewProduct) e quando poe o kit no carrinho
+(tracker.addToCart, 1 aviso por kit, com o valor do kit).
+Versao 5 (23/12/2026): entram Vermelho e Mescla; cor nova cadastrada na camiseta avulsa
+aparece sozinha; cor sem estoque nenhum some e volta quando repor; o numero e a lista
+de cores do texto acompanham.
 -->
 <div id="mk-root">
 <style>
@@ -135,32 +141,32 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
 }
 </style>
 
-<div class="mk-promo"><span>Compre 5 &middot; 1 sai de graça</span></div>
+<div class="mk-promo"><span>Compre 5 &middot; 1 sai de gra&#231;a</span></div>
 
 <div class="mk-head">
   <p class="mk-eyebrow">Monte seu kit de camisetas gola V</p>
   <h1 class="mk-title">Leve 5, <em>pague 4</em></h1>
-  <p class="mk-sub">Escolha a cor e o tamanho de cada camiseta, do jeito que quiser. A quinta é por nossa conta.</p>
+  <p class="mk-sub">Escolha a cor e o tamanho de cada camiseta, do jeito que quiser. A quinta &#233; por nossa conta.</p>
 </div>
 
 <div class="mk-grid" id="mk-top">
   <div>
-    <div class="mk-photo"><img id="mk-img" alt="Camiseta gola V" src="https://cdn.dooca.store/117607/products/33-2.jpg?v=1730468892"><span class="mk-badge">8 cores para combinar</span></div>
+    <div class="mk-photo"><img id="mk-img" alt="Camiseta gola V" src="https://cdn.dooca.store/117607/products/33-2.jpg?v=1730468892"><span class="mk-badge" id="mk-badge">10 cores para combinar</span></div>
     <div class="mk-thumbs" id="mk-thumbs"></div>
   </div>
   <div>
     <div class="mk-price"><span class="mk-from" id="mk-from">R$ 149,50</span><span class="mk-now" id="mk-now">R$ 119,60</span></div>
     <div class="mk-deal">
-      <span class="mk-chip hot">1 camiseta grátis</span>
+      <span class="mk-chip hot">1 camiseta gr&#225;tis</span>
       <span class="mk-chip" id="mk-each">Cada uma sai por R$ 23,92</span>
     </div>
 
     <p class="mk-label">Cor <b id="mk-color-name">Carregando...</b></p>
     <div class="mk-colors" id="mk-colors"></div>
 
-    <p class="mk-label">Tamanho <a href="#mk-medidas">Qual é o meu tamanho?</a></p>
+    <p class="mk-label">Tamanho <a href="#mk-medidas">Qual &#233; o meu tamanho?</a></p>
     <div class="mk-sizes" id="mk-sizes"></div>
-    <p class="mk-hint">Veste do 36 ao 46. Na dúvida entre dois, escolha o maior.</p>
+    <p class="mk-hint">Veste do 36 ao 46. Na d&#250;vida entre dois, escolha o maior.</p>
 
     <button class="mk-btn" id="mk-add" type="button">Adicionar ao kit</button>
     <p class="mk-msg" id="mk-msg"></p>
@@ -168,13 +174,13 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
     <div class="mk-kit">
       <p class="mk-label">Seu kit <b id="mk-count">0 de 5</b></p>
       <div class="mk-bar"><i id="mk-bar"></i></div>
-      <p class="mk-goal" id="mk-goal">Escolha 5 camisetas e a 5ª sai de graça.</p>
+      <p class="mk-goal" id="mk-goal">Escolha 5 camisetas e a 5&#170; sai de gra&#231;a.</p>
       <div class="mk-slots" id="mk-slots"></div>
       <button class="mk-btn primary" id="mk-buy" type="button">Escolha 5 camisetas</button>
       <ul class="mk-notes">
         <li>&#10003; Pode repetir cor e misturar tamanhos.</li>
-        <li>&#10003; O desconto da 5ª camiseta aparece no carrinho.</li>
-        <li><b>&#9888; Não use cupom:</b> cupom não soma com a promoção e, no carrinho, troca o desconto do kit (fica mais caro).</li>
+        <li>&#10003; O desconto da 5&#170; camiseta aparece no carrinho.</li>
+        <li><b>&#9888; N&#227;o use cupom:</b> cupom n&#227;o soma com a promo&#231;&#227;o e, no carrinho, troca o desconto do kit (fica mais caro).</li>
       </ul>
     </div>
   </div>
@@ -182,12 +188,12 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
 
 <section class="mk-sec">
   <h2 class="mk-sec-title">A camiseta que vai com tudo</h2>
-  <p class="mk-sec-sub">Básica no jeans, arrumada com blazer. Por isso vale ter em várias cores.</p>
+  <p class="mk-sec-sub">B&#225;sica no jeans, arrumada com blazer. Por isso vale ter em v&#225;rias cores.</p>
   <div class="mk-feats">
     <div class="mk-feat"><h3>Leve e fresca</h3><p>Malha de viscose com elastano (96% viscose, 4% elastano), macia ao toque.</p></div>
-    <div class="mk-feat"><h3>Caimento soltinho</h3><p>Gola V e modelagem levemente ampla, que não marca e acompanha o movimento.</p></div>
-    <div class="mk-feat"><h3>8 cores lisas</h3><p>Preto, branco, marinho, pink, mostarda, verde, amarelo e rosa chiclete.</p></div>
-    <div class="mk-feat"><h3>Do dia a dia ao trabalho</h3><p>Combina com calça, saia, shorts, cardigan ou blazer.</p></div>
+    <div class="mk-feat"><h3>Caimento soltinho</h3><p>Gola V e modelagem levemente ampla, que n&#227;o marca e acompanha o movimento.</p></div>
+    <div class="mk-feat"><h3 id="mk-ncores">10 cores</h3><p id="mk-lcores">Preto, branco, marinho, pink, mostarda, verde, amarelo, rosa chiclete, vermelho e mescla.</p></div>
+    <div class="mk-feat"><h3>Do dia a dia ao trabalho</h3><p>Combina com cal&#231;a, saia, shorts, cardigan ou blazer.</p></div>
   </div>
 </section>
 
@@ -199,17 +205,17 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
 
 <section class="mk-sec">
   <h2 class="mk-sec-title">Como funciona</h2>
-  <p class="mk-sec-sub">Em menos de um minuto seu kit está pronto.</p>
+  <p class="mk-sec-sub">Em menos de um minuto seu kit est&#225; pronto.</p>
   <div class="mk-steps">
-    <div class="mk-step"><h3>Escolha cor e tamanho</h3><p>Toque na cor, depois no tamanho, e em "Adicionar ao kit". Repita até completar 5.</p></div>
+    <div class="mk-step"><h3>Escolha cor e tamanho</h3><p>Toque na cor, depois no tamanho, e em "Adicionar ao kit". Repita at&#233; completar 5.</p></div>
     <div class="mk-step"><h3>Misture como quiser</h3><p>5 cores diferentes, 5 iguais ou tamanhos variados para dar de presente.</p></div>
-    <div class="mk-step"><h3>A 5ª sai de graça</h3><p>Com as 5 no carrinho, você paga só 4. O desconto aparece antes de pagar.</p></div>
+    <div class="mk-step"><h3>A 5&#170; sai de gra&#231;a</h3><p>Com as 5 no carrinho, voc&#234; paga s&#243; 4. O desconto aparece antes de pagar.</p></div>
   </div>
 </section>
 
 <section class="mk-sec" id="mk-medidas">
-  <h2 class="mk-sec-title">Qual é o meu tamanho?</h2>
-  <p class="mk-sec-sub">Medidas aproximadas da peça, em centímetros.</p>
+  <h2 class="mk-sec-title">Qual &#233; o meu tamanho?</h2>
+  <p class="mk-sec-sub">Medidas aproximadas da pe&#231;a, em cent&#237;metros.</p>
   <div class="mk-size">
     <table class="mk-table">
       <thead><tr><th>Tam.</th><th>Veste</th><th>Busto</th><th>Compr.</th><th>Manga</th></tr></thead>
@@ -224,8 +230,8 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
       <h3>Dicas</h3>
       <ul>
         <li>A modelo tem 1,55 m, busto 88 cm e veste P.</li>
-        <li>Por ser malha, pode encolher até 10% na primeira lavagem.</li>
-        <li>Lave na máquina, sem secadora, e não torça à mão.</li>
+        <li>Por ser malha, pode encolher at&#233; 10% na primeira lavagem.</li>
+        <li>Lave na m&#225;quina, sem secadora, e n&#227;o tor&#231;a &#224; m&#227;o.</li>
       </ul>
       <p><a href="#" id="mk-guide" style="color:inherit">Ver a tabela completa com croqui</a></p>
     </div>
@@ -233,26 +239,26 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
 </section>
 
 <section class="mk-sec">
-  <h2 class="mk-sec-title">Dúvidas</h2>
+  <h2 class="mk-sec-title">D&#250;vidas</h2>
   <p class="mk-sec-sub">&nbsp;</p>
   <div class="mk-faq">
-    <details><summary>Posso escolher 5 cores diferentes?</summary><p>Pode. Também pode repetir a mesma cor ou misturar tamanhos. Cada vaga do kit é uma camiseta.</p></details>
-    <details><summary>Qual camiseta sai de graça?</summary><p>Todas têm o mesmo preço, então tanto faz: com 5 camisetas no carrinho você paga 4.</p></details>
+    <details><summary>Posso escolher 5 cores diferentes?</summary><p>Pode. Tamb&#233;m pode repetir a mesma cor ou misturar tamanhos. Cada vaga do kit &#233; uma camiseta.</p></details>
+    <details><summary>Qual camiseta sai de gra&#231;a?</summary><p>Todas t&#234;m o mesmo pre&#231;o, ent&#227;o tanto faz: com 5 camisetas no carrinho voc&#234; paga 4.</p></details>
     <details><summary>Onde vejo o desconto?</summary><p>No carrinho, logo depois de clicar em "Comprar meu kit", antes de ir para o pagamento.</p></details>
-    <details><summary>Posso usar cupom?</summary><p>Não neste kit. O cupom não soma com a promoção: se você colocar um cupom, ele substitui o desconto da 5ª camiseta e o kit fica mais caro. O preço do kit já é o menor.</p></details>
-    <details><summary>E se eu quiser mais de 5?</summary><p>Monte um kit, finalize a compra e depois monte outro. Cada kit de 5 tem uma camiseta grátis.</p></details>
-    <details><summary>Posso trocar o tamanho?</summary><p>Pode. Veja as condições na nossa <a href="/pagina/trocas-e-devolucoes" style="color:inherit">política de trocas e devoluções</a>.</p></details>
+    <details><summary>Posso usar cupom?</summary><p>N&#227;o neste kit. O cupom n&#227;o soma com a promo&#231;&#227;o: se voc&#234; colocar um cupom, ele substitui o desconto da 5&#170; camiseta e o kit fica mais caro. O pre&#231;o do kit j&#225; &#233; o menor.</p></details>
+    <details><summary>E se eu quiser mais de 5?</summary><p>Monte um kit, finalize a compra e depois monte outro. Cada kit de 5 tem uma camiseta gr&#225;tis.</p></details>
+    <details><summary>Posso trocar o tamanho?</summary><p>Pode. Veja as condi&#231;&#245;es na nossa <a href="/pagina/trocas-e-devolucoes" style="color:inherit">pol&#237;tica de trocas e devolu&#231;&#245;es</a>.</p></details>
   </div>
 </section>
 
 <div class="mk-final">
-  <h2>Monte o seu e leve 1 grátis</h2>
+  <h2>Monte o seu e leve 1 gr&#225;tis</h2>
   <p id="mk-final-txt">5 camisetas gola V por R$ 119,60.</p>
   <button class="mk-btn primary" type="button" id="mk-final-btn">Montar meu kit</button>
 </div>
 
 <div class="mk-sticky" id="mk-sticky">
-  <div class="mk-sticky-info"><b id="mk-st-count">0 de 5</b><span id="mk-st-txt">a 5ª é grátis</span></div>
+  <div class="mk-sticky-info"><b id="mk-st-count">0 de 5</b><span id="mk-st-txt">a 5&#170; &#233; gr&#225;tis</span></div>
   <button class="mk-btn primary" id="mk-st-btn" type="button">Escolher</button>
 </div>
 
@@ -274,7 +280,9 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
     ["Mostarda", "mostarda", "#E0B12E", "10-11.jpg?v=1730468906", [17760920, 17760915, 17760911, 17760908]],
     ["Verde", "verde", "#2f7d32", "4-181.jpg?v=1730475122", [21995366, 21995367, 21995368, 21995369]],
     ["Amarelo", "amarelo", "#F5E04A", "22-42.jpg?v=1730475402", [21995370, 21995372, 21995373, 21995374]],
-    ["Rosa Chiclete", "rosa-chiclete", "#FF5FA2", "7-119.jpg?v=1730475388", [21995375, 21995376, 21995377, 21995378]]
+    ["Rosa Chiclete", "rosa-chiclete", "#FF5FA2", "7-119.jpg?v=1730475388", [21995375, 21995376, 21995377, 21995378]],
+    ["Vermelho", "vermelho", "#D8141C", "29-2.jpg?v=1730468926", [17760857, 17760868, 17760871, 17760874]],
+    ["Mescla", "mescla", "#C4C4C6", "1-25.jpg?v=1730468930", [17760881, 17760884, 17760889, 17760893]]
   ];
   var SIZES = ["P", "M", "G", "GG"];
 
@@ -293,7 +301,7 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
     $("mk-from").textContent = brl(unit * KIT_SIZE);
     $("mk-now").textContent = brl(kitPrice());
     $("mk-each").textContent = "Cada uma sai por " + brl(kitPrice() / KIT_SIZE);
-    $("mk-final-txt").textContent = KIT_SIZE + " camisetas gola V por " + brl(kitPrice()) + ". Você economiza " + brl(unit * (KIT_SIZE - PAY_FOR)) + ".";
+    $("mk-final-txt").textContent = KIT_SIZE + " camisetas gola V por " + brl(kitPrice()) + ". Voc\u00ea economiza " + brl(unit * (KIT_SIZE - PAY_FOR)) + ".";
   }
 
   function parseProduct(html) {
@@ -320,9 +328,11 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
         }
         return r.text().then(function (h) {
           var p = parseProduct(h);
+          if (p && p.colors) newColors(p.colors);
           if (!p || !p.variations || !p.variations.length) return;
           var v0 = p.variations[0];
           d.unit = parseFloat(v0.price) || 0;
+          d.info = { pid: p.id, name: p.name, category: p.category, brand: p.brand, vid: v0.id };
           var imgs = (v0.images || []).map(function (x) { return x.src; });
           if (imgs.length) d.images = imgs;
           p.variations.forEach(function (v) {
@@ -333,6 +343,19 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
         });
       })
       .catch(function () {});
+  }
+
+  /* cor nova cadastrada no produto da Bagy entra sozinha: nome, bolinha, fotos,
+     ids e estoque saem da pagina da cor. So aparece depois de carregar e se tiver estoque. */
+  function newColors(list) {
+    list.forEach(function (c) {
+      if (!c || !c.slug || data[c.slug]) return;
+      COLORS.push([c.name, c.slug, c.hexadecimal || "#cccccc", null, null]);
+      var d = { name: c.name, hex: c.hexadecimal, images: [], vars: {}, loaded: false, isNew: true };
+      SIZES.forEach(function (s) { d.vars[s] = { id: null, balance: null }; });
+      data[c.slug] = d;
+      queue.push(c.slug);
+    });
   }
 
   var queue = [], busy = false;
@@ -357,9 +380,25 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
   }
   function colorHasStock(slug) { return SIZES.some(function (s) { return free(slug, s) > 0; }); }
 
+  /* cor sem estoque nenhum some da lista; volta sozinha quando repor */
+  function okColor(c) { var d = data[c[1]]; return d.loaded ? colorHasStock(c[1]) : !d.isNew; }
+  function visible(c) { return okColor(c) || c[1] === cur; }
+
+  /* numero e lista de cores do texto acompanham o que esta a venda */
+  function drawColorText() {
+    var n = COLORS.filter(okColor).map(function (c) { return c[0]; });
+    if (n.length < 2) return;
+    $("mk-badge").textContent = n.length + " cores para combinar";
+    $("mk-ncores").textContent = n.length + " cores";
+    var l = n.slice(0, -1).join(", ") + " e " + n[n.length - 1];
+    $("mk-lcores").textContent = l.charAt(0) + l.slice(1).toLowerCase() + ".";
+  }
+
   function drawColors() {
+    drawColorText();
     var el = $("mk-colors"); el.innerHTML = "";
     COLORS.forEach(function (c) {
+      if (!visible(c)) return;
       var b = document.createElement("button");
       b.type = "button";
       b.className = "mk-sw" + (c[1] === cur ? " on" : "") + (colorHasStock(c[1]) ? "" : " out");
@@ -398,6 +437,26 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
     cur = slug; $("mk-color-name").textContent = data[slug].name; msg("");
     drawColors(); drawSizes(); drawPhoto();
     enqueue(slug, true);
+    trackView(slug);
+  }
+
+  /* avisos para os pixels: usa os eventos internos da Bagy, que mandam para a
+     Meta (navegador e servidor) e o GA4 sem contar em dobro. Erro aqui nunca trava a compra. */
+  var viewed = {};
+  function named(x) { return x ? (x.name ? x : { name: String(x) }) : null; }
+  function track(type, slug, vid, price) {
+    try {
+      var d = data[slug], f = d.info || {};
+      document.dispatchEvent(new CustomEvent("tracker." + type, { detail: {
+        id: f.pid, product_id: f.pid, variation_id: vid || f.vid, name: f.name || d.name,
+        category: named(f.category), brand: named(f.brand), color: d.name, price: price, quantity: 1
+      } }));
+    } catch (e) {}
+  }
+  function trackView(slug) {
+    if (slug !== cur || viewed[slug] || !data[slug].info) return;
+    viewed[slug] = true;
+    track("viewProduct", slug, null, data[slug].unit);
   }
 
   var priced = false;
@@ -406,16 +465,22 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
     if (!priced && d.unit > 0) { priced = true; unit = d.unit; drawPrice(); }
     var before = kit.length;
     kit = kit.filter(function (k) { var v = data[k.slug].vars[k.size]; return v.balance === null || used(v.id) <= v.balance; });
-    if (kit.length < before) msg("Uma camiseta que você escolheu acabou e saiu do kit. Escolha outra.");
+    if (kit.length < before) msg("Uma camiseta que voc\u00ea escolheu acabou e saiu do kit. Escolha outra.");
+    /* se a cor aberta nao tem estoque, abre a primeira que tem */
+    if (slug === cur && d.loaded && !colorHasStock(slug)) {
+      var alt = COLORS.filter(okColor)[0];
+      if (alt && alt[1] !== cur) { pick(alt[1]); return; }
+    }
     drawColors(); drawSizes(); drawKit();
     if (slug === cur) drawPhoto();
+    trackView(slug);
   }
 
   function drawKit() {
     var el = $("mk-slots"); el.innerHTML = "";
     for (var i = 0; i < KIT_SIZE; i++) {
       var k = kit[i], d = document.createElement("div"), isFree = i >= PAY_FOR;
-      var ribbon = isFree ? '<span class="mk-ribbon">Grátis</span>' : "";
+      var ribbon = isFree ? '<span class="mk-ribbon">Gr\u00e1tis</span>' : "";
       if (k) {
         d.className = "mk-slot full" + (isFree ? " free" : "");
         d.innerHTML = ribbon + '<img alt=""><span class="mk-tag"></span><button type="button" class="mk-x" aria-label="Remover">&times;</button>';
@@ -424,7 +489,7 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
         (function (idx) { d.querySelector(".mk-x").onclick = function () { kit.splice(idx, 1); refresh(); }; })(i);
       } else if (isFree) {
         d.className = "mk-slot free";
-        d.innerHTML = ribbon + '<span class="mk-plus">+</span><span>5ª camiseta</span>';
+        d.innerHTML = ribbon + '<span class="mk-plus">+</span><span>5\u00aa camiseta</span>';
       } else {
         d.className = "mk-slot";
         d.innerHTML = '<span class="mk-plus">+</span><span>Camiseta ' + (i + 1) + "</span>";
@@ -434,16 +499,16 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
     var n = kit.length, f = KIT_SIZE - n;
     $("mk-count").textContent = n + " de " + KIT_SIZE;
     $("mk-bar").style.width = (n / KIT_SIZE * 100) + "%";
-    $("mk-goal").textContent = !n ? "Escolha 5 camisetas e a 5ª sai de graça."
-      : f > 1 ? "Faltam " + f + " para ganhar a camiseta grátis."
-      : f === 1 ? "Falta só 1! A próxima é grátis."
-      : "Pronto! Você ganhou 1 camiseta grátis.";
+    $("mk-goal").textContent = !n ? "Escolha 5 camisetas e a 5\u00aa sai de gra\u00e7a."
+      : f > 1 ? "Faltam " + f + " para ganhar a camiseta gr\u00e1tis."
+      : f === 1 ? "Falta s\u00f3 1! A pr\u00f3xima \u00e9 gr\u00e1tis."
+      : "Pronto! Voc\u00ea ganhou 1 camiseta gr\u00e1tis.";
     var buy = $("mk-buy");
-    buy.textContent = f ? ("Escolha mais " + f + " camiseta" + (f > 1 ? "s" : "")) : ("Comprar meu kit · " + brl(kitPrice()));
+    buy.textContent = f ? ("Escolha mais " + f + " camiseta" + (f > 1 ? "s" : "")) : ("Comprar meu kit \u00b7 " + brl(kitPrice()));
     buy.className = "mk-btn primary" + (f ? "" : " ready");
     $("mk-add").textContent = f ? "Adicionar ao kit" : "Kit completo";
     $("mk-st-count").textContent = n + " de " + KIT_SIZE;
-    $("mk-st-txt").textContent = f ? "a 5ª é grátis" : brl(kitPrice());
+    $("mk-st-txt").textContent = f ? "a 5\u00aa \u00e9 gr\u00e1tis" : brl(kitPrice());
     $("mk-st-btn").textContent = f ? "Adicionar " + (cur ? data[cur].name : "") + (size ? " " + size : "") : "Comprar meu kit";
     $("mk-st-btn").className = "mk-btn primary" + (f ? "" : " ready");
   }
@@ -451,7 +516,7 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
   function refresh() { drawColors(); drawSizes(); drawKit(); }
 
   function add() {
-    if (kit.length >= KIT_SIZE) { msg("Seu kit já tem 5 camisetas. Toque no × para trocar uma."); return false; }
+    if (kit.length >= KIT_SIZE) { msg("Seu kit j\u00e1 tem 5 camisetas. Toque no \u00d7 para trocar uma."); return false; }
     if (!cur) return false;
     if (!size) { msg("Escolha o tamanho."); return false; }
     if (free(cur, size) <= 0) { msg("Esse tamanho acabou nessa cor."); return false; }
@@ -474,8 +539,12 @@ body.mk-st-on .app-fab,body.mk-st-on [id^="___ratingbadge"]{bottom:68px!importan
     var ids = Object.keys(q), btn = $("mk-buy");
     btn.disabled = true; btn.textContent = "Adicionando...";
     ids.reduce(function (p, id) { return p.then(function () { return addToCart(id, q[id]); }); }, Promise.resolve())
-      .then(function () { window.location.href = "/carrinho"; })
-      .catch(function () { btn.disabled = false; drawKit(); msg("Não conseguimos adicionar. Tente de novo."); });
+      .then(function () {
+        track("addToCart", kit[0].slug, kit[0].id, kitPrice());
+        /* espera o aviso sair antes de trocar de pagina */
+        setTimeout(function () { window.location.href = "/carrinho"; }, 900);
+      })
+      .catch(function () { btn.disabled = false; drawKit(); msg("N\u00e3o conseguimos adicionar. Tente de novo."); });
   }
   $("mk-buy").onclick = buy;
 
